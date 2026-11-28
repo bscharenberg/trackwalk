@@ -1,11 +1,28 @@
 {
-  "builtAt": "2026-11-28T13:34:13.313Z",
+  "builtAt": "2026-11-28T21:17:52.949Z",
   "totalItems": 26,
   "categories": {
     "shorts": {
       "id": "shorts",
       "label": "Shorts",
       "items": [
+        {
+          "id": "aTNts1KLqbE",
+          "type": "video",
+          "source": "youtube",
+          "channelId": "UCgwpS_N4DQDYsip73rsQ6iA",
+          "channelName": "Downtime Podcast",
+          "title": "Ryan Gilchrist on Beyond Gravity Maydena",
+          "description": "Ryan Gilchrist has Beyond Gravity in Maydena circled for 2027. It’s a stacked start list full of World Cup regulars, and 30% of every pass sale goes straight into the rider prize pool.\n\nWant to know more about the event? Go back to our episode with the main man, Simon French, to hear what he has planned.\n\nDowntime listeners get 15% off the Super Fan package with the code DOWNTIME. That makes it about the same price as the main event pass, but you also get:\n– Content from late November, including the course build and testing\n– Access to stream the seeding event\n– Behind-the-scenes content across race week\n\nYou can watch live or on demand, with one payment and no subscription. The code runs until the end of November.",
+          "thumbnail": "https://i.ytimg.com/vi/aTNts1KLqbE/maxresdefault.jpg",
+          "thumbnailWidth": 1280,
+          "thumbnailHeight": 720,
+          "publishedAt": "2026-11-28T18:00:43Z",
+          "url": "https://www.youtube.com/watch?v=aTNts1KLqbE",
+          "isShort": true,
+          "score": 10,
+          "category": "shorts"
+        },
         {
           "id": "hJV1NDJvaVU",
           "type": "video",
@@ -243,23 +260,6 @@
           "isShort": true,
           "score": 21,
           "category": "shorts"
-        },
-        {
-          "id": "mmmSE24X4cE",
-          "type": "video",
-          "source": "youtube",
-          "channelId": "UCWS4nfoou79mwo9nHew49fA",
-          "channelName": "UCI MTB World Series",
-          "title": "2027 Has ARRIVED 🎉 | The Official WHOOP UCI MTB World Series Calendar! 🗓️",
-          "description": "The stage is set for another incredible year of racing, bringing together some of the biggest names in mountain biking at the sport's most iconic venues! 🌍🏆\n\nFrom legendary circuits and tracks to breathtaking mountain landscapes, the 2027 season promises another year of world-class racing, fierce rivalries, and unforgettable moments across Cross-country and Downhill! 💪\n\n👀 There's plenty to get excited about, with fan-favourite Les Gets, Haute Savoie featuring earlier in the season and Val di Sole, Trentino making its highly anticipated comeback to the calendar! Two iconic venues ready to deliver even more incredible racing in 2027! 🇫🇷🇮🇹\n\nAlongside our European icons, the season rounds out in North America with Soldier Hollow and Whistler! 🇺🇸🇨🇦 After making their debuts in 2026, both venues delivered incredible crowds, high-stakes drama and thrilling racing. Now they're back to bring the heat once again as the season reaches its final stages! 🔥\n\nNew challenges, familiar battlegrounds, and another season of the world's best riders going head-to-head for UCI World Cup glory! 🏆\n\n📆 Get the dates in your diary! Which round are you most excited for? 👇\n\nUseful Links:\nWhere to watch 👉 https://ucimtbworldseries.com/watch\nLearn about each format  👉 https://ucimtbworldseries.com/formats\nNews from the UCI Mountain Bike World Series 👉  https://ucimtbworldseries.com/news  \nSign-up for our newsletter 👉 https://rb.gy/akj501\n\nThe WHOOP UCI Mountain Bike World Series unites mountain bike’s major formats under a single brand. The WHOOP UCI Mountain Bike World Series includes the UCI Mountain Bike World Cup for Cross-country Olympic (XCO), Cross-country Short Track (XCC), Downhill (DHI), and Enduro (EDR).\n\nComprehensive coverage from the races captures the excitement through exclusive interviews, analysis, reactions and event highlights. In-between events and through the off-season there are regular features covering technical and rider-based topics. All embedded with the latest mountain bike action from the world's best riders.\n\nThanks to our 2026 partners: 👇\nWHOOP: https://whoop.com\nMonster Energy: https://monsterenergy.com\nMichelin: https://michelinman.com\nShimano: https://shimano.com\nMOTUL: https://motul.com\nRockShox: https://sram.com/rockshox\nFACOM: https://facom.com\nGoPro: https://gopro.com\nCommencal: https://commencal.com\nMavic: https://mavic.com\nGOBIK: https://gobik.com",
-          "thumbnail": "https://i.ytimg.com/vi/mmmSE24X4cE/maxresdefault.jpg",
-          "thumbnailWidth": 1280,
-          "thumbnailHeight": 720,
-          "publishedAt": "2026-10-29T14:00:00Z",
-          "url": "https://www.youtube.com/watch?v=mmmSE24X4cE",
-          "isShort": true,
-          "score": 10,
-          "category": "shorts"
         }
       ]
     },
@@ -394,9 +394,9 @@
           "channelId": null,
           "channelName": "Pinkbike",
           "title": "Matt Walker Parts Ways with the Trek-Unbroken DH Team",
-          "description": "Matt Walker is heading somewhere new after two years with Trek.( Photos: 1, Comments: 9 )",
+          "description": "Matt Walker is heading somewhere new after two years with Trek.( Photos: 1, Comments: 11 )",
           "thumbnail": "https://ep1.pinkbike.org/p2pb29956469/p2pb29956469.jpg",
-          "publishedAt": "2026-11-27T11:55:00.000Z",
+          "publishedAt": "2026-11-27T11:52:00.000Z",
           "url": "https://www.pinkbike.com/news/matt-walker-parts-ways-with-the-trek-unbroken-dh-team.html?trk=rss",
           "categories": [],
           "score": 7,
