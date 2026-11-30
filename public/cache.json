@@ -1,6 +1,6 @@
 {
-  "builtAt": "2026-11-30T01:18:23.407Z",
-  "totalItems": 25,
+  "builtAt": "2026-11-30T10:33:45.040Z",
+  "totalItems": 24,
   "categories": {
     "shorts": {
       "id": "shorts",
@@ -243,23 +243,6 @@
           "isShort": true,
           "score": 21,
           "category": "shorts"
-        },
-        {
-          "id": "U1R18yNIqjc",
-          "type": "video",
-          "source": "youtube",
-          "channelId": "UCWS4nfoou79mwo9nHew49fA",
-          "channelName": "UCI MTB World Series",
-          "title": "MAX ALRAN X LES GETS! 🏆🇫🇷",
-          "description": "MAX ALRAN X LES GETS! 🏆🇫🇷\n\nA first-ever Elite UCI Downhill World Cup WIN on home soil! 🙌🔥\n\nMax Alran delivered when it mattered most, putting down an incredible run in Les Gets to claim a breakthrough victory in front of the French fans! 💪\n\nWant to relive the BEST Men's Elite Downhill runs of 2026? 👀 Head to our YouTube channel to watch the fastest runs of the season! 📺 LINK IN BIO 🔗\n\n📍Les Gets, Haute-Savoie 🏁 Men Elite UCI DHI World Cup Final",
-          "thumbnail": "https://i.ytimg.com/vi/U1R18yNIqjc/maxresdefault.jpg",
-          "thumbnailWidth": 1280,
-          "thumbnailHeight": 720,
-          "publishedAt": "2026-10-31T09:52:33Z",
-          "url": "https://www.youtube.com/watch?v=U1R18yNIqjc",
-          "isShort": true,
-          "score": 21,
-          "category": "shorts"
         }
       ]
     },
@@ -379,7 +362,7 @@
           "title": "Matt Walker Parts Ways with the Trek-Unbroken DH Team",
           "description": "Matt Walker is heading somewhere new after two years with Trek.( Photos: 1, Comments: 14 )",
           "thumbnail": "https://ep1.pinkbike.org/p2pb29956469/p2pb29956469.jpg",
-          "publishedAt": "2026-11-27T11:50:00.000Z",
+          "publishedAt": "2026-11-27T11:49:00.000Z",
           "url": "https://www.pinkbike.com/news/matt-walker-parts-ways-with-the-trek-unbroken-dh-team.html?trk=rss",
           "categories": [],
           "score": 7,
