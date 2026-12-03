@@ -1,6 +1,6 @@
 {
-  "builtAt": "2026-12-02T10:47:11.273Z",
-  "totalItems": 22,
+  "builtAt": "2026-12-03T13:18:25.476Z",
+  "totalItems": 21,
   "categories": {
     "shorts": {
       "id": "shorts",
@@ -234,6 +234,23 @@
       "label": "Race runs",
       "items": [
         {
+          "id": "BHBGeqjjSz4",
+          "type": "video",
+          "source": "youtube",
+          "channelId": "UCcX5xwMOCt92bi0dmspMFQw",
+          "channelName": "Vital MTB",
+          "title": "Racing 4 Downhill Bikes in Whistler",
+          "description": "All Vital Downhill Bike Tests - https://www.youtube.com/playlist?list=PLLiDwPfY-lhyKX6qJehUoemu-DtWI7jf1\nTransition TR11 Test - https://youtu.be/NkslV4CkReQ\nCommencal Supreme DH V5.2 Test - https://youtu.be/mcuCj7258o8\nSpecialized Demo 11 Test - https://youtu.be/rnR15SedeiI\nNorco Team DH Test - https://youtu.be/LT1g0v5EMO8\n\nVideo contents\n0:00 - Guest Tester Results\n1:15 - The Bikes\n2:38 - The Testers & Track\n3:07 - Pre-Race Predictions\n4:46 - Jason's POV Race Runs\n5:24 - Ryan's POV Race Runs\n6:15 - Post-Race Predictions\n7:06 - THE RESULTS\n12:46 - Bike Discussions\n21:32 - Who is Each Bike For?\n\nAfter a week of testing four downhill bikes in the Whistler Bike Park, it's time to put them against the clock to see which is fastest, and to give our final thoughts on each bike!\n\nCrankbrothers Synthesis 2.0 test wheels - https://www.crankbrothers.com/collect...\nMaxxis High Roller control tires - https://shop.maxxis.com/products/high....\nFox Racing DH test gear - https://www.foxracing.com/mens/mtb/\n\n⚙️ - Vital MTB Tech Discussions - https://www.vitalmtb.com/forums/Vital... \n\nFollow us on Social \n✅  Instagram -   / vitalmtb  \n✅  Facebook -   / vitalmtb",
+          "thumbnail": "https://i.ytimg.com/vi/BHBGeqjjSz4/maxresdefault.jpg",
+          "thumbnailWidth": 1280,
+          "thumbnailHeight": 720,
+          "publishedAt": "2026-12-02T16:17:16Z",
+          "url": "https://www.youtube.com/watch?v=BHBGeqjjSz4",
+          "isShort": false,
+          "score": 11,
+          "category": "race-runs"
+        },
+        {
           "id": "wIIOWslEnVo",
           "type": "video",
           "source": "youtube",
@@ -320,21 +337,6 @@
       "label": "News",
       "items": [
         {
-          "id": "https://www.pinkbike.com/news/matt-walker-parts-ways-with-the-trek-unbroken-dh-team.html?trk=rss",
-          "type": "article",
-          "source": "pinkbike",
-          "channelId": null,
-          "channelName": "Pinkbike",
-          "title": "Matt Walker Parts Ways with the Trek-Unbroken DH Team",
-          "description": "Matt Walker is heading somewhere new after two years with Trek.( Photos: 1, Comments: 15 )",
-          "thumbnail": "https://ep1.pinkbike.org/p2pb29956469/p2pb29956469.jpg",
-          "publishedAt": "2026-11-27T11:31:00.000Z",
-          "url": "https://www.pinkbike.com/news/matt-walker-parts-ways-with-the-trek-unbroken-dh-team.html?trk=rss",
-          "categories": [],
-          "score": 7,
-          "category": "news"
-        },
-        {
           "id": "mcuCj7258o8",
           "type": "video",
           "source": "youtube",
@@ -383,23 +385,6 @@
           "url": "https://www.youtube.com/watch?v=SbHOtnae7Ks",
           "isShort": false,
           "score": 10,
-          "category": "news"
-        },
-        {
-          "id": "LT1g0v5EMO8",
-          "type": "video",
-          "source": "youtube",
-          "channelId": "UCcX5xwMOCt92bi0dmspMFQw",
-          "channelName": "Vital MTB",
-          "title": "After Years of Prototyping, We Finally Get to Ride It - Norco Team DH",
-          "description": "All Vital Downhill Bike Tests - https://www.youtube.com/playlist?list=PLLiDwPfY-lhyKX6qJehUoemu-DtWI7jf1\n\nFor the past five years, we’ve patiently waited for Norco to release the production version of its next downhill bike. We watched multiple versions raced at World Cups, including Gracey Hemstreet racking up three wins on the bike in 2025. And now that it's finally here, it offers plenty to talk about.\n\nWith plenty to dive into, we spent a few days testing the Team DH in the Whistler Bike Park to see what all these years of development have produced.\n\nRead our review of the Norco Team DH 2 FOX Build - https://www.vitalmtb.com/product/guide/bikes/norco/team-dh-80361\nCrankbrothers Synthesis 2.0 test wheels - https://www.crankbrothers.com/collect...\nMaxxis High Roller control tires - https://shop.maxxis.com/products/high....\nFox Racing DH test gear - https://www.foxracing.com/mens/mtb/\n\n⚙️ - Vital MTB Tech Discussions - https://www.vitalmtb.com/forums/Vital... \n\nFollow us on Social \n✅  Instagram -   / vitalmtb  \n✅  Facebook -   / vitalmtb  \n\nContents\n0:00 - Intro\n1:25 - HVP6 Suspension Platform Explained\n2:34 - Carbon & Alloy Frame\n2:54 - Suspension and Size Adjustability\n4:05 - Norco Team DH Geometry\n5:01 - 2 Build Kit Options\n5:32 - Jason's Initial Setup & Impressions\n8:31 - Ryan's Initial Setup\n10:32 - Final Impressions and Review Thoughts\n\n\n\n\n#MTB #bike #mountainbike #downhill #Frameworks #summerofdownhill",
-          "thumbnail": "https://i.ytimg.com/vi/LT1g0v5EMO8/maxresdefault.jpg",
-          "thumbnailWidth": 1280,
-          "thumbnailHeight": 720,
-          "publishedAt": "2026-11-02T23:41:31Z",
-          "url": "https://www.youtube.com/watch?v=LT1g0v5EMO8",
-          "isShort": false,
-          "score": 15,
           "category": "news"
         }
       ]
