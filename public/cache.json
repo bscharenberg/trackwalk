@@ -1,6 +1,6 @@
 {
-  "builtAt": "2026-12-04T08:22:49.242Z",
-  "totalItems": 20,
+  "builtAt": "2026-12-04T17:24:26.246Z",
+  "totalItems": 17,
   "categories": {
     "shorts": {
       "id": "shorts",
@@ -192,23 +192,6 @@
           "isShort": true,
           "score": 23,
           "category": "shorts"
-        },
-        {
-          "id": "71GP-Fjsvuc",
-          "type": "video",
-          "source": "youtube",
-          "channelId": "UCN_B2-bdBtmAq-5TOEU63nQ",
-          "channelName": "Fox Factory",
-          "title": "THE SEARCH FOR MILLISECONDS - MITCH GUTHRIE",
-          "description": "",
-          "thumbnail": "https://i.ytimg.com/vi/71GP-Fjsvuc/maxresdefault.jpg",
-          "thumbnailWidth": 1280,
-          "thumbnailHeight": 720,
-          "publishedAt": "2026-11-04T17:12:00Z",
-          "url": "https://www.youtube.com/watch?v=71GP-Fjsvuc",
-          "isShort": true,
-          "score": 7,
-          "category": "shorts"
         }
       ]
     },
@@ -263,9 +246,9 @@
           "channelId": null,
           "channelName": "Pinkbike",
           "title": "Video: What It Took to Win a Downhill World Cup Without a Chain | Gates Belted Purse",
-          "description": "The result came after three years of development involving multiple teams, riders, mechanics and engineers working to make belt-driven bikes competitive at the highest level of downhill racing.( Photos: 2, Comments: 35 )",
+          "description": "The result came after three years of development involving multiple teams, riders, mechanics and engineers working to make belt-driven bikes competitive at the highest level of downhill racing.( Photos: 2, Comments: 41 )",
           "thumbnail": "https://ep1.pinkbike.org/p2pb30585241/p2pb30585241.jpg",
-          "publishedAt": "2026-11-28T11:54:00.000Z",
+          "publishedAt": "2026-11-28T11:48:00.000Z",
           "url": "https://www.pinkbike.com/news/video-what-it-took-to-win-a-downhill-world-cup-without-a-chain.html?trk=rss",
           "categories": [],
           "score": 8,
@@ -310,23 +293,6 @@
           "isShort": false,
           "score": 11,
           "category": "films"
-        },
-        {
-          "id": "Xi2Xs6Ulz8c",
-          "type": "video",
-          "source": "youtube",
-          "channelId": "UCN_B2-bdBtmAq-5TOEU63nQ",
-          "channelName": "Fox Factory",
-          "title": "THE SEARCH FOR MILLISECONDS TRAILER : MITCH GUTHRIE",
-          "description": "Milliseconds make the difference. Victory is in the details.\n\nRed Bull, Ford Racing, and FOX, in association with Anthill Films, present “The Search for Milliseconds.” Go behind the scenes with Mitch Guthrie Jr. and his dedicated team as they turn fractions of a second into victory.\n\nWatch the search for Milliseconds on Redbull TV here: https://www.redbull.tv/en_US/page/page:rrn:content:films:c447128b-cf3e-4ff9-aff5-bb193197ea1a/the-search-for-milliseconds-mitch-guthrie-jr?cid=playlists%3A%3A8492e568-626a-48a3-b0d7-6d11e0f00dc3\n\nCheck out FOX here: https://ca.ridefox.com/\n \n#RideFox #FOX #TheSearchForMilliseconds",
-          "thumbnail": "https://i.ytimg.com/vi/Xi2Xs6Ulz8c/maxresdefault.jpg",
-          "thumbnailWidth": 1280,
-          "thumbnailHeight": 720,
-          "publishedAt": "2026-11-04T16:09:51Z",
-          "url": "https://www.youtube.com/watch?v=Xi2Xs6Ulz8c",
-          "isShort": false,
-          "score": 7,
-          "category": "films"
         }
       ]
     },
@@ -349,23 +315,6 @@
           "url": "https://www.youtube.com/watch?v=mcuCj7258o8",
           "isShort": false,
           "score": 13,
-          "category": "news"
-        },
-        {
-          "id": "AXfli0SiCFk",
-          "type": "video",
-          "source": "youtube",
-          "channelId": "UC2GIHZpQiJy-8286f4lj_cg",
-          "channelName": "Pinkbike",
-          "title": "What Happens When You Ignore the Rules of Downhill Bike Design?",
-          "description": "One of the most unconventional bikes on the Downhill World Cup circuit is proving its worth.\n\nAfter leaving a factory team to pursue his own vision of the ultimate downhill race bike, Reece Wilson teamed up with Gamux to challenge conventional bike design. With a Gates belt drive, gearbox drivetrain, radical geometry, and an unusual cockpit setup, almost nothing about this bike follows the traditional formula.\n\nMade in partnership with Gates\nhttps://go.gates.com/GBD-100K-BELTED-PURSE.html\n\n00:00 The Quest for a Better Downhill Bike\n08:20 Putting the New Bike to the Test\n12:59 Developing the Belt Drive for World Cup Racing\n20:34 The Run That Changed Everything\n23:58 The Team's Breakthrough\n24:40 What's Next for the Bike?",
-          "thumbnail": "https://i.ytimg.com/vi/AXfli0SiCFk/maxresdefault.jpg",
-          "thumbnailWidth": 1280,
-          "thumbnailHeight": 720,
-          "publishedAt": "2026-11-04T16:00:06Z",
-          "url": "https://www.youtube.com/watch?v=AXfli0SiCFk",
-          "isShort": false,
-          "score": 17,
           "category": "news"
         }
       ]
