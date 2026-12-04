@@ -1,6 +1,6 @@
 {
-  "builtAt": "2026-12-03T13:18:25.476Z",
-  "totalItems": 21,
+  "builtAt": "2026-12-04T08:22:49.242Z",
+  "totalItems": 20,
   "categories": {
     "shorts": {
       "id": "shorts",
@@ -209,23 +209,6 @@
           "isShort": true,
           "score": 7,
           "category": "shorts"
-        },
-        {
-          "id": "PlzoHGr74RI",
-          "type": "video",
-          "source": "youtube",
-          "channelId": "UCN_B2-bdBtmAq-5TOEU63nQ",
-          "channelName": "Fox Factory",
-          "title": "Bernard Kerr opening up the 100 footer at Hardline BC.",
-          "description": "",
-          "thumbnail": "https://i.ytimg.com/vi/PlzoHGr74RI/maxresdefault.jpg",
-          "thumbnailWidth": 1280,
-          "thumbnailHeight": 720,
-          "publishedAt": "2026-11-04T00:30:18Z",
-          "url": "https://www.youtube.com/watch?v=PlzoHGr74RI",
-          "isShort": true,
-          "score": 12,
-          "category": "shorts"
         }
       ]
     },
@@ -273,6 +256,21 @@
       "id": "results",
       "label": "Results",
       "items": [
+        {
+          "id": "https://www.pinkbike.com/news/video-what-it-took-to-win-a-downhill-world-cup-without-a-chain.html?trk=rss",
+          "type": "article",
+          "source": "pinkbike",
+          "channelId": null,
+          "channelName": "Pinkbike",
+          "title": "Video: What It Took to Win a Downhill World Cup Without a Chain | Gates Belted Purse",
+          "description": "The result came after three years of development involving multiple teams, riders, mechanics and engineers working to make belt-driven bikes competitive at the highest level of downhill racing.( Photos: 2, Comments: 35 )",
+          "thumbnail": "https://ep1.pinkbike.org/p2pb30585241/p2pb30585241.jpg",
+          "publishedAt": "2026-11-28T11:54:00.000Z",
+          "url": "https://www.pinkbike.com/news/video-what-it-took-to-win-a-downhill-world-cup-without-a-chain.html?trk=rss",
+          "categories": [],
+          "score": 8,
+          "category": "results"
+        },
         {
           "id": "g8pPZsCoYYc",
           "type": "video",
@@ -368,23 +366,6 @@
           "url": "https://www.youtube.com/watch?v=AXfli0SiCFk",
           "isShort": false,
           "score": 17,
-          "category": "news"
-        },
-        {
-          "id": "SbHOtnae7Ks",
-          "type": "video",
-          "source": "youtube",
-          "channelId": "UCOYc6SI_fVrNvoutot7D9IA",
-          "channelName": "Bernard Kerr",
-          "title": "RIDING IN THE DESERT WITH PIVOT",
-          "description": "We heat to Phoenix in the desert to ride with the company and local shops before hardline...what a time!!!!\n\nEnjoy sports fans!\n\n#bksport",
-          "thumbnail": "https://i.ytimg.com/vi/SbHOtnae7Ks/maxresdefault.jpg",
-          "thumbnailWidth": 1280,
-          "thumbnailHeight": 720,
-          "publishedAt": "2026-11-03T17:16:17Z",
-          "url": "https://www.youtube.com/watch?v=SbHOtnae7Ks",
-          "isShort": false,
-          "score": 10,
           "category": "news"
         }
       ]
