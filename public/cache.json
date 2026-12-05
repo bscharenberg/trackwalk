@@ -1,6 +1,6 @@
 {
-  "builtAt": "2026-12-05T16:34:58.091Z",
-  "totalItems": 17,
+  "builtAt": "2026-12-05T22:50:06.432Z",
+  "totalItems": 16,
   "categories": {
     "shorts": {
       "id": "shorts",
@@ -246,9 +246,9 @@
           "channelId": null,
           "channelName": "Pinkbike",
           "title": "Video: What It Took to Win a Downhill World Cup Without a Chain | Gates Belted Purse",
-          "description": "The result came after three years of development involving multiple teams, riders, mechanics and engineers working to make belt-driven bikes competitive at the highest level of downhill racing.( Photos: 2, Comments: 43 )",
+          "description": "The result came after three years of development involving multiple teams, riders, mechanics and engineers working to make belt-driven bikes competitive at the highest level of downhill racing.( Photos: 2, Comments: 45 )",
           "thumbnail": "https://ep1.pinkbike.org/p2pb30585241/p2pb30585241.jpg",
-          "publishedAt": "2026-11-28T11:39:00.000Z",
+          "publishedAt": "2026-11-28T11:38:00.000Z",
           "url": "https://www.pinkbike.com/news/video-what-it-took-to-win-a-downhill-world-cup-without-a-chain.html?trk=rss",
           "categories": [],
           "score": 8,
@@ -270,29 +270,6 @@
           "isShort": false,
           "score": 16,
           "category": "results"
-        }
-      ]
-    },
-    "films": {
-      "id": "films",
-      "label": "Films",
-      "items": [
-        {
-          "id": "hEVZmHa1Cnc",
-          "type": "video",
-          "source": "youtube",
-          "channelId": "UCEJsJ1KnRSiNvOQEU8fwFTQ",
-          "channelName": "MBUK TV",
-          "title": "Can I Survive Schladming's World Cup Track?",
-          "description": "Shredding Schladming! Watch next 👉 https://youtu.be/G4kpoKyBDeY\n\n20 years after his first World Cup DH race at the iconic Schladming Bike Park, Rob brings Tom back to the Austrian Alps! Experience what it’s like to conquer one of the world's most legendary downhill courses aboard modern DH rigs.\n\nWith Tom riding a proper DH bike in genuine alpine terrain for the very first time, this episode is all about bike handling, steep lines, and rapid skill progression. Together, they take on the full spectrum of the bike park—from flowy blue cruisers to brutal, World Cup-ready descents.\nBig thanks to POC for supporting this adventure!\n\nRob's Helmet: The brand-new, ultra-safe POC Barocon Carbon Helmet \n( https://poc.com/en-us/barocon-carbon )\n\nGoggles: POC Zygon Goggles (worn by both riders)\n⏱️ Timestamps / Chapters\n(Add timestamps here to help viewers jump to their favourite sections)\n\n0:00 - Intro & Returning to Schladming\n01:24 - Warm-up laps on the blues\n02:18 - What was it like racing here?\n05:25 Getting steeper!\n07:44 NEW POC Barocon lid check\n09:20 Riding a DH bike is wild!\n11:25 Tackling alpine DH for the first time\n\n🔗 Connect & Follow\n\nSubscribe to MBUK: https://www.youtube.com/@mbuktv\nFollow MBUK on Instagram: www.instagram.com/mbukmagazine\nCheck out POC’s Barocon helmet: https://poc.com/en-us/barocon-carbon\n\n👀 V I D E O S    T O    W A T C H    N E X T :\n\nhttps://youtu.be/B6gIBP1AzR0\nhttps://youtu.be/nvVL16pYBZM\n\n#MountainBiking #MBUK #Schladming #DownhillMTB #POCsports #MTBLife #MTB #MountainBiking #Cycling #MountainBike #BikeLife #DownhillMTB #EnduroMTB #TrailRiding #MTBTech #BikeTech #MountainBikeTech #CyclingTech",
-          "thumbnail": "https://i.ytimg.com/vi/hEVZmHa1Cnc/maxresdefault.jpg",
-          "thumbnailWidth": 1280,
-          "thumbnailHeight": 720,
-          "publishedAt": "2026-11-05T17:00:37Z",
-          "url": "https://www.youtube.com/watch?v=hEVZmHa1Cnc",
-          "isShort": false,
-          "score": 11,
-          "category": "films"
         }
       ]
     },
