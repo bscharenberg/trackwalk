@@ -1,6 +1,6 @@
 {
-  "builtAt": "2026-12-07T02:52:27.523Z",
-  "totalItems": 16,
+  "builtAt": "2026-12-07T13:07:41.053Z",
+  "totalItems": 15,
   "categories": {
     "shorts": {
       "id": "shorts",
@@ -239,21 +239,6 @@
       "id": "results",
       "label": "Results",
       "items": [
-        {
-          "id": "https://www.pinkbike.com/news/video-what-it-took-to-win-a-downhill-world-cup-without-a-chain.html?trk=rss",
-          "type": "article",
-          "source": "pinkbike",
-          "channelId": null,
-          "channelName": "Pinkbike",
-          "title": "Video: What It Took to Win a Downhill World Cup Without a Chain | Gates Belted Purse",
-          "description": "The result came after three years of development involving multiple teams, riders, mechanics and engineers working to make belt-driven bikes competitive at the highest level of downhill racing.( Photos: 2, Comments: 46 )",
-          "thumbnail": "https://ep1.pinkbike.org/p2pb30585241/p2pb30585241.jpg",
-          "publishedAt": "2026-11-28T11:32:00.000Z",
-          "url": "https://www.pinkbike.com/news/video-what-it-took-to-win-a-downhill-world-cup-without-a-chain.html?trk=rss",
-          "categories": [],
-          "score": 8,
-          "category": "results"
-        },
         {
           "id": "g8pPZsCoYYc",
           "type": "video",
