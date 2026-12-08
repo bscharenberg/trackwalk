@@ -1,6 +1,6 @@
 {
-  "builtAt": "2026-12-07T13:07:41.053Z",
-  "totalItems": 15,
+  "builtAt": "2026-12-08T02:37:34.445Z",
+  "totalItems": 16,
   "categories": {
     "shorts": {
       "id": "shorts",
@@ -255,6 +255,29 @@
           "isShort": false,
           "score": 16,
           "category": "results"
+        }
+      ]
+    },
+    "films": {
+      "id": "films",
+      "label": "Films",
+      "items": [
+        {
+          "id": "UCjwI5NtfU8",
+          "type": "video",
+          "source": "youtube",
+          "channelId": "UCgwpS_N4DQDYsip73rsQ6iA",
+          "channelName": "Downtime Podcast",
+          "title": "From Lockdown Dirt Jumps to Downhill World Champion at 17 | Tilly Boadle",
+          "description": "At just 17, Tilly Boadle became Junior Downhill World Champion in her first World Cup season. Just months earlier, a serious shoulder injury had threatened to derail everything.\n\nAnd it wasn't long ago that she was chasing a future in football.\n\nTilly joins Chris on the Downtime Podcast to share her incredible journey from lockdown dirt jumps in Australia to winning the rainbow jersey at Val di Sole.\n\nWe get into her rapid rise through downhill racing, joining the COMMENCAL SCHWALBE by LES ORRES World Cup team, the injury and rehabilitation that tested her confidence, and the mindset that helped her become World Champion.\n\nTilly also talks about learning from teammates Vali Höll and Lisa Baumann, overcoming fear, visualising success, rediscovering the fun of riding and taking her first Junior World Cup victory at Lake Placid.\n\nAn incredible debut season, and a fascinating insight into one of downhill mountain biking's most exciting young talents.\n\nWhat impressed you most about Tilly's first World Cup season? Let us know in the comments!\n\n#TillyBoadle #DownhillMTB #DowntimePodcast\n\nPhoto Credit: Sven Martin\nPodcast Stuff\n\nPatreon\n\nYou can support the podcast to help it keep going and improving by heading over to https://www.patreon.com/downtimepodcast/\n\nMerch\n\nIf you want to support the podcast, and represent, then my webstore is the place to head. All products are 100% organic, shipped without plastics, and made with a supply chain that's using renewable energy. So check it out now over at https://downtimepodcast.teemill.com/\n\nNewsletter\n\nIf you want a bit more Downtime in your life, then you can join my newsletter where I’ll provide you with a bit of behind the scenes info on the podcast, interesting bits and pieces from around the mountain bike world, some mini-reviews of products that I’ve been using and like, partner offers and more. You can do that over at https://www.downtimepodcast.com/newsletter/\n\nAre you enjoying the podcast? If so, then don’t forget to follow it. Each episode will get delivered to your device as soon as it’s available and it's totally free. You'll find all the links you need at https://www.downtimepodcast.com/follow-podcast/ You can find us on Apple Podcast, Spotify, Google and most of the podcast apps out there. \n\nOur back catalogue of amazing episodes is available at https://www.downtimepodcast.com/episodes/\n\n#mountainbike #downtimepodcast #mtbpodcast",
+          "thumbnail": "https://i.ytimg.com/vi/UCjwI5NtfU8/maxresdefault.jpg",
+          "thumbnailWidth": 1280,
+          "thumbnailHeight": 720,
+          "publishedAt": "2026-12-07T18:00:22Z",
+          "url": "https://www.youtube.com/watch?v=UCjwI5NtfU8",
+          "isShort": false,
+          "score": 14,
+          "category": "films"
         }
       ]
     },
