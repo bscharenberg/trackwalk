@@ -1,6 +1,6 @@
 {
-  "builtAt": "2026-12-08T02:56:30.944Z",
-  "totalItems": 16,
+  "builtAt": "2026-12-08T14:13:58.689Z",
+  "totalItems": 17,
   "categories": {
     "shorts": {
       "id": "shorts",
@@ -199,6 +199,23 @@
       "id": "race-runs",
       "label": "Race runs",
       "items": [
+        {
+          "id": "zok8OB6v4SQ",
+          "type": "video",
+          "source": "youtube",
+          "channelId": "UCcX5xwMOCt92bi0dmspMFQw",
+          "channelName": "Vital MTB",
+          "title": "ALL THE RAWS - 2026 World Cup Downhill Insanity",
+          "description": "VITAL RAW! The best World Cup Downhill mountain bike action from 2026.\n\nContents\n0:00 - South Korea World Cup DH\n20:08 - Leogang, Austria World Cup DH\n39:21 - Lenzerheide, Switzerland World Cup DH\n59:22 - Les Gets, France World Cup DH\n1:18:43 - Val di Sole World Champs 1\n1:33:20 - Val di Sole World Champs 2\n1:48:33 - Whistler, BC World Cup DH\n2:09:54 - Lake Placid, NY World Cup DH",
+          "thumbnail": "https://i.ytimg.com/vi/zok8OB6v4SQ/maxresdefault.jpg",
+          "thumbnailWidth": 1280,
+          "thumbnailHeight": 720,
+          "publishedAt": "2026-12-08T03:15:41Z",
+          "url": "https://www.youtube.com/watch?v=zok8OB6v4SQ",
+          "isShort": false,
+          "score": 19,
+          "category": "race-runs"
+        },
         {
           "id": "BHBGeqjjSz4",
           "type": "video",
