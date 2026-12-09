@@ -1,6 +1,6 @@
 {
-  "builtAt": "2026-12-08T14:13:58.689Z",
-  "totalItems": 17,
+  "builtAt": "2026-12-09T00:57:17.213Z",
+  "totalItems": 18,
   "categories": {
     "shorts": {
       "id": "shorts",
@@ -256,6 +256,23 @@
       "id": "results",
       "label": "Results",
       "items": [
+        {
+          "id": "uLgPifSNBAE",
+          "type": "video",
+          "source": "youtube",
+          "channelId": "UCN_B2-bdBtmAq-5TOEU63nQ",
+          "channelName": "Fox Factory",
+          "title": "No Holding Back - EDR 2026 Season Wrap | FOX",
+          "description": "Six World Cup rounds. One World Championship. More than 30 timed stages. Around 100 hours on course. All coming down to just four hours of racing.\n\nThe 2026 season saw @FOX deliver four World Cup wins, nine podium finishes and 28 stage wins.\n\nFrom Alex Rudeau’s opening victory in Loudenvielle to Morgane Charre’s hometown win in Morillon, Slawomir Lukasik’s victory in Leogang and Ryan Gilchrist claiming the World Championship rainbow stripes, it was a season defined by hard work, commitment and pushing it all the way to the finish corral.\n\nBehind every result were big days out, demanding liaisons and countless hours of work from the pits to the saddle.\n\nVC: Thomas Theunissen\n\n#FOX #RIDEFOX",
+          "thumbnail": "https://i.ytimg.com/vi/uLgPifSNBAE/maxresdefault.jpg",
+          "thumbnailWidth": 1280,
+          "thumbnailHeight": 720,
+          "publishedAt": "2026-12-08T16:03:50Z",
+          "url": "https://www.youtube.com/watch?v=uLgPifSNBAE",
+          "isShort": false,
+          "score": 16,
+          "category": "results"
+        },
         {
           "id": "g8pPZsCoYYc",
           "type": "video",
