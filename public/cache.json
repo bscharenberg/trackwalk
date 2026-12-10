@@ -1,6 +1,6 @@
 {
-  "builtAt": "2026-12-10T03:39:08.435Z",
-  "totalItems": 18,
+  "builtAt": "2026-12-10T18:54:46.882Z",
+  "totalItems": 19,
   "categories": {
     "shorts": {
       "id": "shorts",
@@ -319,6 +319,21 @@
       "id": "news",
       "label": "News",
       "items": [
+        {
+          "id": "https://www.pinkbike.com/news/video-orbea-fmd-racing-releases-trailer-for-how-we-roll-season-5.html?trk=rss",
+          "type": "article",
+          "source": "pinkbike",
+          "channelId": null,
+          "channelName": "Pinkbike",
+          "title": "Video: Orbea FMD Racing Releases Trailer for 'How We Roll Season 5'",
+          "description": "We look forward to watching and finding out what really happened to lead to such big changes this off-season.( Photos: 2, Comments: 16 )",
+          "thumbnail": "https://ep1.pinkbike.org/p2pb30608186/p2pb30608186.jpg",
+          "publishedAt": "2026-12-09T11:53:00.000Z",
+          "url": "https://www.pinkbike.com/news/video-orbea-fmd-racing-releases-trailer-for-how-we-roll-season-5.html?trk=rss",
+          "categories": [],
+          "score": 10,
+          "category": "news"
+        },
         {
           "id": "mcuCj7258o8",
           "type": "video",
