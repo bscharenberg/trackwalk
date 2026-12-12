@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-12T02:51:18.529Z",
+  "builtAt": "2026-12-12T17:59:35.501Z",
   "totalItems": 19,
   "categories": {
     "shorts": {
@@ -232,23 +232,6 @@
           "isShort": false,
           "score": 11,
           "category": "race-runs"
-        },
-        {
-          "id": "wIIOWslEnVo",
-          "type": "video",
-          "source": "youtube",
-          "channelId": "UCcX5xwMOCt92bi0dmspMFQw",
-          "channelName": "Vital MTB",
-          "title": "Thoughts on World Cup Downhill Content - Vital’s B Practice Podcast",
-          "description": "Tanner Stephens, Dakotah Norton, and Jason Schroeder bring you an off-season podcast to discuss the 2027 World Cup downhill schedule, thoughts on media coverage around races and what could be better, and a bunch of hot-take style questions. Enjoy.\n\nThese awesome brands make The B Practice Podcast possible!\n @MaxxisTiresUSA  \n @jensonusabicycles\n @burgtecltd ​\n\n👕 - Vital Merch - https://merch.vitalmedianet.com/collections/vital-mtb\n⚙️ - Vital MTB Tech Discussions - https://www.vitalmtb.com/forums/VitalMTB/The-Hub,2 \n\n❤️ Follow us on Social ❤️\n✅  Instagram - https://www.instagram.com/vitalmtb/\n✅  Facebook - https://www.facebook.com/VitalMTB\n\n#MTB #bike #mountainbike\n\n00:00 Dirt Bike vs. Downhill: Who Makes More Prize Money?\n04:15 The Best and Worst MTB Content Lately\n13:20 Breaking Down the 2027 World Cup Schedule\n14:55 What's Changing at Les Gets?\n16:30 The Morzine Valley and Lift Situation\n20:00 World Cup Locations and the Future of the Series\n22:00 Should Whistler Host the World Cup Finals?\n24:10 What's Next for the U.S. Open?\n26:00 Are Repeated World Cup Venues Making DH Boring?\n31:50 Is World Cup Media Coverage Getting Worse?\n34:00 What Makes Good Mountain Bike Content?\n44:20 What Do Racers Want From MTB Media?\n56:00 What MTB Media Can Learn From Moto and Surf\n01:00:20 What's the Most Important Geometry Number?\n01:03:00 Training for Gravity Riding\n01:05:00 Strength vs. Fitness for Downhill\n01:09:00 The Mental Fatigue of Riding and Bike Testing\n01:16:10 Winter Riding Plans and Staying Active\n01:19:10 Wrapping Up",
-          "thumbnail": "https://i.ytimg.com/vi/wIIOWslEnVo/maxresdefault.jpg",
-          "thumbnailWidth": 1280,
-          "thumbnailHeight": 720,
-          "publishedAt": "2026-11-12T13:00:24Z",
-          "url": "https://www.youtube.com/watch?v=wIIOWslEnVo",
-          "isShort": false,
-          "score": 19,
-          "category": "race-runs"
         }
       ]
     },
@@ -320,6 +303,21 @@
       "label": "News",
       "items": [
         {
+          "id": "https://www.pinkbike.com/news/video-pushing-limits-at-gracey-hemstreets-pre-hardline-womens-progression-event-project-17.html?trk=rss",
+          "type": "article",
+          "source": "pinkbike",
+          "channelId": null,
+          "channelName": "Pinkbike",
+          "title": "Video: Pushing Limits at Gracey Hemstreet's Pre-Hardline Women's Progression Event 'Project 17'",
+          "description": "Four days at Coast Gravity Park on the Sunshine Coast, BC, bringing together invited riders from around the world.( Comments: 2 )",
+          "thumbnail": "https://ep1.pinkbike.org/p2pb30616926/p2pb30616926.jpg",
+          "publishedAt": "2026-12-12T11:59:00.000Z",
+          "url": "https://www.pinkbike.com/news/video-pushing-limits-at-gracey-hemstreets-pre-hardline-womens-progression-event-project-17.html?trk=rss",
+          "categories": [],
+          "score": 13,
+          "category": "news"
+        },
+        {
           "id": "https://www.pinkbike.com/news/video-orbea-fmd-racing-releases-trailer-for-how-we-roll-season-5.html?trk=rss",
           "type": "article",
           "source": "pinkbike",
@@ -328,7 +326,7 @@
           "title": "Video: Orbea FMD Racing Releases Trailer for 'How We Roll Season 5'",
           "description": "We look forward to watching and finding out what really happened to lead to such big changes this off-season.( Photos: 2, Comments: 26 )",
           "thumbnail": "https://ep1.pinkbike.org/p2pb30608186/p2pb30608186.jpg",
-          "publishedAt": "2026-12-09T11:39:00.000Z",
+          "publishedAt": "2026-12-09T11:33:00.000Z",
           "url": "https://www.pinkbike.com/news/video-orbea-fmd-racing-releases-trailer-for-how-we-roll-season-5.html?trk=rss",
           "categories": [],
           "score": 10,
