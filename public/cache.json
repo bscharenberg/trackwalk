@@ -1,6 +1,6 @@
 {
-  "builtAt": "2026-12-13T23:06:14.756Z",
-  "totalItems": 19,
+  "builtAt": "2026-12-14T10:40:33.111Z",
+  "totalItems": 18,
   "categories": {
     "shorts": {
       "id": "shorts",
@@ -309,27 +309,12 @@
           "channelId": null,
           "channelName": "Pinkbike",
           "title": "Video: Pushing Limits at Gracey Hemstreet's Pre-Hardline Women's Progression Event 'Project 17'",
-          "description": "Four days at Coast Gravity Park on the Sunshine Coast, BC, bringing together invited riders from around the world.( Comments: 8 )",
+          "description": "Four days at Coast Gravity Park on the Sunshine Coast, BC, bringing together invited riders from around the world.( Comments: 10 )",
           "thumbnail": "https://ep1.pinkbike.org/p2pb30616926/p2pb30616926.jpg",
-          "publishedAt": "2026-12-12T11:57:00.000Z",
+          "publishedAt": "2026-12-12T11:56:00.000Z",
           "url": "https://www.pinkbike.com/news/video-pushing-limits-at-gracey-hemstreets-pre-hardline-womens-progression-event-project-17.html?trk=rss",
           "categories": [],
           "score": 13,
-          "category": "news"
-        },
-        {
-          "id": "https://www.pinkbike.com/news/video-orbea-fmd-racing-releases-trailer-for-how-we-roll-season-5.html?trk=rss",
-          "type": "article",
-          "source": "pinkbike",
-          "channelId": null,
-          "channelName": "Pinkbike",
-          "title": "Video: Orbea FMD Racing Releases Trailer for 'How We Roll Season 5'",
-          "description": "We look forward to watching and finding out what really happened to lead to such big changes this off-season.( Photos: 2, Comments: 27 )",
-          "thumbnail": "https://ep1.pinkbike.org/p2pb30608186/p2pb30608186.jpg",
-          "publishedAt": "2026-12-09T11:31:00.000Z",
-          "url": "https://www.pinkbike.com/news/video-orbea-fmd-racing-releases-trailer-for-how-we-roll-season-5.html?trk=rss",
-          "categories": [],
-          "score": 10,
           "category": "news"
         },
         {
