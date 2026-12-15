@@ -1,6 +1,6 @@
 {
-  "builtAt": "2026-12-14T10:40:33.111Z",
-  "totalItems": 18,
+  "builtAt": "2026-12-15T07:56:50.429Z",
+  "totalItems": 21,
   "categories": {
     "shorts": {
       "id": "shorts",
@@ -200,6 +200,23 @@
       "label": "Race runs",
       "items": [
         {
+          "id": "3r7Eh5j-21U",
+          "type": "video",
+          "source": "youtube",
+          "channelId": "UCgwpS_N4DQDYsip73rsQ6iA",
+          "channelName": "Downtime Podcast",
+          "title": "The year everything changed | 2026 Downhill Season Wrapped",
+          "description": "2026 changed World Cup downhill racing. Asa Vermette made history in his first Elite season, Vali Höll dominated once again, and a new generation of riders announced themselves on the biggest stage.\n\nBut what do the results really tell us?\n\nMTB coach and analyst Chris Kilmurray joins Chris Hall on the Downtime Podcast to break down the 2026 UCI Downhill World Cup season, digging into the race results, sector times, qualifying performances and trends that could shape 2027.\n\nWe get into Vermette's incredible rookie season, Höll's dominance and whether she's beatable, the rise of Max Alran, Jordan Williams and the next generation, plus the extraordinary junior talent coming through.\n\nWe also look behind the results at team performance, tyres, suspension, budgets and why World Cup downhill is becoming more competitive and unforgiving than ever.\n\nWho's going to dominate downhill in 2027? Let us know your predictions below.\n\n#DownhillMTB #WorldCupDH #DowntimePodcast\n\nPodcast Stuff\n\nPatreon\n\nYou can support the podcast to help it keep going and improving by heading over to https://www.patreon.com/downtimepodcast/\n\nMerch\n\nIf you want to support the podcast, and represent, then my webstore is the place to head. All products are 100% organic, shipped without plastics, and made with a supply chain that's using renewable energy. So check it out now over at https://downtimepodcast.teemill.com/\n\nNewsletter\n\nIf you want a bit more Downtime in your life, then you can join my newsletter where I’ll provide you with a bit of behind the scenes info on the podcast, interesting bits and pieces from around the mountain bike world, some mini-reviews of products that I’ve been using and like, partner offers and more. You can do that over at https://www.downtimepodcast.com/newsletter/\n\nAre you enjoying the podcast? If so, then don’t forget to follow it. Each episode will get delivered to your device as soon as it’s available and it's totally free. You'll find all the links you need at https://www.downtimepodcast.com/follow-podcast/ You can find us on Apple Podcast, Spotify, Google and most of the podcast apps out there. \n\nOur back catalogue of amazing episodes is available at https://www.downtimepodcast.com/episodes/\n\n#mountainbike #downtimepodcast #mtbpodcast",
+          "thumbnail": "https://i.ytimg.com/vi/3r7Eh5j-21U/maxresdefault.jpg",
+          "thumbnailWidth": 1280,
+          "thumbnailHeight": 720,
+          "publishedAt": "2026-12-14T18:00:07Z",
+          "url": "https://www.youtube.com/watch?v=3r7Eh5j-21U",
+          "isShort": false,
+          "score": 25,
+          "category": "race-runs"
+        },
+        {
           "id": "zok8OB6v4SQ",
           "type": "video",
           "source": "youtube",
@@ -303,15 +320,45 @@
       "label": "News",
       "items": [
         {
+          "id": "https://www.pinkbike.com/news/video-race-across-the-world-with-orbea-fmd-racing-in-how-we-roll-s5-e1.html?trk=rss",
+          "type": "article",
+          "source": "pinkbike",
+          "channelId": null,
+          "channelName": "Pinkbike",
+          "title": "Video: Race Across the World with Orbea FMD Racing in 'How We Roll S5 E1'",
+          "description": "Inside the pre-season preparation of Orbea FMD Racing as riders, engineers, and staff unite to kick off a brand-new gravity campaign.( Photos: 5, Comments: 22 )",
+          "thumbnail": "https://ep1.pinkbike.org/p2pb30614704/p2pb30614704.jpg",
+          "publishedAt": "2026-12-14T11:56:00.000Z",
+          "url": "https://www.pinkbike.com/news/video-race-across-the-world-with-orbea-fmd-racing-in-how-we-roll-s5-e1.html?trk=rss",
+          "categories": [],
+          "score": 11,
+          "category": "news"
+        },
+        {
+          "id": "https://www.pinkbike.com/news/video-how-luke-meier-smith-won-the-lake-placid-world-cup.html?trk=rss",
+          "type": "article",
+          "source": "pinkbike",
+          "channelId": null,
+          "channelName": "Pinkbike",
+          "title": "Video: How Luke Meier-Smith Won the Lake Placid World Cup",
+          "description": "Luke Meier-Smith breaks down his winning ride at this year's Lake Placid World Cup.( Comments: 8 )",
+          "thumbnail": "https://ep1.pinkbike.org/p2pb30365902/p2pb30365902.jpg",
+          "publishedAt": "2026-12-14T11:54:00.000Z",
+          "url": "https://www.pinkbike.com/news/video-how-luke-meier-smith-won-the-lake-placid-world-cup.html?trk=rss",
+          "categories": [],
+          "score": 10,
+          "category": "news"
+        },
+        {
           "id": "https://www.pinkbike.com/news/video-pushing-limits-at-gracey-hemstreets-pre-hardline-womens-progression-event-project-17.html?trk=rss",
           "type": "article",
           "source": "pinkbike",
           "channelId": null,
           "channelName": "Pinkbike",
           "title": "Video: Pushing Limits at Gracey Hemstreet's Pre-Hardline Women's Progression Event 'Project 17'",
-          "description": "Four days at Coast Gravity Park on the Sunshine Coast, BC, bringing together invited riders from around the world.( Comments: 10 )",
+          "description": "Four days at Coast Gravity Park on the Sunshine Coast, BC, bringing together invited riders from around the world.( Comments: 11 )",
           "thumbnail": "https://ep1.pinkbike.org/p2pb30616926/p2pb30616926.jpg",
-          "publishedAt": "2026-12-12T11:56:00.000Z",
+          "publishedAt": "2026-12-12T11:50:00.000Z",
           "url": "https://www.pinkbike.com/news/video-pushing-limits-at-gracey-hemstreets-pre-hardline-womens-progression-event-project-17.html?trk=rss",
           "categories": [],
           "score": 13,
