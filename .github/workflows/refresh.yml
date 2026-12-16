@@ -15,12 +15,10 @@ on:
     # the 10,000/day limit. build-cache.js no-ops the commit when nothing changed, so extra runs
     # cannot churn history.
     - cron: '13,43 * * * *'
+  # PBI 60: workers/refresh-cron starts this via workflow_dispatch every 15 minutes from a
+  # Cloudflare Cron Trigger, which (unlike GitHub's scheduler) actually runs on time. The
+  # schedule above stays as a backstop in case the Worker or its token lapses.
   workflow_dispatch:
-  # PBI 60: workers/refresh-cron fires this every 15 minutes from a Cloudflare Cron Trigger,
-  # which (unlike GitHub's scheduler) actually runs on time. The schedule above stays as a
-  # backstop in case the Worker or its token lapses.
-  repository_dispatch:
-    types: [refresh-cache]
 
 # Overlapping runs would race on the push. Queue them instead (never cancel a run mid-push).
 concurrency:

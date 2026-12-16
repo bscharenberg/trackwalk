@@ -9,7 +9,7 @@
 | Health check + curator (Phase 1) | Scheduled cloud task, plus `health-check.yml` backstop | Mon | "Trackwalk weekly" issue, curator log PR on `bot/curator-log` | Built. Needs merge + task created |
 | **Growth brief** (new, `.claude/agents/growth.md`) | Scheduled cloud task | Thu | `drafts/growth/<WEEK>.md` on `bot/drafts`, linked from the weekly issue. Never posts. | Built. Needs task created |
 | 2027 season rollover (job 3) | One-off | Now: the 2027 calendar is out | PR | Not started |
-| Content refresh, PBI 60 | `workers/refresh-cron` (Cloudflare Cron) → `repository_dispatch` | every 15 min | Same as today | Built. Needs PAT + deploy |
+| Content refresh, PBI 60 | `workers/refresh-cron` (Cloudflare Cron) → `workflow_dispatch` | every 15 min | Same as today | Built. Needs PAT + deploy |
 | Data roadmap Phase 1 (rider identity) | This home box (needs `data/raw/`) | One-off build | PR | Raw cache rebuilt; build not started |
 
 The growth brief is the "worker that grows presence and reach." It plans the week (moment, up to 3 posts with every number computed per `social.md`, one distribution move, one reach lever from the backlog) and asks Bryon to log an `Outcome:` line so the next week can learn from it. It follows §7 below, and §8c level 1: drafts only.

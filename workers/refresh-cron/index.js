@@ -2,15 +2,15 @@
  * refresh-cron — PBI 60.
  *
  * GitHub drops most `schedule:` runs of refresh.yml (measured 2026-12-16: 11 of 336 slots in
- * 7 days, 3%, gaps up to 21h). Cloudflare Cron Triggers fire reliably, so this Worker asks
- * GitHub to run the refresh via `repository_dispatch` every 15 minutes.
+ * 7 days, 3%, gaps up to 21h). Cloudflare Cron Triggers fire reliably, so this Worker starts
+ * refresh.yml through its existing `workflow_dispatch` trigger every 15 minutes.
  *
- * Secret (set with `npx wrangler secret put GITHUB_TOKEN`): a fine-grained PAT, this repo
- * only, permission "Contents: read and write" (repository_dispatch needs it). Nothing else.
- *
- * It only triggers the workflow. It never sees feed data and has no other GitHub access.
+ * Secret (set with `npx wrangler secret put GITHUB_TOKEN`): a fine-grained PAT, this repo only,
+ * permission "Actions: read and write" and nothing else. That can start and cancel workflow
+ * runs but cannot write code, so a leaked token can't touch main. Give it an expiry; if it
+ * lapses, refresh.yml's own schedule is the (slow) backstop and the health check shows the gap.
  */
-const REPO = 'bscharenberg/trackwalk'
+const URL = 'https://api.github.com/repos/bscharenberg/trackwalk/actions/workflows/refresh.yml/dispatches'
 
 export default {
   async scheduled(_event, env, ctx) {
@@ -19,7 +19,7 @@ export default {
 }
 
 async function dispatch(env) {
-  const res = await fetch(`https://api.github.com/repos/${REPO}/dispatches`, {
+  const res = await fetch(URL, {
     method: 'POST',
     headers: {
       Authorization: `Bearer ${env.GITHUB_TOKEN}`,
@@ -27,8 +27,8 @@ async function dispatch(env) {
       'User-Agent': 'trackwalk-refresh-cron',
       'X-GitHub-Api-Version': '2022-11-28',
     },
-    body: JSON.stringify({ event_type: 'refresh-cache' }),
+    body: JSON.stringify({ ref: 'main' }),
   })
-  // 204 is success. Anything else shows in `wrangler tail` and the Worker's logs.
-  if (res.status !== 204) console.error('dispatch failed', res.status, await res.text())
+  // 204 is success. Log the status only; anything else shows in `wrangler tail`.
+  if (res.status !== 204) console.error('dispatch failed', res.status)
 }
