@@ -1,6 +1,6 @@
 {
-  "builtAt": "2026-12-16T03:41:10.487Z",
-  "totalItems": 21,
+  "builtAt": "2026-12-16T14:52:02.972Z",
+  "totalItems": 22,
   "categories": {
     "shorts": {
       "id": "shorts",
@@ -200,6 +200,23 @@
       "label": "Race runs",
       "items": [
         {
+          "id": "VvsL39xePWw",
+          "type": "video",
+          "source": "youtube",
+          "channelId": "UCcX5xwMOCt92bi0dmspMFQw",
+          "channelName": "Vital MTB",
+          "title": "Which DH Racer Threw the Most Away in 2026?",
+          "description": "We dig into the results of the 2026 UCI Mountain Bike World Cup to see which racers were on a podium pace, only to throw it all away before the finish.\n\nFootage from Vital RAW, Vital's The Weekend, Vital Suspension Slow Motion videos and Vital Tech Director, Jason Schroeder from the finish line at the Whistler World Cup.",
+          "thumbnail": "https://i.ytimg.com/vi/VvsL39xePWw/maxresdefault.jpg",
+          "thumbnailWidth": 1280,
+          "thumbnailHeight": 720,
+          "publishedAt": "2026-12-16T14:42:02Z",
+          "url": "https://www.youtube.com/watch?v=VvsL39xePWw",
+          "isShort": false,
+          "score": 14,
+          "category": "race-runs"
+        },
+        {
           "id": "3r7Eh5j-21U",
           "type": "video",
           "source": "youtube",
@@ -328,7 +345,7 @@
           "title": "Video: Race Across the World with Orbea FMD Racing in 'How We Roll S5 E1'",
           "description": "Inside the pre-season preparation of Orbea FMD Racing as riders, engineers, and staff unite to kick off a brand-new gravity campaign.( Photos: 5, Comments: 23 )",
           "thumbnail": "https://ep1.pinkbike.org/p2pb30614704/p2pb30614704.jpg",
-          "publishedAt": "2026-12-14T11:48:00.000Z",
+          "publishedAt": "2026-12-14T11:46:00.000Z",
           "url": "https://www.pinkbike.com/news/video-race-across-the-world-with-orbea-fmd-racing-in-how-we-roll-s5-e1.html?trk=rss",
           "categories": [],
           "score": 11,
@@ -343,7 +360,7 @@
           "title": "Video: How Luke Meier-Smith Won the Lake Placid World Cup",
           "description": "Luke Meier-Smith breaks down his winning ride at this year's Lake Placid World Cup.( Comments: 9 )",
           "thumbnail": "https://ep1.pinkbike.org/p2pb30365902/p2pb30365902.jpg",
-          "publishedAt": "2026-12-14T11:46:00.000Z",
+          "publishedAt": "2026-12-14T11:44:00.000Z",
           "url": "https://www.pinkbike.com/news/video-how-luke-meier-smith-won-the-lake-placid-world-cup.html?trk=rss",
           "categories": [],
           "score": 10,
@@ -358,7 +375,7 @@
           "title": "Video: Pushing Limits at Gracey Hemstreet's Pre-Hardline Women's Progression Event 'Project 17'",
           "description": "Four days at Coast Gravity Park on the Sunshine Coast, BC, bringing together invited riders from around the world.( Comments: 11 )",
           "thumbnail": "https://ep1.pinkbike.org/p2pb30616926/p2pb30616926.jpg",
-          "publishedAt": "2026-12-12T11:42:00.000Z",
+          "publishedAt": "2026-12-12T11:40:00.000Z",
           "url": "https://www.pinkbike.com/news/video-pushing-limits-at-gracey-hemstreets-pre-hardline-womens-progression-event-project-17.html?trk=rss",
           "categories": [],
           "score": 13,
