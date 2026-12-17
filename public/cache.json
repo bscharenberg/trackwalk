@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-17T13:30:33.251Z",
+  "builtAt": "2026-12-17T13:45:39.155Z",
   "totalItems": 21,
   "categories": {
     "shorts": {
@@ -337,6 +337,21 @@
       "label": "News",
       "items": [
         {
+          "id": "https://www.pinkbike.com/news/beyond-gravity-announces-athlete-roster-changes-and-next-gen-race-expansion.html?trk=rss",
+          "type": "article",
+          "source": "pinkbike",
+          "channelId": null,
+          "channelName": "Pinkbike",
+          "title": "Beyond Gravity Announces Athlete Roster Changes & Next Gen Race Expansion",
+          "description": "Beyond Gravity has shared several updates for its 2027 event at Maydena Bike Park, including the withdrawal of Vali Höll from the rider list.( Photos: 1 )",
+          "thumbnail": "https://ep1.pinkbike.org/p2pb29305387/p2pb29305387.jpg",
+          "publishedAt": "2026-12-17T11:57:00.000Z",
+          "url": "https://www.pinkbike.com/news/beyond-gravity-announces-athlete-roster-changes-and-next-gen-race-expansion.html?trk=rss",
+          "categories": [],
+          "score": 15,
+          "category": "news"
+        },
+        {
           "id": "https://www.pinkbike.com/news/video-race-across-the-world-with-orbea-fmd-racing-in-how-we-roll-s5-e1.html?trk=rss",
           "type": "article",
           "source": "pinkbike",
@@ -345,25 +360,10 @@
           "title": "Video: Race Across the World with Orbea FMD Racing in 'How We Roll S5 E1'",
           "description": "Inside the pre-season preparation of Orbea FMD Racing as riders, engineers, and staff unite to kick off a brand-new gravity campaign.( Photos: 5, Comments: 23 )",
           "thumbnail": "https://ep1.pinkbike.org/p2pb30614704/p2pb30614704.jpg",
-          "publishedAt": "2026-12-14T11:33:00.000Z",
+          "publishedAt": "2026-12-14T11:32:00.000Z",
           "url": "https://www.pinkbike.com/news/video-race-across-the-world-with-orbea-fmd-racing-in-how-we-roll-s5-e1.html?trk=rss",
           "categories": [],
           "score": 11,
-          "category": "news"
-        },
-        {
-          "id": "https://www.pinkbike.com/news/video-how-luke-meier-smith-won-the-lake-placid-world-cup.html?trk=rss",
-          "type": "article",
-          "source": "pinkbike",
-          "channelId": null,
-          "channelName": "Pinkbike",
-          "title": "Video: How Luke Meier-Smith Won the Lake Placid World Cup",
-          "description": "Luke Meier-Smith breaks down his winning ride at this year's Lake Placid World Cup.( Comments: 9 )",
-          "thumbnail": "https://ep1.pinkbike.org/p2pb30365902/p2pb30365902.jpg",
-          "publishedAt": "2026-12-14T11:31:00.000Z",
-          "url": "https://www.pinkbike.com/news/video-how-luke-meier-smith-won-the-lake-placid-world-cup.html?trk=rss",
-          "categories": [],
-          "score": 10,
           "category": "news"
         },
         {
