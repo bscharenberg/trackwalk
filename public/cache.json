@@ -1,6 +1,6 @@
 {
-  "builtAt": "2026-12-17T16:30:31.850Z",
-  "totalItems": 22,
+  "builtAt": "2026-12-17T16:46:06.079Z",
+  "totalItems": 23,
   "categories": {
     "shorts": {
       "id": "shorts",
@@ -331,6 +331,21 @@
       "label": "Films",
       "items": [
         {
+          "id": "https://www.pinkbike.com/news/video-incredible-scenes-from-the-2026-dh-world-cup-season-in-the-fox-x-sleeper-shreddit.html?trk=rss",
+          "type": "article",
+          "source": "pinkbike",
+          "channelId": null,
+          "channelName": "Pinkbike",
+          "title": "Video: Incredible Scenes from the 2026 DH World Cup Season in the Fox x Sleeper Shreddit",
+          "description": "Fox celebrates a successful season with a Sleeper shreddit collaboration.",
+          "thumbnail": "https://ep1.pinkbike.org/p2pb30634279/p2pb30634279.jpg",
+          "publishedAt": "2026-12-17T11:58:00.000Z",
+          "url": "https://www.pinkbike.com/news/video-incredible-scenes-from-the-2026-dh-world-cup-season-in-the-fox-x-sleeper-shreddit.html?trk=rss",
+          "categories": [],
+          "score": 8,
+          "category": "films"
+        },
+        {
           "id": "UCjwI5NtfU8",
           "type": "video",
           "source": "youtube",
@@ -362,7 +377,7 @@
           "title": "Video: Kaos Seagrave and the Future in 'How We Roll' S5 E2",
           "description": "Some riders follow the structure of racing, while others find their own way through chaos, creativity, and a little bit of madness.( Photos: 5, Comments: 1 )",
           "thumbnail": "https://ep1.pinkbike.org/p2pb30631064/p2pb30631064.jpg",
-          "publishedAt": "2026-12-17T11:57:00.000Z",
+          "publishedAt": "2026-12-17T11:56:00.000Z",
           "url": "https://www.pinkbike.com/news/video-how-we-roll--season-5--ep-02-kaos-and-the-future-embargo-1217-7am-pt.html?trk=rss",
           "categories": [],
           "score": 10,
@@ -377,7 +392,7 @@
           "title": "Beyond Gravity Announces Athlete Roster Changes & Next Gen Race Expansion",
           "description": "Beyond Gravity has shared several updates for its 2027 event at Maydena Bike Park, including the withdrawal of Vali Höll from the rider list.( Photos: 1, Comments: 2 )",
           "thumbnail": "https://ep1.pinkbike.org/p2pb29305387/p2pb29305387.jpg",
-          "publishedAt": "2026-12-17T11:53:00.000Z",
+          "publishedAt": "2026-12-17T11:52:00.000Z",
           "url": "https://www.pinkbike.com/news/beyond-gravity-announces-athlete-roster-changes-and-next-gen-race-expansion.html?trk=rss",
           "categories": [],
           "score": 15,
