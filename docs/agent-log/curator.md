@@ -27,3 +27,27 @@ Cache built: <builtAt>. Near-misses: <n> of <stored>. Flagged: <n>.
 ---
 
 <!-- Entries start below this line. -->
+
+## 2026-12-17
+
+Cache built: 2026-12-17T21:30:32.379Z. Near-misses: 4 of 24. Flagged: 6.
+
+| Item ID | Title | Channel | Score / bar | Verdict | Reason | Ruling |
+|---|---|---|---|---|---|---|
+| SLZGs04eJuQ | An agonising wait 👀 | UCI MTB World Series | 10 / 10 | keep | The title is vague, but it's the official World Cup channel showing a hot-seat moment, and that's exactly the race tension a DH fan wants. | |
+| aTNts1KLqbE | Ryan Gilchrist on Beyond Gravity Maydena | Downtime Podcast | 10 / 10 | keep | A World Cup racer talking about the Maydena team is real DH paddock talk. It makes more sense next to this week's Pinkbike story on Beyond Gravity's roster changes, which is the context behind it. | |
+| BHBGeqjjSz4 | Racing 4 Downhill Bikes in Whistler | Vital MTB | 11 / 10 | ask Bryon | This is a DH bike shootout in the Whistler bike park, not a race, and the brief doesn't yet say whether gear comparisons belong in the feed. | |
+| https:/​/www​.pinkbike.com/news/video-i… | Video: Incredible Scenes from the 2026 DH World Cup Season in the Fox x Sleeper… | Pinkbike | 8 / 6 | cut | It's the same Fox x Sleeper Shreddit season edit that Fox posted directly, so keep the Fox Factory original (CvsEV8gorFg) and drop the Pinkbike repost. | |
+| uLgPifSNBAE | No Holding Back - EDR 2026 Season Wrap FOX | Fox Factory | 16 / 6 | cut | EDR is the Enduro World Cup, so this season wrap is enduro, which is out of scope. It only got in because Fox Factory is a trusted channel. | |
+| g8pPZsCoYYc | We Blind Tested MTB Tires With Asa Vermette | Pinkbike | 16 / 10 | ask Bryon | It's a blind tyre test that a big DH name carried over the bar. There's no racing in it, so it's gear content and Bryon's call. | |
+
+**Patterns handed to `filter`:** 
+- Gear tests and product reviews clear the untrusted bar on 'World Cup', 'downhill' or a pure-DH rider's name, with no race in them (items: BHBGeqjjSz4, g8pPZsCoYYc, mcuCj7258o8). Suggest: Once Bryon decides whether gear reviews belong, filter should measure whether review or test wording ('tested', 'blind tested', bike shootouts) from untrusted channels should stop a race-word or rider-name boost from carrying the item alon…. At risk: Race-context bike checks from the World Cup pits and team bike launches tied to a race season could drop with them. The Commencal Supreme review (mcuCj7258o8) is a World Cup race bike that some fans ….
+
+**Culture-brief gaps:** 
+- Sections 1-7 of docs/dh-culture.md are all unanswered, so every verdict this week uses the curator's own judgment.
+- Gear: are bike reviews, shootouts and product tests in or out when there's no race in them?
+- Duplicates: when a film shows up as the brand's own upload and as a Pinkbike repost, which one should stay? (I kept the original this week.)
+- UCI shorts with vague emoji titles ('Absolute class', 'Years in the making'): fine because they're official race clips, or is a title that doesn't say what it shows a problem?
+- Off-season: is a feed padded with season wraps, podcasts and gear tests in December what Bryon wants, or would he rather it be thin?
+- Trusted channels that also post enduro (Fox Factory's EDR wrap): should a trusted source's off-scope videos still be filtered by discipline?
