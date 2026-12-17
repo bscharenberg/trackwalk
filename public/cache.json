@@ -1,6 +1,6 @@
 {
-  "builtAt": "2026-12-17T19:00:37.991Z",
-  "totalItems": 23,
+  "builtAt": "2026-12-17T19:15:31.883Z",
+  "totalItems": 24,
   "categories": {
     "shorts": {
       "id": "shorts",
@@ -291,6 +291,23 @@
       "label": "Results",
       "items": [
         {
+          "id": "ZZBk0yI4fZM",
+          "type": "video",
+          "source": "youtube",
+          "channelId": "UCtvJR7iamL8WFAbvpsC2HTw",
+          "channelName": "WynTV",
+          "title": "PRIVATEER PROJECT EP3 WHISTLER WORLD CUP",
+          "description": "The boys head to Whistler for the first ever DH World Cup to be held there, as per usual when a World Cup comes to town so did the weather so it was challenging week but plenty of great times for the Privateer Project crew! \n\nShout out to Hana and Indy for the hook up on the accommodation too! \n\n\nYou can support me by buying me a coffee here, https://buymeacoffee.com/wyntv\n\nFollow me here:\nhttps://www.instagram.com/wynmasters/\nhttps://www.facebook.com/profile.php?id=100044392447551",
+          "thumbnail": "https://i.ytimg.com/vi/ZZBk0yI4fZM/maxresdefault.jpg",
+          "thumbnailWidth": 1280,
+          "thumbnailHeight": 720,
+          "publishedAt": "2026-12-17T19:14:02Z",
+          "url": "https://www.youtube.com/watch?v=ZZBk0yI4fZM",
+          "isShort": false,
+          "score": 20,
+          "category": "results"
+        },
+        {
           "id": "uLgPifSNBAE",
           "type": "video",
           "source": "youtube",
@@ -339,7 +356,7 @@
           "title": "Video: Incredible Scenes from the 2026 DH World Cup Season in the Fox x Sleeper Shreddit",
           "description": "Fox celebrates a successful season with a Sleeper shreddit collaboration.( Comments: 3 )",
           "thumbnail": "https://ep1.pinkbike.org/p2pb30634279/p2pb30634279.jpg",
-          "publishedAt": "2026-12-17T11:53:00.000Z",
+          "publishedAt": "2026-12-17T11:52:00.000Z",
           "url": "https://www.pinkbike.com/news/video-incredible-scenes-from-the-2026-dh-world-cup-season-in-the-fox-x-sleeper-shreddit.html?trk=rss",
           "categories": [],
           "score": 8,
@@ -377,7 +394,7 @@
           "title": "Video: Kaos Seagrave and the Future in 'How We Roll' S5 E2",
           "description": "Some riders follow the structure of racing, while others find their own way through chaos, creativity, and a little bit of madness.( Photos: 5, Comments: 3 )",
           "thumbnail": "https://ep1.pinkbike.org/p2pb30631064/p2pb30631064.jpg",
-          "publishedAt": "2026-12-17T11:52:00.000Z",
+          "publishedAt": "2026-12-17T11:51:00.000Z",
           "url": "https://www.pinkbike.com/news/video-how-we-roll--season-5--ep-02-kaos-and-the-future-embargo-1217-7am-pt.html?trk=rss",
           "categories": [],
           "score": 10,
