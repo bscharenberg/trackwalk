@@ -21,11 +21,14 @@ const UCI_API     = 'https://www.ucimtbworldseries.com/api/race-results'
 // uciVenue: the venue identifier used in the UCI API slug.
 // Differs from our venue slug in two cases (South Korea).
 
-// date = finals date (matches docs/punchlist.md "Race Calendar 2026" table).
+// date = finals date. One list per season in CALENDARS; CALENDAR is the current one.
 // Exported so scripts/build-calendar.mjs can emit public/calendar.json from it. The app's
-// "next round" countdown reads that file, so the countdown and the fetcher can never disagree
-// about when a round is — see docs/punchlist.md "2026 round dates disagree across sources".
-export const CALENDAR_2026 = [
+// "next round" countdown reads that file, and the race-day workflows gate on it through
+// scripts/round-for-date.mjs, so the countdown, the fetcher and the workflows can never
+// disagree about when a round is — see docs/punchlist.md "2026 round dates disagree across sources".
+//
+// SEASON ROLLOVER: add next year's list to CALENDARS. Nothing else needs a date edited.
+const CALENDAR_2026 = [
   { slug: 'race-of-south-korea-2026', uciVenue: 'mona-yongpyong', name: 'Mona YongPyong', date: '2026-05-02', round: 1 },
   { slug: 'loudenvielle-2026',        uciVenue: 'loudenvielle',    name: 'Loudenvielle',   date: '2026-05-28', round: 2 },
   { slug: 'leogang-2026',             uciVenue: 'leogang',         name: 'Leogang',        date: '2026-06-13', round: 3 },
@@ -37,6 +40,28 @@ export const CALENDAR_2026 = [
   { slug: 'whistler-2026',            uciVenue: 'whistler',        name: 'Whistler',       date: '2026-09-27', round: 9 },
   { slug: 'lake-placid-2026',         uciVenue: 'lake-placid',     name: 'Lake Placid',    date: '2026-10-04', round: 10 },
 ]
+
+// 2027 WHOOP UCI MTB World Series, DH rounds only (announced 2026-10-31; ucimtbworldseries.com
+// "WHOOP UCI Mountain Bike World Series confirms 2027 calendar"). 8 DH rounds; Nové Město (May)
+// and Soldier Hollow (Sep) are XC-only. Round numbers are DH-only, 1–8.
+// uciVenue values are carried over from 2026 and UNVERIFIED for 2027: the UCI publishes event
+// slugs nearer the race. preflight.yml checks each round two weeks out and opens an issue if a
+// slug 404s. World Championships 2027 are not on this list yet (venue/date not confirmed).
+const CALENDAR_2027 = [
+  { slug: 'loudenvielle-2027', uciVenue: 'loudenvielle',        name: 'Loudenvielle', date: '2027-05-30', round: 1 },
+  { slug: 'leogang-2027',      uciVenue: 'leogang',             name: 'Leogang',      date: '2027-06-13', round: 2 },
+  { slug: 'les-gets-2027',     uciVenue: 'les-gets',            name: 'Les Gets',     date: '2027-06-20', round: 3 },
+  { slug: 'la-thuile-2027',    uciVenue: 'la-thuile',           name: 'La Thuile',    date: '2027-07-04', round: 4 },
+  { slug: 'pal-arinsal-2027',  uciVenue: 'pal-arinsal-andorra', name: 'Pal Arinsal',  date: '2027-07-11', round: 5 },
+  { slug: 'lenzerheide-2027',  uciVenue: 'lenzerheide',         name: 'Lenzerheide',  date: '2027-08-22', round: 6 },
+  { slug: 'val-di-sole-2027',  uciVenue: 'val-di-sole',         name: 'Val di Sole',  date: '2027-09-12', round: 7 },
+  { slug: 'whistler-2027',     uciVenue: 'whistler',            name: 'Whistler',     date: '2027-10-03', round: 8 },
+]
+
+export const CALENDARS = { 2026: CALENDAR_2026, 2027: CALENDAR_2027 }
+const CURRENT_YEAR = Math.max(...Object.keys(CALENDARS).map(Number))
+export const CALENDAR = CALENDARS[CURRENT_YEAR]
+const ALL_ROUNDS = Object.values(CALENDARS).flat()
 
 // ─── Sessions ─────────────────────────────────────────────────────────────────
 // Maps our internal session key → UCI API slug suffix.
@@ -120,8 +145,8 @@ async function fetchSession(uciSlug) {
 // ─── Main ─────────────────────────────────────────────────────────────────────
 
 async function fetchResults(venueSlug) {
-  const round = CALENDAR_2026.find(r => r.slug === venueSlug)
-  if (!round) throw new Error(`Unknown venue slug: ${venueSlug}\n\nValid slugs:\n${CALENDAR_2026.map(r => '  ' + r.slug).join('\n')}`)
+  const round = ALL_ROUNDS.find(r => r.slug === venueSlug)
+  if (!round) throw new Error(`Unknown venue slug: ${venueSlug}\n\nValid slugs:\n${ALL_ROUNDS.map(r => '  ' + r.slug).join('\n')}`)
 
   console.log(`\n🏁 Fetching results for: ${round.name} (${venueSlug})\n`)
 
@@ -163,7 +188,7 @@ async function main() {
   if (!venueSlug) {
     console.log('Usage: node scripts/results-fetcher.mjs <venue-slug>\n')
     console.log('2026 venues:')
-    CALENDAR_2026.forEach(v => console.log(`  ${v.slug.padEnd(30)} ${v.name}  (${v.date})`))
+    ALL_ROUNDS.forEach(v => console.log(`  ${v.slug.padEnd(30)} ${v.name}  (${v.date})`))
     process.exit(0)
   }
 
@@ -237,7 +262,7 @@ async function main() {
 }
 
 // Only run the CLI when this file IS the entry point. Without this guard, importing
-// CALENDAR_2026 (see build-calendar.mjs) executes main(), which prints usage and exits.
+// CALENDAR (see build-calendar.mjs) executes main(), which prints usage and exits.
 // Behaviour when run directly is unchanged.
 if (import.meta.url === pathToFileURL(process.argv[1] || '').href) {
   main()

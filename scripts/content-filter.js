@@ -58,7 +58,7 @@ const INCLUDE_KEYWORDS = [
             'champery', 'vallnord', 'snowshoe', 'mont sainte anne', 'lake placid',
             'bielsko', 'maydena', 'cairns', 'south korea', 'yongpyong',
             'mona yongpyong', 'la thuile', 'pal arinsal', 'lenzerheide',
-            'whistler'], weight: 2 },
+            'whistler', 'saalfelden', 'peyragudes'], weight: 2 },
 
   // Race format terms — high confidence
   { terms: ['race run', 'qualifying run', 'finals run', 'winning run', 'race day',

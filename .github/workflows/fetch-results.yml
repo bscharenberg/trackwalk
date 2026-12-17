@@ -4,10 +4,18 @@ on:
   workflow_dispatch:
     inputs:
       venue_slug:
-        description: 'Venue slug (e.g. loudenvielle-2026)'
+        description: 'Venue slug (e.g. loudenvielle-2027)'
         required: true
         type: choice
         options:
+          - loudenvielle-2027
+          - leogang-2027
+          - les-gets-2027
+          - la-thuile-2027
+          - pal-arinsal-2027
+          - lenzerheide-2027
+          - val-di-sole-2027
+          - whistler-2027
           - race-of-south-korea-2026
           - loudenvielle-2026
           - leogang-2026
@@ -21,7 +29,7 @@ on:
 
   schedule:
     # Poll every 10 min. The date check below gates on race days only — non-race-day
-    # runs exit after the first step (no checkout, no npm ci), so idle cost is one shell command.
+    # runs exit after a shallow checkout and one node call (no npm ci, no fetch).
     - cron: '*/10 * * * *'
 
 permissions:
@@ -32,43 +40,27 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
+      # The gate reads the calendar, so it needs the repo. A shallow checkout is a few seconds
+      # and the repo is public (free minutes), so idle polls stay cheap.
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      # Which round is in its race-day window today: [finals − 3 days, finals + 2 days] from
+      # CALENDAR in scripts/results-fetcher.mjs (see scripts/round-for-date.mjs). This replaced
+      # a hand-written per-season `case` on the date, which had to be rewritten every year and
+      # silently did nothing when it wasn't. A day in no window prints "unknown" = no-op.
       - name: Determine venue slug
         id: venue
+        env:
+          INPUT_SLUG: ${{ github.event.inputs.venue_slug }}
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
-            echo "slug=${{ github.event.inputs.venue_slug }}" >> $GITHUB_OUTPUT
+            echo "slug=$INPUT_SLUG" >> "$GITHUB_OUTPUT"
           else
-            # Window = [finals date - 3 days, finals date + 1 day] for each round, not just
-            # the assumed qual/finals pair. Learned the hard way: La Thuile's Q1/Q2 posted
-            # 07-03, three days before finals (07-05), but the old case only matched
-            # 07-04|07-05 — the 30-min poller had "slug=unknown" on 07-03 and silently did
-            # nothing all day. The UCI's per-round qualifying schedule isn't perfectly
-            # consistent round to round, so give every round a few days of leading buffer
-            # (covers Q1/Q2 posting early) and one trailing day (covers a rain-delayed
-            # finals). A day matching no window is a safe no-op (slug=unknown skips every
-            # remaining step), so a wider window costs nothing on idle days.
-            case "$(date -u +%m-%d)" in
-              06-12|06-13) echo "slug=leogang-2026"      >> $GITHUB_OUTPUT ;;
-              06-20|06-21) echo "slug=lenzerheide-2026"  >> $GITHUB_OUTPUT ;;
-              07-0[2-6])   echo "slug=la-thuile-2026"    >> $GITHUB_OUTPUT ;;  # finals 07-05
-              07-09|07-1[0-3])
-                           echo "slug=pal-arinsal-2026"  >> $GITHUB_OUTPUT ;;  # finals 07-12
-              08-2[0-4])   echo "slug=les-gets-2026"     >> $GITHUB_OUTPUT ;;  # finals 08-22
-              08-2[7-9]|08-3[0-1])
-                           echo "slug=val-di-sole-2026"  >> $GITHUB_OUTPUT ;;  # finals 08-29 (Worlds)
-              09-2[3-9])   echo "slug=whistler-2026"     >> $GITHUB_OUTPUT ;;  # finals 09-27
-              09-30|10-0[1-6])
-                           echo "slug=lake-placid-2026"  >> $GITHUB_OUTPUT ;;  # finals 10-04
-              *)            echo "slug=unknown"           >> $GITHUB_OUTPUT ;;
-            esac
+            echo "slug=$(node scripts/round-for-date.mjs)" >> "$GITHUB_OUTPUT"
           fi
 
       # All remaining steps are skipped on non-race days (slug=unknown).
-      # This keeps the 30-min polling cost to a single shell command on idle days.
-
-      - name: Checkout repo
-        if: steps.venue.outputs.slug != 'unknown'
-        uses: actions/checkout@v4
 
       - name: Set up Node.js
         if: steps.venue.outputs.slug != 'unknown'

@@ -23,6 +23,14 @@ on:
         required: true
         type: choice
         options:
+          - loudenvielle-2027
+          - leogang-2027
+          - les-gets-2027
+          - la-thuile-2027
+          - pal-arinsal-2027
+          - lenzerheide-2027
+          - val-di-sole-2027
+          - whistler-2027
           - whistler-2026
           - lake-placid-2026
           - val-di-sole-2026

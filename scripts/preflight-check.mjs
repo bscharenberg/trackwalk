@@ -23,6 +23,7 @@
  */
 
 import { preflightReport } from './chronorace-fetcher.mjs'
+import { CALENDARS } from './results-fetcher.mjs'
 
 const arg = (name, fallback) => {
   const hit = process.argv.find(a => a.startsWith(`--${name}=`))
@@ -65,7 +66,25 @@ async function tissotWorlds(year) {
 const lines = []
 const say = s => { lines.push(s); console.log(s) }
 
-const rows = await preflightReport(YEAR)
+// ChronoRace's season list is how this script learns which rounds exist, so when that list
+// itself fails (a 500 for a season it hasn't published yet, as 2027 did in December 2026) the
+// script used to crash with a stack trace. Fall back to our own calendar: every round there is
+// reported as not ready, with the reason, and the horizon filter below decides whether it
+// matters yet. Quiet in the off-season, an issue when a round is near and the source isn't up.
+let rows
+try {
+  rows = await preflightReport(YEAR)
+} catch (err) {
+  const reason = `ChronoRace has no ${YEAR} season list yet (${err.message})`
+  rows = (CALENDARS[YEAR] || []).map(r => ({
+    round: r.round,
+    venue: r.name,
+    // calendar dates are finals day; a weekend starts ~2 days earlier
+    startDate: new Date(Date.parse(r.date + 'T00:00:00Z') - 2 * 86400000).toISOString().slice(0, 10),
+    ready: false,
+    reason,
+  }))
+}
 const upcoming = ALL ? rows : rows.filter(r => {
   const d = daysUntil(r.startDate)
   return d >= -2 && d <= DAYS          // still counts the day after, in case of a delay

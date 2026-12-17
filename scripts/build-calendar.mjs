@@ -5,7 +5,7 @@
  * WHY A SEPARATE FILE: public/results/ only contains rounds that have already happened, so the
  * app has no way to know a future round exists. The countdown needs the schedule, not results.
  *
- * SOURCE OF TRUTH: CALENDAR_2026 in results-fetcher.mjs, imported rather than copied. Round
+ * SOURCE OF TRUTH: CALENDAR (the current season in CALENDARS) in results-fetcher.mjs, imported rather than copied. Round
  * dates have disagreed across sources before (see docs/punchlist.md), so the countdown reads
  * the same list the fetcher schedules against — if one is wrong they are wrong together, and
  * fixing one fixes both.
@@ -17,18 +17,18 @@
 import fs from 'fs'
 import path from 'path'
 import { fileURLToPath } from 'url'
-import { CALENDAR_2026 } from './results-fetcher.mjs'
+import { CALENDAR } from './results-fetcher.mjs'
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..')
 const OUT  = path.join(ROOT, 'public', 'calendar.json')
 
-const rounds = (CALENDAR_2026 || [])
+const rounds = (CALENDAR || [])
   .filter(r => r && r.slug && r.date && r.name)
   .map(r => ({ slug: r.slug, name: r.name, date: r.date, round: r.round ?? null }))
   .sort((a, b) => a.date.localeCompare(b.date))
 
 if (!rounds.length) {
-  console.error('✗ no rounds in CALENDAR_2026 — refusing to write an empty calendar')
+  console.error('✗ no rounds in CALENDAR — refusing to write an empty calendar')
   process.exit(1)
 }
 
