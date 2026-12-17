@@ -85,6 +85,8 @@ jobs:
 
       - name: Commit updated results
         if: inputs.mode != 'validate'
+        env:
+          YEAR: ${{ inputs.year }}
         run: |
           git config user.name "Trackwalk Bot"
           git config user.email "trackwalk-bot@users.noreply.github.com"
@@ -99,7 +101,7 @@ jobs:
 
           # Commit before rebasing: a staged-only change would be silently unstaged by a
           # stash/pop around the rebase (see docs/decisions.md, 2026-06-14).
-          git commit -m "results: ${{ inputs.year || 'current season' }} from DataRide $(date -u '+%Y-%m-%d %H:%M UTC')"
+          git commit -m "results: ${YEAR:-current season} from DataRide $(date -u '+%Y-%m-%d %H:%M UTC')"
 
           # Push back to whichever ref this was dispatched on — NOT a hardcoded main. Dispatching
           # from a feature branch and pushing to main rebases the whole branch onto main, which

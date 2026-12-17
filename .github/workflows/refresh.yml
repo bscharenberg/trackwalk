@@ -44,7 +44,7 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
-      # Cheap, and keeps the app's next-round countdown in step with CALENDAR_2026 without
+      # Cheap, and keeps the app's next-round countdown in step with CALENDAR without
       # anyone remembering to run it. No-ops when the schedule has not changed, so it cannot
       # churn a commit twice an hour.
       - name: Rebuild race calendar

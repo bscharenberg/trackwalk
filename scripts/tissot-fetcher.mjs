@@ -214,10 +214,13 @@ async function fetchYear(year, { onLog = () => {} } = {}) {
     const rawVenue = String(c.location || '').split(',')[0].trim()
     const hit      = canonVenue(rawVenue)
     const venue    = hit?.name || rawVenue || c.name
-    const slug     = `${hit?.slug || slugify(venue)}-${year}`
+    const isWorlds = /world\s*champ/i.test(c.name)
+    // Worlds gets `-wch-`, DataRide's convention, so it can never collapse onto a World Cup
+    // round at the same venue in the same year (Les Gets hosts both in 2027).
+    const slug     = `${hit?.slug || slugify(venue)}${isWorlds ? '-wch' : ''}-${year}`
 
     rounds.push({
-      eventType: /world\s*champ/i.test(c.name) ? 'world-championship' : 'world-cup',
+      eventType: isWorlds ? 'world-championship' : 'world-cup',
       venue,
       slug,
       country:   hit?.country || c.noc || null,
@@ -246,12 +249,26 @@ function report(rounds) {
   }
 }
 
+// The stored round this Tissot round refers to. There is one World Championships per season,
+// so a Worlds round matches the season's stored Worlds round whatever its slug: 2026's was
+// stored as `val-di-sole-2026`, before Worlds slugs carried `-wch-`, and must not be duplicated
+// by a re-fetch. Anything else matches on slug AND event type, so a Worlds round can never be
+// merged into a World Cup round that happens to share a venue-year slug.
+function findStored(list, r) {
+  const type = x => x.eventType || 'world-cup'
+  if (r.eventType === 'world-championship') {
+    const i = list.findIndex(x => type(x) === 'world-championship')
+    if (i >= 0) return i
+  }
+  return list.findIndex(x => x.slug === r.slug && type(x) === type(r))
+}
+
 function validate(year, rounds) {
   const data   = JSON.parse(fs.readFileSync(RESULTS_PATH, 'utf8'))
   const stored = data.seasons?.[year]?.rounds || []
   console.log(`\n── VALIDATION: Tissot ${year} vs results.json ──`)
   for (const r of rounds) {
-    const ex = stored.find(x => x.slug === r.slug)
+    const ex = stored[findStored(stored, r)]
     for (const [key, riders] of Object.entries(r.sessions)) {
       const win   = riders.find(x => x.rank === 1)
       const exWin = ex?.sessions?.[key]?.find(x => x.rank === 1)
@@ -272,7 +289,7 @@ function merge(year, rounds) {
 
   let changed = false
   for (const r of rounds) {
-    const idx = target.findIndex(x => x.slug === r.slug)
+    const idx = findStored(target, r)
     if (idx < 0) {
       target.push(r)
       changed = true

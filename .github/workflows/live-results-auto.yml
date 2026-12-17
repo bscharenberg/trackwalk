@@ -15,15 +15,18 @@ name: Live Results (auto)
 # no token at all.
 #
 # TIMEZONE, the part that is easy to get wrong: these crons are UTC and the races are not.
-# Whistler and Lake Placid are UTC-7 (PDT), so a 06:00 UTC start would cover 23:00-04:00 local
-# and see nothing. DH sessions run roughly 09:00-16:00 local = 16:00-23:00 UTC, so the window
-# below is deliberately late in the UTC day. Re-check this for any round in another timezone.
+# DH sessions run roughly 09:00-16:00 local: 07:00-14:00 UTC in Europe (CEST), 16:00-23:00 UTC
+# at Whistler (PDT). The 06-23 UTC window below covers both. Re-check it for any round in a
+# timezone outside those two (e.g. a Worlds in Australia or Asia).
 
 on:
   schedule:
-    # Twice an hour across the North American session window, at uncontended minutes (":00" is
-    # the most-dropped slot on GitHub). Cheap: every fire on a non-race day exits at step one.
-    - cron: '8,38 15-23 * * *'
+    # Twice an hour from 06:00 to 23:59 UTC, at uncontended minutes (":00" is the most-dropped
+    # slot on GitHub). Widened 2026-12-17 for 2027: six of its eight DH rounds are in Europe,
+    # where sessions run ~09:00-17:00 CEST = 07:00-15:00 UTC, which the old 15-23 window missed.
+    # A fire on a race day polls for 4h; later fires queue behind it (concurrency below), so the
+    # day is covered end to end. A fire on a non-race day exits after checkout + one node call.
+    - cron: '8,38 6-23 * * *'
   workflow_dispatch:
     inputs:
       minutes:
@@ -47,29 +50,14 @@ jobs:
     timeout-minutes: 300
 
     steps:
-      # Same windows as fetch-results.yml. A day matching nothing is a no-op, so every step
-      # below is skipped and an idle day costs one shell command.
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      # Same gate as fetch-results.yml (scripts/round-for-date.mjs reads the calendar). A day
+      # in no window prints "unknown", so every step below is skipped.
       - name: Is a round racing today?
         id: venue
-        run: |
-          case "$(date -u +%m-%d)" in
-            06-12|06-13) echo "slug=leogang-2026"      >> $GITHUB_OUTPUT ;;
-            06-20|06-21) echo "slug=lenzerheide-2026"  >> $GITHUB_OUTPUT ;;
-            07-0[2-6])   echo "slug=la-thuile-2026"    >> $GITHUB_OUTPUT ;;
-            07-09|07-1[0-3])
-                         echo "slug=pal-arinsal-2026"  >> $GITHUB_OUTPUT ;;
-            08-2[0-4])   echo "slug=les-gets-2026"     >> $GITHUB_OUTPUT ;;
-            08-2[7-9]|08-3[0-1])
-                         echo "slug=val-di-sole-2026"  >> $GITHUB_OUTPUT ;;
-            09-2[3-9])   echo "slug=whistler-2026"     >> $GITHUB_OUTPUT ;;
-            09-30|10-0[1-6])
-                         echo "slug=lake-placid-2026"  >> $GITHUB_OUTPUT ;;
-            *)           echo "slug=unknown"           >> $GITHUB_OUTPUT ;;
-          esac
-
-      - name: Checkout repo
-        if: steps.venue.outputs.slug != 'unknown'
-        uses: actions/checkout@v4
+        run: echo "slug=$(node scripts/round-for-date.mjs)" >> "$GITHUB_OUTPUT"
 
       - name: Set up Node.js
         if: steps.venue.outputs.slug != 'unknown'
