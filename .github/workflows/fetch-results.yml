@@ -77,7 +77,8 @@ jobs:
         if: steps.venue.outputs.slug != 'unknown'
         env:
           DEBUG_RESULTS: ${{ github.event_name == 'workflow_dispatch' && '1' || '' }}
-        run: node scripts/results-fetcher.mjs ${{ steps.venue.outputs.slug }}
+          SLUG: ${{ steps.venue.outputs.slug }}
+        run: node scripts/results-fetcher.mjs "$SLUG"
 
       # World Championships. The UCI World Series API above does not carry them, and neither
       # does ChronoRace's WBD document (its 2026 event list goes straight from Les Gets to
@@ -111,6 +112,8 @@ jobs:
 
       - name: Commit updated results
         if: steps.venue.outputs.slug != 'unknown'
+        env:
+          SLUG: ${{ steps.venue.outputs.slug }}
         run: |
           git config user.name "Trackwalk Bot"
           git config user.email "trackwalk-bot@users.noreply.github.com"
@@ -126,7 +129,7 @@ jobs:
           # Commit FIRST, then rebase. Because the change is now a real commit
           # (not a working-tree/staged change), git pull --rebase replays it cleanly
           # on top of remote HEAD — no stash, nothing silently unstaged.
-          git commit -m "results: ${{ steps.venue.outputs.slug }} $(date -u '+%Y-%m-%d %H:%M UTC')"
+          git commit -m "results: $SLUG $(date -u '+%Y-%m-%d %H:%M UTC')"
 
           # The hourly cache-refresh workflow pushes to the same branch, so a push can
           # race. Rebase-and-push with retries; different files means rebase won't conflict.
