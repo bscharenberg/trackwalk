@@ -1,6 +1,6 @@
 {
-  "builtAt": "2026-12-17T16:00:36.404Z",
-  "totalItems": 21,
+  "builtAt": "2026-12-17T16:03:03.750Z",
+  "totalItems": 22,
   "categories": {
     "shorts": {
       "id": "shorts",
@@ -200,6 +200,23 @@
       "label": "Race runs",
       "items": [
         {
+          "id": "CvsEV8gorFg",
+          "type": "video",
+          "source": "youtube",
+          "channelId": "UCN_B2-bdBtmAq-5TOEU63nQ",
+          "channelName": "Fox Factory",
+          "title": "Best Of Downhill World Cup (2026) | FOX x Sleeper Shreddit",
+          "description": "Three Champions, one hell of a season.\n\nFOX's World Cup Downhill Season was a standout. Asa Vermette won on his Elite debut in South Korea and again on Whistler’s new 1199 track on his way to securing the 2026 UCI World Cup DH overall title at the most highly attended round in 2026. Jackson Goldstone defended his rainbow jersey with a repeat victory on Val di Sole’s Black Snake, and Jonty Williamson won seven rounds to clinch the Junior overall, with Malik Boatwright second in the standings.\n\nThose three titles headlined 42 downhill top-five finishes across 10 rounds of racing. Frameworks' Anna Newkirk took her first Elite World Cup win, Gracey Hemstreet rode to third overall, and Tahnée Seagrave made it back onto the podium after returning from injury. Luke Meier-Smith took an Elite win, and Benoît Coulanges came within a tenth of a second of one. In the Juniors, Rosa Zierl and Lina Frener both won rounds, Frener finished second overall, and Kasper Hickman joined Williamson on the podium in Andorra.\n\nOne World Champion. Two World Cup overall titles. One incredible season of racing.\n\nFrom the first practice run to the last finish line, cheers to the athletes, the crews, and the fans that made it all possible.\n\n#RIDEFOX #FOX",
+          "thumbnail": "https://i.ytimg.com/vi/CvsEV8gorFg/maxresdefault.jpg",
+          "thumbnailWidth": 1280,
+          "thumbnailHeight": 720,
+          "publishedAt": "2026-12-17T16:02:27Z",
+          "url": "https://www.youtube.com/watch?v=CvsEV8gorFg",
+          "isShort": false,
+          "score": 31,
+          "category": "race-runs"
+        },
+        {
           "id": "VvsL39xePWw",
           "type": "video",
           "source": "youtube",
@@ -345,7 +362,7 @@
           "title": "Video: Kaos Seagrave and the Future in 'How We Roll' S5 E2",
           "description": "Some riders follow the structure of racing, while others find their own way through chaos, creativity, and a little bit of madness.( Photos: 5, Comments: 1 )",
           "thumbnail": "https://ep1.pinkbike.org/p2pb30631064/p2pb30631064.jpg",
-          "publishedAt": "2026-12-17T11:59:00.000Z",
+          "publishedAt": "2026-12-17T11:58:00.000Z",
           "url": "https://www.pinkbike.com/news/video-how-we-roll--season-5--ep-02-kaos-and-the-future-embargo-1217-7am-pt.html?trk=rss",
           "categories": [],
           "score": 10,
@@ -360,7 +377,7 @@
           "title": "Beyond Gravity Announces Athlete Roster Changes & Next Gen Race Expansion",
           "description": "Beyond Gravity has shared several updates for its 2027 event at Maydena Bike Park, including the withdrawal of Vali Höll from the rider list.( Photos: 1, Comments: 1 )",
           "thumbnail": "https://ep1.pinkbike.org/p2pb29305387/p2pb29305387.jpg",
-          "publishedAt": "2026-12-17T11:55:00.000Z",
+          "publishedAt": "2026-12-17T11:54:00.000Z",
           "url": "https://www.pinkbike.com/news/beyond-gravity-announces-athlete-roster-changes-and-next-gen-race-expansion.html?trk=rss",
           "categories": [],
           "score": 15,
