@@ -4036,7 +4036,7 @@ function renderMyRidersFeed() {
     const display = latest?.name || r.name   // canonical given-first name when we have a result
     let resultHtml
     if (!latest) {
-      resultHtml = `<div class="mrf-none">No 2026 result yet</div>`
+      resultHtml = `<div class="mrf-none">No ${escHtml(currentSeason())} result yet</div>`
     } else {
       // Tag qualifying results ("Qual 1"/"Qual 2") so they're never mistaken for a finals
       // podium; finals stay untagged (unchanged from before). A qual P1 gets the podium

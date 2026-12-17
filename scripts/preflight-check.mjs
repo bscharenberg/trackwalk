@@ -76,7 +76,7 @@ try {
   rows = await preflightReport(YEAR)
 } catch (err) {
   const reason = `ChronoRace has no ${YEAR} season list yet (${err.message})`
-  rows = (CALENDARS[YEAR] || []).map(r => ({
+  rows = (CALENDARS[YEAR] || []).filter(r => r.eventType !== 'world-championship').map(r => ({
     round: r.round,
     venue: r.name,
     // calendar dates are finals day; a weekend starts ~2 days earlier
