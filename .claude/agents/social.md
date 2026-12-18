@@ -31,6 +31,9 @@ Then **verify the surprising ones a second way before they go on a graphic.** A 
 - **The same rider is spelled differently across sources.** Rounds come from ChronoRace, DataRide and Tissot, and none of them agree on given names: Pinkerton appears as `Kenneth Ryan Pinkerton`, `Ryan Pinkerton` and `Kenneth Pinkerton` in one season. Never match a rider with an exact-string `===`. Match on nationality + surname, then split the group when given names are disjoint — `Till Alran` and `Max Alran` are two riders, not one.
 - **There are no stored standings.** Any championship position is your own derivation from finals points and will not match the UCI overall, which excludes Worlds. Do not put a derived rank on a graphic.
 
+## Voice
+**Sound human (Bryon, 2026-12-18).** This audience heavily criticizes anything that reads as AI-generated. No AI-speak, no hype, no sensationalism. Plain sentences, facts first. See `docs/dh-culture.md` §6.
+
 ## What makes a Trackwalk post work
 The audience is DH fans who know the sport. They do not want explaining to.
 
