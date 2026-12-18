@@ -1,6 +1,6 @@
 {
-  "builtAt": "2026-12-18T17:45:39.035Z",
-  "totalItems": 23,
+  "builtAt": "2026-12-18T18:00:39.699Z",
+  "totalItems": 22,
   "categories": {
     "shorts": {
       "id": "shorts",
@@ -157,23 +157,6 @@
           "url": "https://www.youtube.com/watch?v=TCSd_PH8G9w",
           "isShort": true,
           "score": 14,
-          "category": "shorts"
-        },
-        {
-          "id": "PRJ8gXnlbCg",
-          "type": "video",
-          "source": "youtube",
-          "channelId": "UCWS4nfoou79mwo9nHew49fA",
-          "channelName": "UCI MTB World Series",
-          "title": "Absolute class 🤩",
-          "description": "Absolute class 🤩\n\nFinn Iles ripped it up in Leogang, taking a memorable victory 😮‍💨\n\n📍Saalfelden-Leogang, Salzburgerland 🏁 Men’s  Elite UCI DHI World Cup",
-          "thumbnail": "https://i.ytimg.com/vi/PRJ8gXnlbCg/maxresdefault.jpg",
-          "thumbnailWidth": 1280,
-          "thumbnailHeight": 720,
-          "publishedAt": "2026-11-18T17:57:22Z",
-          "url": "https://www.youtube.com/watch?v=PRJ8gXnlbCg",
-          "isShort": true,
-          "score": 20,
           "category": "shorts"
         }
       ]
