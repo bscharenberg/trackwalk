@@ -1,11 +1,79 @@
 {
-  "builtAt": "2026-12-19T15:45:39.513Z",
-  "totalItems": 22,
+  "builtAt": "2026-12-19T15:51:44.762Z",
+  "totalItems": 24,
   "categories": {
     "shorts": {
       "id": "shorts",
       "label": "Shorts",
       "items": [
+        {
+          "id": "_P1KxraalKU",
+          "type": "video",
+          "source": "youtube",
+          "channelId": "UCgwpS_N4DQDYsip73rsQ6iA",
+          "channelName": "Downtime Podcast",
+          "title": "Rainbow Stripes = Mario Kart Star | Tilly Boadle",
+          "description": "The 2026 junior downhill world champion on what wearing the rainbow stripes really feels like. Full episode on the Downtime channel.",
+          "thumbnail": "https://i.ytimg.com/vi/_P1KxraalKU/maxresdefault.jpg",
+          "thumbnailWidth": 1280,
+          "thumbnailHeight": 720,
+          "publishedAt": "2026-12-11T15:30:34Z",
+          "url": "https://www.youtube.com/watch?v=_P1KxraalKU",
+          "isShort": true,
+          "score": 10,
+          "category": "shorts"
+        },
+        {
+          "id": "yf8S7U4RnI0",
+          "type": "video",
+          "source": "youtube",
+          "channelId": "UCgwpS_N4DQDYsip73rsQ6iA",
+          "channelName": "Downtime Podcast",
+          "title": "Dream Big, Have Fun: Tilly Boadle's World Champion Mindset",
+          "description": "Just over a year ago, Tilly Boadle was a footballer on the junior Matildas pathway. Now she's the 2026 junior downhill world champion and a World Cup winner. Full episode on the Downtime channel.",
+          "thumbnail": "https://i.ytimg.com/vi/yf8S7U4RnI0/maxresdefault.jpg",
+          "thumbnailWidth": 1280,
+          "thumbnailHeight": 720,
+          "publishedAt": "2026-12-07T18:00:43Z",
+          "url": "https://www.youtube.com/watch?v=yf8S7U4RnI0",
+          "isShort": true,
+          "score": 12,
+          "category": "shorts"
+        },
+        {
+          "id": "CFrT-v7cRT4",
+          "type": "video",
+          "source": "youtube",
+          "channelId": "UCWS4nfoou79mwo9nHew49fA",
+          "channelName": "UCI MTB World Series",
+          "title": "Asa Vermette starting his 2027 Lenzerheide preparations! 🤞😉",
+          "description": "",
+          "thumbnail": "https://i.ytimg.com/vi/CFrT-v7cRT4/maxresdefault.jpg",
+          "thumbnailWidth": 1280,
+          "thumbnailHeight": 720,
+          "publishedAt": "2026-12-07T17:33:25Z",
+          "url": "https://www.youtube.com/watch?v=CFrT-v7cRT4",
+          "isShort": true,
+          "score": 12,
+          "category": "shorts"
+        },
+        {
+          "id": "qgSAuDaDRhk",
+          "type": "video",
+          "source": "youtube",
+          "channelId": "UCgwpS_N4DQDYsip73rsQ6iA",
+          "channelName": "Downtime Podcast",
+          "title": "Why Mikayla Parton stepped away from World Cup DH",
+          "description": "Years of racing as a privateer, until the stress outweighed the enjoyment. Full episode on our channel.\n\n#WorldCupDH #MTB #Shorts",
+          "thumbnail": "https://i.ytimg.com/vi/qgSAuDaDRhk/maxresdefault.jpg",
+          "thumbnailWidth": 1280,
+          "thumbnailHeight": 720,
+          "publishedAt": "2026-12-05T18:30:36Z",
+          "url": "https://www.youtube.com/watch?v=qgSAuDaDRhk",
+          "isShort": true,
+          "score": 13,
+          "category": "shorts"
+        },
         {
           "id": "aTNts1KLqbE",
           "type": "video",
@@ -232,23 +300,6 @@
           "isShort": false,
           "score": 19,
           "category": "race-runs"
-        },
-        {
-          "id": "BHBGeqjjSz4",
-          "type": "video",
-          "source": "youtube",
-          "channelId": "UCcX5xwMOCt92bi0dmspMFQw",
-          "channelName": "Vital MTB",
-          "title": "Racing 4 Downhill Bikes in Whistler",
-          "description": "All Vital Downhill Bike Tests - https://www.youtube.com/playlist?list=PLLiDwPfY-lhyKX6qJehUoemu-DtWI7jf1\nTransition TR11 Test - https://youtu.be/NkslV4CkReQ\nCommencal Supreme DH V5.2 Test - https://youtu.be/mcuCj7258o8\nSpecialized Demo 11 Test - https://youtu.be/rnR15SedeiI\nNorco Team DH Test - https://youtu.be/LT1g0v5EMO8\n\nVideo contents\n0:00 - Guest Tester Results\n1:15 - The Bikes\n2:38 - The Testers & Track\n3:07 - Pre-Race Predictions\n4:46 - Jason's POV Race Runs\n5:24 - Ryan's POV Race Runs\n6:15 - Post-Race Predictions\n7:06 - THE RESULTS\n12:46 - Bike Discussions\n21:32 - Who is Each Bike For?\n\nAfter a week of testing four downhill bikes in the Whistler Bike Park, it's time to put them against the clock to see which is fastest, and to give our final thoughts on each bike!\n\nCrankbrothers Synthesis 2.0 test wheels - https://www.crankbrothers.com/collect...\nMaxxis High Roller control tires - https://shop.maxxis.com/products/high....\nFox Racing DH test gear - https://www.foxracing.com/mens/mtb/\n\n⚙️ - Vital MTB Tech Discussions - https://www.vitalmtb.com/forums/Vital... \n\nFollow us on Social \n✅  Instagram -   / vitalmtb  \n✅  Facebook -   / vitalmtb",
-          "thumbnail": "https://i.ytimg.com/vi/BHBGeqjjSz4/maxresdefault.jpg",
-          "thumbnailWidth": 1280,
-          "thumbnailHeight": 720,
-          "publishedAt": "2026-12-02T16:17:16Z",
-          "url": "https://www.youtube.com/watch?v=BHBGeqjjSz4",
-          "isShort": false,
-          "score": 11,
-          "category": "race-runs"
         }
       ]
     },
@@ -271,40 +322,6 @@
           "url": "https://www.youtube.com/watch?v=ZZBk0yI4fZM",
           "isShort": false,
           "score": 20,
-          "category": "results"
-        },
-        {
-          "id": "uLgPifSNBAE",
-          "type": "video",
-          "source": "youtube",
-          "channelId": "UCN_B2-bdBtmAq-5TOEU63nQ",
-          "channelName": "Fox Factory",
-          "title": "No Holding Back - EDR 2026 Season Wrap | FOX",
-          "description": "Six World Cup rounds. One World Championship. More than 30 timed stages. Around 100 hours on course. All coming down to just four hours of racing.\n\nThe 2026 season saw @FOX deliver four World Cup wins, nine podium finishes and 28 stage wins.\n\nFrom Alex Rudeau’s opening victory in Loudenvielle to Morgane Charre’s hometown win in Morillon, Slawomir Lukasik’s victory in Leogang and Ryan Gilchrist claiming the World Championship rainbow stripes, it was a season defined by hard work, commitment and pushing it all the way to the finish corral.\n\nBehind every result were big days out, demanding liaisons and countless hours of work from the pits to the saddle.\n\nVC: Thomas Theunissen\n\n#FOX #RIDEFOX",
-          "thumbnail": "https://i.ytimg.com/vi/uLgPifSNBAE/maxresdefault.jpg",
-          "thumbnailWidth": 1280,
-          "thumbnailHeight": 720,
-          "publishedAt": "2026-12-08T16:03:50Z",
-          "url": "https://www.youtube.com/watch?v=uLgPifSNBAE",
-          "isShort": false,
-          "score": 16,
-          "category": "results"
-        },
-        {
-          "id": "g8pPZsCoYYc",
-          "type": "video",
-          "source": "youtube",
-          "channelId": "UC2GIHZpQiJy-8286f4lj_cg",
-          "channelName": "Pinkbike",
-          "title": "We Blind Tested MTB Tires With Asa Vermette",
-          "description": "Can a Downhill World Cup champion tell the difference between mountain bike tires without knowing what he's riding?\n\nWe teamed up with Continental Tires and 2026 Downhill World Cup overall champion Asa Vermette for a blind tire test at Whistler Bike Park to find out just how much tire casing and rubber compound affect performance on the trail.\n\nWith three different Continental Kryptotal tire setups, we put downhill, enduro, and trail casings and compounds head-to-head. The catch? Neither rider knows which tires they're using.\n\nPresented By: Continental\n\n00:00 Why Are There So Many MTB Tire Options?\n00:56 Meet Downhill World Cup Champion Asa Vermette\n01:52 MTB Tire Technology Explained\n03:46 The Three Tire Setups & Testing Method\n04:21 Blind Test: Round One\n07:40 Blind Test: Round Two\n10:08 Blind Test: Final Round\n11:05 Final Impressions & Predictions\n12:02 Revealing the Blind Test Results\n\nLike Pinkbike? Try Trailforks, the best mountain bike trail mapping app.\nhttps://applink.trailforks.com/4EpG/fvn5pxf9\n\nSubscribe for more content from the pulse of mountain biking.\n\nWebsite - https://pinkbike.com\nPodcast - https://pinkbike.link/pbpodcast\nInstagram - https://instagram.com/pinkbike\nFacebook - https://facebook.com/pinkbikecom",
-          "thumbnail": "https://i.ytimg.com/vi/g8pPZsCoYYc/maxresdefault.jpg",
-          "thumbnailWidth": 1280,
-          "thumbnailHeight": 720,
-          "publishedAt": "2026-11-19T17:00:05Z",
-          "url": "https://www.youtube.com/watch?v=g8pPZsCoYYc",
-          "isShort": false,
-          "score": 16,
           "category": "results"
         }
       ]
@@ -347,6 +364,46 @@
         }
       ]
     },
+    "paddock": {
+      "id": "paddock",
+      "label": "Pits",
+      "items": [
+        {
+          "id": "RMymWQ65xKU",
+          "type": "video",
+          "source": "youtube",
+          "channelId": "UCcX5xwMOCt92bi0dmspMFQw",
+          "channelName": "Vital MTB",
+          "title": "New DH Team Rumors for 2027",
+          "description": "These awesome brands make The B Practice Podcast possible!\n @MaxxisTiresUSA  \n @jensonusabicycles\n @burgtecltd ​\n\n\nTanner Stephens, Dakotah Norton, Frida Rønning, and Jason Schroeder discuss some of the latest team rumors going into the 2027 season. ,\n\n👕 - Vital Merch - https://merch.vitalmedianet.com/collections/vital-mtb\n⚙️ - Vital MTB Tech Discussions - https://www.vitalmtb.com/forums/VitalMTB/The-Hub,2 \n\n❤️ Follow us on Social ❤️\n✅  Instagram - https://www.instagram.com/vitalmtb/\n✅  Facebook - https://www.facebook.com/VitalMTB\n\n#MTB #bike #mountainbike",
+          "thumbnail": "https://i.ytimg.com/vi/RMymWQ65xKU/maxresdefault.jpg",
+          "thumbnailWidth": 1280,
+          "thumbnailHeight": 720,
+          "publishedAt": "2026-12-10T13:00:20Z",
+          "url": "https://www.youtube.com/watch?v=RMymWQ65xKU",
+          "isShort": false,
+          "score": 15,
+          "category": "paddock"
+        },
+        {
+          "id": "fU_gGixkvts",
+          "type": "video",
+          "source": "youtube",
+          "channelId": "UCcX5xwMOCt92bi0dmspMFQw",
+          "channelName": "Vital MTB",
+          "title": "Team Rumor Leaks & Dak's Geometry and Suspension Numbers Revealed - Vital's B Practice Podcast",
+          "description": "Tanner Stephens, Dakotah Norton, Frida Rønning, and Jason Schroeder bring you an off-season podcast to discuss the latest team rumors, dive into Dakotah's Scott Gambler setup, and explore how Frida adjusted her race bike last season that was a few sizes too big. Enjoy.\n\nThese awesome brands make The B Practice Podcast possible!\n @MaxxisTiresUSA  \n @jensonusabicycles\n @burgtecltd ​\n\n👕 - Vital Merch - https://merch.vitalmedianet.com/collections/vital-mtb\n⚙️ - Vital MTB Tech Discussions - https://www.vitalmtb.com/forums/VitalMTB/The-Hub,2 \n\n❤️ Follow us on Social ❤️\n✅  Instagram - https://www.instagram.com/vitalmtb/\n✅  Facebook - https://www.facebook.com/VitalMTB\n\n#MTB #bike #mountainbike",
+          "thumbnail": "https://i.ytimg.com/vi/fU_gGixkvts/maxresdefault.jpg",
+          "thumbnailWidth": 1280,
+          "thumbnailHeight": 720,
+          "publishedAt": "2026-12-10T02:19:51Z",
+          "url": "https://www.youtube.com/watch?v=fU_gGixkvts",
+          "isShort": false,
+          "score": 10,
+          "category": "paddock"
+        }
+      ]
+    },
     "news": {
       "id": "news",
       "label": "News",
@@ -379,23 +436,6 @@
           "url": "https://www.pinkbike.com/news/video-how-we-roll--season-5--ep-02-kaos-and-the-future-embargo-1217-7am-pt.html?trk=rss",
           "categories": [],
           "score": 10,
-          "category": "news"
-        },
-        {
-          "id": "mcuCj7258o8",
-          "type": "video",
-          "source": "youtube",
-          "channelId": "UCcX5xwMOCt92bi0dmspMFQw",
-          "channelName": "Vital MTB",
-          "title": "World Cup Speed Comes at a Price - Commencal Supreme V5.2 Tested",
-          "description": "All Vital Downhill Bike Tests - https://www.youtube.com/playlist?list=PLLiDwPfY-lhyKX6qJehUoemu-DtWI7jf1\n\nThe latest version of Commencal’s Supreme V5.2 was developed and won races during the 2025 season before being released to the public this summer. The changes are visually minor, but pivot points were moved, and the bike's personality was altered. The changes clearly worked: Max Alran scored his first Elite win this season, and Vali Holl wrapped up her 5th Elite title two rounds early. \n\nThe bike is obviously a rocket ship, but what enables it to go so dang fast? What’s it like to manage and direct that speed when you don’t have World Cup-level abilities? Time to find out…\n\nRead our review of the Commencal Supreme V5.2 - https://www.vitalmtb.com/product/guide/bikes/transition/tr11-75131\n\nCrankbrothers Synthesis 2.0 test wheels - https://www.crankbrothers.com/collect...\nMaxxis High Roller control tires - https://shop.maxxis.com/products/high....\nFox Racing DH test gear - https://www.foxracing.com/mens/mtb/\n\n⚙️ - Vital MTB Tech Discussions - https://www.vitalmtb.com/forums/Vital... \n\nFollow us on Social \n✅  Instagram -   / vitalmtb  \n✅  Facebook -   / vitalmtb",
-          "thumbnail": "https://i.ytimg.com/vi/mcuCj7258o8/maxresdefault.jpg",
-          "thumbnailWidth": 1280,
-          "thumbnailHeight": 720,
-          "publishedAt": "2026-11-24T13:00:28Z",
-          "url": "https://www.youtube.com/watch?v=mcuCj7258o8",
-          "isShort": false,
-          "score": 13,
           "category": "news"
         }
       ]
