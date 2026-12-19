@@ -96,11 +96,18 @@ const INCLUDE_KEYWORDS = [
             'benoit coulanges', 'luke meier-smith', 'luke meier smith',
             'max alran', 'till alran', 'loris vergier',
             'ryan pinkerton', 'ronan dunne',
-            'aaron gwin', 'neko mulally'], weight: 6 },
+            'aaron gwin', 'neko mulally',
+            'bode burke', 'mikayla parton', 'tilly boadle'], weight: 6 },
   // Paddock/media/legends — post mixed content, need supporting signal
   { terms: ['greg minnaar', 'bernard kerr', 'wyn masters', 'ben cathro',
             'jack moir', 'richie rude', 'isabeau courdurier',
             'morgane charre', 'remy metailler', 'rémy métailler'], weight: 2 },
+
+  // Off-season racing news (dh-culture.md §4, §7): team moves, rumours, race prep. Weight 4 so
+  // it needs a DH signal alongside it — a rider name or 'dh team' — to reach the bar.
+  { terms: ['silly season', 'team rumors', 'team rumours', 'parts ways', 'signs with',
+            'new team', 'preparations', 'race prep', 'training camp'], weight: 4 },
+  { terms: ['dh team', 'downhill team', 'dh racer', 'downhill racer'], weight: 4 },
 
   // Equipment — DH specific
   { terms: ['dh bike', 'dh race bike', 'downhill bike', 'dh frame', 'dh fork',
@@ -144,6 +151,10 @@ const EXCLUDE_KEYWORDS = [
             'world cup enduro', 'ewsr', 'ixs edc', 'ixs european'], weight: 8, titleOnly: true, wordBoundary: true },
   { terms: ['enduro rider', 'ultimate enduro', 'edr rider', 'enduro world',
             'enduro series', 'enduro race', 'enduro invitational'], weight: 8, titleOnly: true },
+  // Bare 'EDR' (UCI's enduro series) in a title is enduro, full stop (PBI 74). Weighted like a
+  // hard exclude because the trusted Fox Factory channel's EDR videos carry DH words in the
+  // description ("EDR 2026 Season Wrap" scored 16 before this).
+  { terms: ['edr'], weight: 12, titleOnly: true, wordBoundary: true },
   // Bare 'enduro' — lower weight so it can be overridden by strong DH signals
   { terms: ['enduro'], weight: 4, titleOnly: true },
 
@@ -205,6 +216,10 @@ const EXCLUDE_KEYWORDS = [
   { terms: ['product review', 'gear review', 'bike review', 'first look',
             'hands on', 'unboxing', 'deal', 'sale', 'discount', 'buying guide',
             'best budget', 'vs test'], weight: 4 },
+  // Gear tests and bike shootouts: cut even with a DH rider or World Cup track in them
+  // (Bryon, 2026-12-17; dh-culture.md §4). Title only, weight 8 so a rider name can't carry them.
+  { terms: ['blind test', 'blind tested', 'we tested', 'tire test', 'tyre test', 'tested',
+            'shootout', 'shoot out', 'downhill bikes', 'dh bikes', 'patent'], weight: 8, titleOnly: true },
 
   // Lifestyle noise
   { terms: ['vlog', 'day in my life', 'morning routine', 'my setup',
