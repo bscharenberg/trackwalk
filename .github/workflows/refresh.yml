@@ -71,9 +71,16 @@ jobs:
           git commit -m "chore: refresh cache $(date -u '+%Y-%m-%d %H:%M UTC')"
 
           # The results-fetcher workflow pushes to the same branch on race weekends, so a
-          # push can race. Rebase-and-push with retries; different files means no conflict.
+          # push can race. Rebase-and-push with retries.
+          #
+          # A queued run checks out the commit it was triggered on, not latest main, so when two
+          # refreshes overlap (2026-12-19 11:00: the backstop schedule and the Worker dispatch
+          # fired 20s apart) the second one's cache.json conflicts with the first's. The cache we
+          # just built is the freshest, so keep ours on conflict: in a rebase, -X theirs means the
+          # commit being replayed. Abort a failed rebase so the next attempt starts clean.
           for attempt in 1 2 3 4 5; do
-            git pull --rebase origin main && git push origin main && { echo "Pushed on attempt $attempt."; exit 0; }
+            git pull --rebase -X theirs origin main && git push origin main && { echo "Pushed on attempt $attempt."; exit 0; }
+            git rebase --abort 2>/dev/null || true
             echo "Push attempt $attempt failed (likely a concurrent push) — retrying in 10s..."
             sleep 10
           done
