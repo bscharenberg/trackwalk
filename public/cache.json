@@ -1,6 +1,6 @@
 {
-  "builtAt": "2026-12-20T17:45:34.026Z",
-  "totalItems": 20,
+  "builtAt": "2026-12-20T18:01:00.250Z",
+  "totalItems": 19,
   "categories": {
     "shorts": {
       "id": "shorts",
@@ -174,23 +174,6 @@
           "url": "https://www.youtube.com/watch?v=XNVMPhq4aIA",
           "isShort": true,
           "score": 21,
-          "category": "shorts"
-        },
-        {
-          "id": "Ak_3pYSrRJI",
-          "type": "video",
-          "source": "youtube",
-          "channelId": "UCWS4nfoou79mwo9nHew49fA",
-          "channelName": "UCI MTB World Series",
-          "title": "Nothing but class 🤩",
-          "description": "Nothing but class 🤩\n\nVali Höll made it two wins in a row with a champion's performance in Loudenvielle 🏆\n\n📍Loudenvielle - Peyragudes presented by FACOM 🏁 Women’s UCI DHI World Cup",
-          "thumbnail": "https://i.ytimg.com/vi/Ak_3pYSrRJI/maxresdefault.jpg",
-          "thumbnailWidth": 1280,
-          "thumbnailHeight": 720,
-          "publishedAt": "2026-11-20T17:53:21Z",
-          "url": "https://www.youtube.com/watch?v=Ak_3pYSrRJI",
-          "isShort": true,
-          "score": 23,
           "category": "shorts"
         }
       ]
