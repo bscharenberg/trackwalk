@@ -1,6 +1,6 @@
 {
-  "builtAt": "2026-12-20T15:30:36.441Z",
-  "totalItems": 21,
+  "builtAt": "2026-12-20T15:45:38.499Z",
+  "totalItems": 20,
   "categories": {
     "shorts": {
       "id": "shorts",
@@ -191,23 +191,6 @@
           "url": "https://www.youtube.com/watch?v=Ak_3pYSrRJI",
           "isShort": true,
           "score": 23,
-          "category": "shorts"
-        },
-        {
-          "id": "5qq_YHVaFtg",
-          "type": "video",
-          "source": "youtube",
-          "channelId": "UCWS4nfoou79mwo9nHew49fA",
-          "channelName": "UCI MTB World Series",
-          "title": "Years in the making 🥹",
-          "description": "Years in the making 🥹\n\nThe moment Luca Shaw crossed the line to take his debut World Cup win 🥇💪\n\n📍Loudenvielle - Peyragudes presented by FACOM 🏁 Men’s UCI DHI World Cup",
-          "thumbnail": "https://i.ytimg.com/vi/5qq_YHVaFtg/maxresdefault.jpg",
-          "thumbnailWidth": 1280,
-          "thumbnailHeight": 720,
-          "publishedAt": "2026-11-20T15:34:22Z",
-          "url": "https://www.youtube.com/watch?v=5qq_YHVaFtg",
-          "isShort": true,
-          "score": 20,
           "category": "shorts"
         }
       ]
