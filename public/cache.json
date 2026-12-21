@@ -1,6 +1,6 @@
 {
-  "builtAt": "2026-12-21T15:00:42.876Z",
-  "totalItems": 21,
+  "builtAt": "2026-12-21T15:15:38.761Z",
+  "totalItems": 22,
   "categories": {
     "shorts": {
       "id": "shorts",
@@ -303,6 +303,21 @@
       "label": "Pits",
       "items": [
         {
+          "id": "https://www.pinkbike.com/news/video-how-we-roll--season-5--ep-03-unchartered-territory.html?trk=rss",
+          "type": "article",
+          "source": "pinkbike",
+          "channelId": null,
+          "channelName": "Pinkbike",
+          "title": "Video: Highs, Lows & Unexpected Challenges for Orbea FMD Racing in 'How We Roll' S5 E3",
+          "description": "Episode three features a look at the 32” Rallon prototype raced by Martin Maes at the World Championships.( Photos: 6 )",
+          "thumbnail": "https://ep1.pinkbike.org/p2pb30638011/p2pb30638011.jpg",
+          "publishedAt": "2026-12-21T11:59:00.000Z",
+          "url": "https://www.pinkbike.com/news/video-how-we-roll--season-5--ep-03-unchartered-territory.html?trk=rss",
+          "categories": [],
+          "score": 13,
+          "category": "paddock"
+        },
+        {
           "id": "https://www.pinkbike.com/news/video-rob-warner-rides-the-first-ever-uci-downhill-world-cup-track.html?trk=rss",
           "type": "article",
           "source": "pinkbike",
@@ -311,7 +326,7 @@
           "title": "Video: Rob Warner Rides the First-Ever UCI Downhill World Cup Track",
           "description": "Rob Warner returns to Monaco, to ride the original downhill World Cup track.( Comments: 5 )",
           "thumbnail": "https://ep1.pinkbike.org/p2pb30644918/p2pb30644918.jpg",
-          "publishedAt": "2026-12-21T11:57:00.000Z",
+          "publishedAt": "2026-12-21T11:56:00.000Z",
           "url": "https://www.pinkbike.com/news/video-rob-warner-rides-the-first-ever-uci-downhill-world-cup-track.html?trk=rss",
           "categories": [],
           "score": 8,
@@ -383,7 +398,7 @@
           "title": "Video: Loic Bruni Is On a Comeback Mission",
           "description": "Bruni's looking faster than ever as he rips it up in La Thuile.( Comments: 66 )",
           "thumbnail": "https://ep1.pinkbike.org/p2pb30638670/p2pb30638670.jpg",
-          "publishedAt": "2026-12-18T11:45:00.000Z",
+          "publishedAt": "2026-12-18T11:44:00.000Z",
           "url": "https://www.pinkbike.com/news/video-loic-brunis-on-a-comeback-mission.html?trk=rss",
           "categories": [],
           "score": 8,
