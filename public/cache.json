@@ -1,6 +1,6 @@
 {
-  "builtAt": "2026-12-21T17:15:38.200Z",
-  "totalItems": 22,
+  "builtAt": "2026-12-21T17:30:38.767Z",
+  "totalItems": 21,
   "categories": {
     "shorts": {
       "id": "shorts",
@@ -158,23 +158,6 @@
           "isShort": true,
           "score": 20,
           "category": "shorts"
-        },
-        {
-          "id": "XNVMPhq4aIA",
-          "type": "video",
-          "source": "youtube",
-          "channelId": "UCWS4nfoou79mwo9nHew49fA",
-          "channelName": "UCI MTB World Series",
-          "title": "UNSTOPPABLE 👑",
-          "description": "UNSTOPPABLE 👑\n\nVali Höll claimed a stellar victory in Pal Arinsal, holding off Gracey Hemstreet and Sacha Earnest after another thrilling day of downhill racing 🤩\n\n🥇 Vali Höll – 3:06.717\n🥈 Gracey Hemstreet +0.485\n🥉 Sacha Earnest +2.869\n\n📍Pal Arinsal, Andorra 🏁 Elite Women’s UCI DHI World Cup",
-          "thumbnail": "https://i.ytimg.com/vi/XNVMPhq4aIA/maxresdefault.jpg",
-          "thumbnailWidth": 1280,
-          "thumbnailHeight": 720,
-          "publishedAt": "2026-11-21T17:27:30Z",
-          "url": "https://www.youtube.com/watch?v=XNVMPhq4aIA",
-          "isShort": true,
-          "score": 21,
-          "category": "shorts"
         }
       ]
     },
@@ -309,7 +292,7 @@
           "channelId": null,
           "channelName": "Pinkbike",
           "title": "Video: Highs, Lows & Unexpected Challenges for Orbea FMD Racing in 'How We Roll' S5 E3",
-          "description": "Episode three features a look at the 32” Rallon prototype raced by Martin Maes at the World Championships.( Photos: 6, Comments: 3 )",
+          "description": "Episode three features a look at the 32” Rallon prototype raced by Martin Maes at the World Championships.( Photos: 6, Comments: 4 )",
           "thumbnail": "https://ep1.pinkbike.org/p2pb30638011/p2pb30638011.jpg",
           "publishedAt": "2026-12-21T11:57:00.000Z",
           "url": "https://www.pinkbike.com/news/video-how-we-roll--season-5--ep-03-unchartered-territory.html?trk=rss",
@@ -396,7 +379,7 @@
           "channelId": null,
           "channelName": "Pinkbike",
           "title": "Video: Loic Bruni Is On a Comeback Mission",
-          "description": "Bruni's looking faster than ever as he rips it up in La Thuile.( Comments: 66 )",
+          "description": "Bruni's looking faster than ever as he rips it up in La Thuile.( Comments: 67 )",
           "thumbnail": "https://ep1.pinkbike.org/p2pb30638670/p2pb30638670.jpg",
           "publishedAt": "2026-12-18T11:42:00.000Z",
           "url": "https://www.pinkbike.com/news/video-loic-brunis-on-a-comeback-mission.html?trk=rss",
