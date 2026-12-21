@@ -51,3 +51,22 @@ Cache built: 2026-12-17T21:30:32.379Z. Near-misses: 4 of 24. Flagged: 6.
 - UCI shorts with vague emoji titles ('Absolute class', 'Years in the making'): fine because they're official race clips, or is a title that doesn't say what it shows a problem?
 - Off-season: is a feed padded with season wraps, podcasts and gear tests in December what Bryon wants, or would he rather it be thin?
 - Trusted channels that also post enduro (Fox Factory's EDR wrap): should a trusted source's off-scope videos still be filtered by discipline?
+
+## 2026-12-21
+
+Cache built: 2026-12-21T12:15:34.682Z. Near-misses: 8 of 20. Flagged: 5.
+
+| Item ID | Title | Channel | Score / bar | Verdict | Reason | Ruling |
+|---|---|---|---|---|---|---|
+| tK9EnfdTmaA | Average Rob Races Me Through Every Obstacle at Turbo Cross 2026 | Just Ride | 6 / 6 | ask Bryon | It's the 'average rider vs pro' format Bryon wants, but Turbo Cross is a fun obstacle event rather than a DH race, 'Average Rob' is a YouTuber and not Rob Warner, and it only scraped through at exactly 6 because Just Ride is a trusted chan… | |
+| CFrT-v7cRT4 | Asa Vermette starting his 2027 Lenzerheide preparations 🤞😉 | UCI MTB World Series | 12 / 10 | keep | Asa getting ready for Lenzerheide is race prep that the culture brief names as a keep, so this thin pass is doing its job. | |
+| https:/​/www​.pinkbike.com/news/video-l… | Video: Loic Bruni Is On a Comeback Mission | Pinkbike | 8 / 6 | keep | Bruni building toward a comeback is exactly the off-season story a World Cup fan wants, and it's from Pinkbike, Bryon's main outlet. | |
+| fUgGixkvts | Team Rumor Leaks & Dak's Geometry and Suspension Numbers Revealed - Vital's B P… | Vital MTB | 10 / 10 | keep | It's mostly silly-season team rumours, and the bike numbers are a World Cup racer's race setup rather than a product review, so it falls on the racing side of the gear line. | |
+| P1KxraalKU | Rainbow Stripes = Mario Kart Star Tilly Boadle | Downtime Podcast | 10 / 10 | ask Bryon | This is the third Downtime clip cut from the same Tilly Boadle interview this week, and the full episode is already a named keep, so it's worth deciding whether the extra shorts add anything or just crowd the feed. | |
+
+**Patterns handed to `filter`:** none
+
+**Culture-brief gaps:** 
+- Events like Turbo Cross that pros ride but that aren't DH races: in or out when they come in the 'average rider vs pro' format?
+- Several shorts cut from one podcast episode (three Tilly Boadle clips from Downtime this week): should they count as duplicates of the full episode, or are short clips fine next to the long version s…
+- Should a trusted channel's off-scope or non-race videos (Just Ride this week, Fox Factory's EDR wrap on 2026-12-17) be held to the untrusted bar? That 2026-12-17 question still has no ruling.
