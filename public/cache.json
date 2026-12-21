@@ -1,6 +1,6 @@
 {
-  "builtAt": "2026-12-21T10:45:38.452Z",
-  "totalItems": 19,
+  "builtAt": "2026-12-21T11:00:47.355Z",
+  "totalItems": 20,
   "categories": {
     "shorts": {
       "id": "shorts",
@@ -302,6 +302,23 @@
       "id": "paddock",
       "label": "Pits",
       "items": [
+        {
+          "id": "tK9EnfdTmaA",
+          "type": "video",
+          "source": "youtube",
+          "channelId": "UCUjYvTWqwm7x6LU8uGLvdxQ",
+          "channelName": "Just Ride",
+          "title": "Average Rob Races Me Through Every Obstacle at Turbo Cross 2026",
+          "description": "Turbo Cross is live on Average Rob's channel on 22 December at 4pm CET:\nhttps://www.youtube.com/live/DH9sj36bEXc\n\nCheck out Average Rob's channel:\nhttps://www.youtube.com/averagerob\n\nRob Warner went to Belgium to ride the Turbo Cross course with Average Rob, the YouTuber who came up with the whole race. Rob raced downhill for years but has never done cyclocross, so Average Rob shows him the obstacles one by one and tells him how Turbo Cross started. Keep watching until the end to find out who won the race between Robs!\n\nLooking for more Just Ride? Check out all the episodes here:\nhttps://www.youtube.com/playlist?list=PLpfgeSePLuLxnuzGCXgpiQfMplr9bW-6c\n\nSubscribe to Red Bull Just Ride here:\nhttps://www.youtube.com/@RedBullJustRide?sub_confirmation=1\n\nWhether on your screens or in your ears, catch them speaking to the biggest names from the world of mountain biking, road cycling, and everything in-between. We've got some incredible guests planned - and we will be bringing you Just Ride from all around the world.\n\nCome and join the ride!",
+          "thumbnail": "https://i.ytimg.com/vi/tK9EnfdTmaA/maxresdefault.jpg",
+          "thumbnailWidth": 1280,
+          "thumbnailHeight": 720,
+          "publishedAt": "2026-12-21T10:57:33Z",
+          "url": "https://www.youtube.com/watch?v=tK9EnfdTmaA",
+          "isShort": false,
+          "score": 6,
+          "category": "paddock"
+        },
         {
           "id": "RMymWQ65xKU",
           "type": "video",
