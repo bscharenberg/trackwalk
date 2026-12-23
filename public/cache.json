@@ -1,11 +1,28 @@
 {
-  "builtAt": "2026-12-23T18:45:42.483Z",
-  "totalItems": 18,
+  "builtAt": "2026-12-23T19:00:39.005Z",
+  "totalItems": 19,
   "categories": {
     "shorts": {
       "id": "shorts",
       "label": "Shorts",
       "items": [
+        {
+          "id": "6_kXrgWsACo",
+          "type": "video",
+          "source": "youtube",
+          "channelId": "UCWS4nfoou79mwo9nHew49fA",
+          "channelName": "UCI MTB World Series",
+          "title": "Lachie Stevens-Mcnab reveals his first... 👀🇳🇿",
+          "description": "With two Elite UCI Downhill World Cup podiums and a UCI World Championship podium to his name, the young Kiwi has established himself as one of the sport’s most exciting rising talents.\n\nA serious contender heading into 2027! 🔥",
+          "thumbnail": "https://i.ytimg.com/vi/6_kXrgWsACo/maxresdefault.jpg",
+          "thumbnailWidth": 1280,
+          "thumbnailHeight": 720,
+          "publishedAt": "2026-12-23T18:45:32Z",
+          "url": "https://www.youtube.com/watch?v=6_kXrgWsACo",
+          "isShort": true,
+          "score": 14,
+          "category": "shorts"
+        },
         {
           "id": "_P1KxraalKU",
           "type": "video",
