@@ -1,6 +1,6 @@
 {
-  "builtAt": "2026-12-23T15:45:34.968Z",
-  "totalItems": 20,
+  "builtAt": "2026-12-23T16:00:39.993Z",
+  "totalItems": 19,
   "categories": {
     "shorts": {
       "id": "shorts",
@@ -302,21 +302,6 @@
       "id": "paddock",
       "label": "Pits",
       "items": [
-        {
-          "id": "https://www.pinkbike.com/news/video-how-we-roll--season-5--ep-03-unchartered-territory.html?trk=rss",
-          "type": "article",
-          "source": "pinkbike",
-          "channelId": null,
-          "channelName": "Pinkbike",
-          "title": "Video: Highs, Lows & Unexpected Challenges for Orbea FMD Racing in 'How We Roll' S5 E3",
-          "description": "Episode three features a look at the 32” Rallon prototype raced by Martin Maes at the World Championships.( Photos: 6, Comments: 20 )",
-          "thumbnail": "https://ep1.pinkbike.org/p2pb30638011/p2pb30638011.jpg",
-          "publishedAt": "2026-12-21T11:32:00.000Z",
-          "url": "https://www.pinkbike.com/news/video-how-we-roll--season-5--ep-03-unchartered-territory.html?trk=rss",
-          "categories": [],
-          "score": 13,
-          "category": "paddock"
-        },
         {
           "id": "tK9EnfdTmaA",
           "type": "video",
