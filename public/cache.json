@@ -1,6 +1,6 @@
 {
-  "builtAt": "2026-12-24T02:00:58.318Z",
-  "totalItems": 19,
+  "builtAt": "2026-12-24T02:15:34.502Z",
+  "totalItems": 20,
   "categories": {
     "shorts": {
       "id": "shorts",
@@ -165,6 +165,23 @@
       "id": "race-runs",
       "label": "Race runs",
       "items": [
+        {
+          "id": "vORJ3d0039o",
+          "type": "video",
+          "source": "youtube",
+          "channelId": "UCcX5xwMOCt92bi0dmspMFQw",
+          "channelName": "Vital MTB",
+          "title": "What 1 SECOND Means in World Cup Downhill",
+          "description": "Four hundredths of a second. That's all it took for Matt Walker to miss a direct ticket to the final at the La Thuile World Cup Downhill race. And he wasn't alone.\n\nWe break down how World Cup qualifying works, why Lenzerheide was the cruelest round of the year, and showcase the two riders who lived on the wrong side of the cut line: Orbea FMD's Oliver Zwar and Trek's Matt Walker.\n\n⏱️ Chapters\n0:00 Four hundredths of a second\n0:34 How Elite Men qualifying works\n0:53 31 riders barely missing finals\n1:12 Lenzerheide: the cruelest round\n1:27 Oliver Zwar: 4 near misses, 1 final\n2:24 Matt Walker: 5 near misses\n3:20 Adding it up",
+          "thumbnail": "https://i.ytimg.com/vi/vORJ3d0039o/maxresdefault.jpg",
+          "thumbnailWidth": 1280,
+          "thumbnailHeight": 720,
+          "publishedAt": "2026-12-24T02:05:54Z",
+          "url": "https://www.youtube.com/watch?v=vORJ3d0039o",
+          "isShort": false,
+          "score": 18,
+          "category": "race-runs"
+        },
         {
           "id": "CvsEV8gorFg",
           "type": "video",
