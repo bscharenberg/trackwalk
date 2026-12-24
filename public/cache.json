@@ -1,6 +1,6 @@
 {
-  "builtAt": "2026-12-24T16:25:27.676Z",
-  "totalItems": 20,
+  "builtAt": "2026-12-24T16:30:35.756Z",
+  "totalItems": 19,
   "categories": {
     "shorts": {
       "id": "shorts",
@@ -140,23 +140,6 @@
           "url": "https://www.youtube.com/watch?v=brP_5fWOWIg",
           "isShort": true,
           "score": 20,
-          "category": "shorts"
-        },
-        {
-          "id": "SLZGs04eJuQ",
-          "type": "video",
-          "source": "youtube",
-          "channelId": "UCWS4nfoou79mwo9nHew49fA",
-          "channelName": "UCI MTB World Series",
-          "title": "An agonising wait 👀",
-          "description": "An agonising wait 👀\n\nPure relief for Marine Cabirou in Val di Sole as she marked her 10th World Cup victory in 2025 🤩",
-          "thumbnail": "https://i.ytimg.com/vi/SLZGs04eJuQ/maxresdefault.jpg",
-          "thumbnailWidth": 1280,
-          "thumbnailHeight": 720,
-          "publishedAt": "2026-11-24T16:28:21Z",
-          "url": "https://www.youtube.com/watch?v=SLZGs04eJuQ",
-          "isShort": true,
-          "score": 10,
           "category": "shorts"
         }
       ]
