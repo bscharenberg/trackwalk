@@ -1,6 +1,6 @@
 {
-  "builtAt": "2026-12-27T10:00:38.388Z",
-  "totalItems": 19,
+  "builtAt": "2026-12-27T10:15:47.644Z",
+  "totalItems": 18,
   "categories": {
     "shorts": {
       "id": "shorts",
@@ -123,23 +123,6 @@
           "url": "https://www.youtube.com/watch?v=hJV1NDJvaVU",
           "isShort": true,
           "score": 23,
-          "category": "shorts"
-        },
-        {
-          "id": "brP_5fWOWIg",
-          "type": "video",
-          "source": "youtube",
-          "channelId": "UCWS4nfoou79mwo9nHew49fA",
-          "channelName": "UCI MTB World Series",
-          "title": "A race for the history books 🤯",
-          "description": "A race for the history books 🤯\n\nAsa Vermette took his second win of the season in phenomenal style, unseating Max Alran by more than four seconds to claim victory in Whistler 🔥\n\n📍Whistler Mountain Bike Park, BC, Canada 🏁 Men’s Elite UCI DHI World Cup",
-          "thumbnail": "https://i.ytimg.com/vi/brP_5fWOWIg/maxresdefault.jpg",
-          "thumbnailWidth": 1280,
-          "thumbnailHeight": 720,
-          "publishedAt": "2026-11-27T10:09:25Z",
-          "url": "https://www.youtube.com/watch?v=brP_5fWOWIg",
-          "isShort": true,
-          "score": 20,
           "category": "shorts"
         }
       ]
