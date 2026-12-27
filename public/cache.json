@@ -1,6 +1,6 @@
 {
-  "builtAt": "2026-12-27T16:45:41.911Z",
-  "totalItems": 18,
+  "builtAt": "2026-12-27T17:00:42.286Z",
+  "totalItems": 17,
   "categories": {
     "shorts": {
       "id": "shorts",
@@ -106,23 +106,6 @@
           "url": "https://www.youtube.com/watch?v=aTNts1KLqbE",
           "isShort": true,
           "score": 10,
-          "category": "shorts"
-        },
-        {
-          "id": "hJV1NDJvaVU",
-          "type": "video",
-          "source": "youtube",
-          "channelId": "UCWS4nfoou79mwo9nHew49fA",
-          "channelName": "UCI MTB World Series",
-          "title": "Flawless from Vali Höll 😮‍💨🔥",
-          "description": "Flawless from Vali Höll 😮‍💨🔥\n\nOverall series confirmed, World champion's jersey on her back, and still gave it everything to take another victory in Whistler 🤩\n\n📍Whistler Mountain Bike Park, BC, Canada 🏁 Women’s Elite UCI DHI World Cup",
-          "thumbnail": "https://i.ytimg.com/vi/hJV1NDJvaVU/maxresdefault.jpg",
-          "thumbnailWidth": 1280,
-          "thumbnailHeight": 720,
-          "publishedAt": "2026-11-27T16:57:21Z",
-          "url": "https://www.youtube.com/watch?v=hJV1NDJvaVU",
-          "isShort": true,
-          "score": 23,
           "category": "shorts"
         }
       ]
