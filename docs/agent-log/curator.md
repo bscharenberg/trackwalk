@@ -70,3 +70,19 @@ Cache built: 2026-12-21T12:15:34.682Z. Near-misses: 8 of 20. Flagged: 5.
 - Events like Turbo Cross that pros ride but that aren't DH races: in or out when they come in the 'average rider vs pro' format?
 - Several shorts cut from one podcast episode (three Tilly Boadle clips from Downtime this week): should they count as duplicates of the full episode, or are short clips fine next to the long version s…
 - Should a trusted channel's off-scope or non-race videos (Just Ride this week, Fox Factory's EDR wrap on 2026-12-17) be held to the untrusted bar? That 2026-12-17 question still has no ruling.
+
+## 2026-12-28
+
+Cache built: 2026-12-21T12:15:34.682Z. Near-misses: 8 of 20. Flagged: 3.
+
+| Item ID | Title | Channel | Score / bar | Verdict | Reason | Ruling |
+|---|---|---|---|---|---|---|
+| tK9EnfdTmaA | Average Rob Races Me Through Every Obstacle at Turbo Cross 2026 | Just Ride | 6 / 6 | cut | By its title this is a creator having a go at a novelty bike race, not elite downhill, and nobody following the World Cup would miss it. | |
+| fUgGixkvts | Team Rumor Leaks & Dak's Geometry and Suspension Numbers Revealed - Vital's B P… | Vital MTB | 10 / 10 | ask Bryon | Team rumors are in, but half the title is Dak's bike numbers and Vital's separate 2027 rumors video (RMymWQ65xKU) went up the same day; if that covers the same rumors, keep the rumors video and drop this one. | |
+| P1KxraalKU | Rainbow Stripes = Mario Kart Star Tilly Boadle | Downtime Podcast | 10 / 10 | keep | The Mario Kart title is goofy and only makes sense if you know Tilly Boadle won a world title at 17, but she's the kind of up-and-comer the feed wants more of. | |
+
+**Patterns handed to `filter`:** none
+
+**Culture-brief gaps:** 
+- When a podcast posts a full episode plus several shorts with the same rider (Downtime has three Tilly Boadle items in the feed: UCjwI5NtfU8, yf8S7U4RnI0, P1KxraalKU), should all of them stay, or just…
+- Should off-scope videos from trusted channels still be held to the downhill test? Just Ride's Turbo Cross video raises it this week, and the same question from the 2026-12-17 entry about Fox Factory'…
