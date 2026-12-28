@@ -1,6 +1,6 @@
 {
-  "builtAt": "2026-12-28T18:00:42.352Z",
-  "totalItems": 18,
+  "builtAt": "2026-12-28T18:15:36.653Z",
+  "totalItems": 17,
   "categories": {
     "shorts": {
       "id": "shorts",
@@ -89,23 +89,6 @@
           "url": "https://www.youtube.com/watch?v=qgSAuDaDRhk",
           "isShort": true,
           "score": 13,
-          "category": "shorts"
-        },
-        {
-          "id": "aTNts1KLqbE",
-          "type": "video",
-          "source": "youtube",
-          "channelId": "UCgwpS_N4DQDYsip73rsQ6iA",
-          "channelName": "Downtime Podcast",
-          "title": "Ryan Gilchrist on Beyond Gravity Maydena",
-          "description": "Ryan Gilchrist has Beyond Gravity in Maydena circled for 2027. It’s a stacked start list full of World Cup regulars, and 30% of every pass sale goes straight into the rider prize pool.\n\nWant to know more about the event? Go back to our episode with the main man, Simon French, to hear what he has planned.\n\nDowntime listeners get 15% off the Super Fan package with the code DOWNTIME. That makes it about the same price as the main event pass, but you also get:\n– Content from late November, including the course build and testing\n– Access to stream the seeding event\n– Behind-the-scenes content across race week\n\nYou can watch live or on demand, with one payment and no subscription. The code runs until the end of November.",
-          "thumbnail": "https://i.ytimg.com/vi/aTNts1KLqbE/maxresdefault.jpg",
-          "thumbnailWidth": 1280,
-          "thumbnailHeight": 720,
-          "publishedAt": "2026-11-28T18:00:43Z",
-          "url": "https://www.youtube.com/watch?v=aTNts1KLqbE",
-          "isShort": true,
-          "score": 10,
           "category": "shorts"
         }
       ]
