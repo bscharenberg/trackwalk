@@ -1,6 +1,6 @@
 {
-  "builtAt": "2027-01-01T12:30:33.661Z",
-  "totalItems": 18,
+  "builtAt": "2027-01-01T12:45:33.050Z",
+  "totalItems": 19,
   "categories": {
     "shorts": {
       "id": "shorts",
@@ -309,6 +309,21 @@
       "label": "News",
       "items": [
         {
+          "id": "https://www.pinkbike.com/news/video-isabeau-courdurier-documents-her-return-to-professional-racing-in-through-it-all.html?trk=rss",
+          "type": "article",
+          "source": "pinkbike",
+          "channelId": null,
+          "channelName": "Pinkbike",
+          "title": "Video: Isabeau Courdurier Documents her Return to Professional Racing in 'Through It All'",
+          "description": "From DH World Cups to Enduro World Champs Medals, Isabeau recaps her 2026 season.",
+          "thumbnail": "https://ep1.pinkbike.org/p2pb30673284/p2pb30673284.jpg",
+          "publishedAt": "2027-01-01T11:59:00.000Z",
+          "url": "https://www.pinkbike.com/news/video-isabeau-courdurier-documents-her-return-to-professional-racing-in-through-it-all.html?trk=rss",
+          "categories": [],
+          "score": 13,
+          "category": "news"
+        },
+        {
           "id": "https://www.pinkbike.com/news/isabeau-courdurier-parts-ways-with-lapierre-after-7-years.html?trk=rss",
           "type": "article",
           "source": "pinkbike",
@@ -317,7 +332,7 @@
           "title": "Isabeau Courdurier Parts Ways with Lapierre After 7 Years",
           "description": "We look forward to finding out who Courdurier will be riding for in 2027.( Photos: 1, Comments: 10 )",
           "thumbnail": "https://ep1.pinkbike.org/p2pb27234151/p2pb27234151.jpg",
-          "publishedAt": "2026-12-30T11:52:00.000Z",
+          "publishedAt": "2026-12-30T11:51:00.000Z",
           "url": "https://www.pinkbike.com/news/isabeau-courdurier-parts-ways-with-lapierre-after-7-years.html?trk=rss",
           "categories": [],
           "score": 6,
@@ -332,7 +347,7 @@
           "title": "Video: Orbea FMD Racing Wraps Up the 2026 Race Season in 'How We Roll' S5 E4",
           "description": "Orbea FMD Racing reflects on the final races of the 2026 race season.( Photos: 3, Comments: 28 )",
           "thumbnail": "https://ep1.pinkbike.org/p2pb30661066/p2pb30661066.jpg",
-          "publishedAt": "2026-12-28T11:36:00.000Z",
+          "publishedAt": "2026-12-28T11:35:00.000Z",
           "url": "https://www.pinkbike.com/news/video-how-we-roll--season-5--ep-04-the-last-hurrah.html?trk=rss",
           "categories": [],
           "score": 10,
