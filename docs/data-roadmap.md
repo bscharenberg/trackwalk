@@ -75,6 +75,15 @@ Build the two templates with the `social` agent and test them on 2026 data befor
 - **Pre-race preview:** past winners at this venue (all eras after Phase 2), weather history (Phase 3), current form, riders' best results here.
 - **Post-race recap:** winning margin vs history, how the result compares to qualifying, splits where available, age and first-win notes.
 
+## To-do (Bryon, 2027-01-01): go deeper. Not yet scoped
+A historical database of every kind of data relevant to racing, beyond results. This also feeds the content workstream (data-driven Reels). Candidates so far:
+- **Weather:** already Phase 3 above.
+- **Who raced and who didn't:** absences, injuries, wildcards, a rider missing a round they'd normally race. Partly derivable from entry lists vs. finals sheets; injury reasons need a news source.
+- **Equipment** (bike brand, wheel size, mullet vs 29er, tyres): **conflicts with "Not worth doing" below.** Re-open that call with a better source (bike checks, team announcements) before building anything. Don't derive it from team names.
+- More to add as they come up.
+
+Scope each one the same way as Phases 1–4: tested source, coverage, accuracy, effort.
+
 ## Not worth doing
 
 - **Bike brand per rider:** only derivable loosely from team names, changes mid-season, low accuracy.
