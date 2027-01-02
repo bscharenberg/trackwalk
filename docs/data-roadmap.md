@@ -56,9 +56,11 @@ These cost almost nothing because the data is already on disk.
 
 **How far to trust it:**
 - The same German pages for 2009, 2010 and 2012 match our UCI data on all 126 podium places.
-- Every winner in 2001, 2005, 2006 and 2008 matches English Wikipedia, and so do the 2008 podiums. The other 12 seasons' rounds rest on the German pages alone.
+- Every winner in 2001, 2005, 2006 and 2008 matches English Wikipedia, and so do the 2008 podiums. The other 12 seasons' rounds come from the German pages alone.
+- Spot checks for those 12 seasons (2027-01-02) against race reports from the time (VeloNews, Cyclingnews, Mountain Zone, Mountain Bike Action) and two Pinkbike winner lists: 79 of their 150 finals checked, 23 of them as full podiums, all matching. **1993 and 1995 have no second source for single rounds,** and 1994 has one (Mammoth Lakes).
+- Grouse Mountain 2003: reports from the day name Gary Houseman the winner. He was later suspended for a positive THC test and the result voided, so Ivan Oulego is right.
 - All 114 medals match between the two Wikipedias.
-- The 2003 men's overall disagrees on 2nd and 3rd. We use the German order (Pascal 671, Gracia 662) because it gives points.
+- The 2003 men's overall disagrees on 2nd and 3rd between the two Wikipedias. We use the German order (Pascal 671, Gracia 662). sport-record.de has the same order, and a report before Houseman's result was voided had Gracia ahead, which explains the other version.
 - **Dates are weaker than names.** Four 1994 rounds have none. Two 2008 rounds (Mont-Sainte-Anne, Bromont) are a day later on English Wikipedia. Check a date before publishing it or using it for weather.
 
 **Names** follow `results.json` where the rider appears there, so "Samuel Hill" is one rider across both files. Nathan Rennie was listed once as NZL (Vail 2000) and is stored as AUS.
