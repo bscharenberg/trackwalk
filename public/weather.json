@@ -129,15 +129,15 @@
     "lenzerheide-2025": {"date":"2025-09-20","dateSource":"Wikipedia season page","modeled":{"rainDayMm":0,"rainRaceMm":0,"rainPrior48Mm":0,"tempMaxC":22.3,"temp14C":22.3,"gustRaceKmh":53}},
     "lake-placid-2025": {"date":"2025-10-04","dateSource":"Wikipedia season page","modeled":{"rainDayMm":0,"rainRaceMm":0,"rainPrior48Mm":0,"tempMaxC":25.1,"temp14C":24.5,"gustRaceKmh":25}},
     "mont-sainte-anne-2025": {"date":"2025-10-11","dateSource":"Wikipedia season page","modeled":{"rainDayMm":0,"rainRaceMm":0,"rainPrior48Mm":0,"tempMaxC":15.8,"temp14C":15.4,"gustRaceKmh":31}},
-    "race-of-south-korea-2026": {"date":"2026-05-02","dateSource":"results.json (timing vendor)","modeled":{"rainDayMm":0.1,"rainRaceMm":0,"rainPrior48Mm":2.6,"tempMaxC":19.3,"temp14C":17.1,"gustRaceKmh":40}},
-    "loudenvielle-2026": {"date":"2026-05-28","dateSource":"results.json (timing vendor)","modeled":{"rainDayMm":0,"rainRaceMm":0,"rainPrior48Mm":1.5,"tempMaxC":27,"temp14C":26.6,"gustRaceKmh":33}},
-    "leogang-2026": {"date":"2026-06-13","dateSource":"results.json (timing vendor)","modeled":{"rainDayMm":9.7,"rainRaceMm":0.2,"rainPrior48Mm":24.5,"tempMaxC":22.6,"temp14C":21.6,"gustRaceKmh":58}},
-    "lenzerheide-2026": {"date":"2026-06-20","dateSource":"results.json (timing vendor)","modeled":{"rainDayMm":2,"rainRaceMm":1.6,"rainPrior48Mm":4.1,"tempMaxC":23.9,"temp14C":23.1,"gustRaceKmh":33}},
-    "la-thuile-2026": {"date":"2026-07-04","dateSource":"results.json (timing vendor)","modeled":{"rainDayMm":0,"rainRaceMm":0,"rainPrior48Mm":0,"tempMaxC":23.1,"temp14C":22.4,"gustRaceKmh":35}},
-    "pal-arinsal-2026": {"date":"2026-07-11","dateSource":"results.json (timing vendor)","modeled":{"rainDayMm":0.3,"rainRaceMm":0.2,"rainPrior48Mm":0.3,"tempMaxC":24.8,"temp14C":24.1,"gustRaceKmh":31}},
-    "les-gets-2026": {"date":"2026-08-22","dateSource":"results.json (timing vendor)","modeled":{"rainDayMm":1.8,"rainRaceMm":0.1,"rainPrior48Mm":44.5,"tempMaxC":17.5,"temp14C":16.7,"gustRaceKmh":34}},
-    "val-di-sole-2026": {"date":"2026-08-29","dateSource":"results.json (timing vendor)","modeled":{"rainDayMm":0.7,"rainRaceMm":0.5,"rainPrior48Mm":18.2,"tempMaxC":23.5,"temp14C":23.4,"gustRaceKmh":32}},
-    "whistler-2026": {"date":"2026-09-27","dateSource":"results.json (timing vendor)","modeled":{"rainDayMm":0,"rainRaceMm":0,"rainPrior48Mm":28.4,"tempMaxC":15.5,"temp14C":15,"gustRaceKmh":16}},
-    "lake-placid-2026": {"date":"2026-10-04","dateSource":"results.json (timing vendor)","modeled":{"rainDayMm":0,"rainRaceMm":0,"rainPrior48Mm":20.8,"tempMaxC":16.3,"temp14C":15.9,"gustRaceKmh":50}}
+    "race-of-south-korea-2026": {"date":"2026-05-02","dateSource":"Wikipedia season page + timing vendor","modeled":{"rainDayMm":0.1,"rainRaceMm":0,"rainPrior48Mm":2.6,"tempMaxC":19.3,"temp14C":17.1,"gustRaceKmh":40}},
+    "loudenvielle-2026": {"date":"2026-05-31","dateSource":"Pinkbike race report","note":"Thick dust, track breaking up through the day.","modeled":{"rainDayMm":4.9,"rainRaceMm":4.6,"rainPrior48Mm":7.1,"tempMaxC":23,"temp14C":23,"gustRaceKmh":26}},
+    "leogang-2026": {"date":"2026-06-13","dateSource":"Wikipedia season page + timing vendor","modeled":{"rainDayMm":9.7,"rainRaceMm":0.2,"rainPrior48Mm":24.5,"tempMaxC":22.6,"temp14C":21.6,"gustRaceKmh":58}},
+    "lenzerheide-2026": {"date":"2026-06-20","dateSource":"Wikipedia season page + timing vendor","modeled":{"rainDayMm":2,"rainRaceMm":1.6,"rainPrior48Mm":4.1,"tempMaxC":23.9,"temp14C":23.1,"gustRaceKmh":33}},
+    "la-thuile-2026": {"date":"2026-07-04","dateSource":"Wikipedia season page + timing vendor","modeled":{"rainDayMm":0,"rainRaceMm":0,"rainPrior48Mm":0,"tempMaxC":23.1,"temp14C":22.4,"gustRaceKmh":35}},
+    "pal-arinsal-2026": {"date":"2026-07-11","dateSource":"Wikipedia season page + timing vendor","modeled":{"rainDayMm":0.3,"rainRaceMm":0.2,"rainPrior48Mm":0.3,"tempMaxC":24.8,"temp14C":24.1,"gustRaceKmh":31}},
+    "les-gets-2026": {"date":"2026-08-22","dateSource":"Wikipedia season page + timing vendor","modeled":{"rainDayMm":1.8,"rainRaceMm":0.1,"rainPrior48Mm":44.5,"tempMaxC":17.5,"temp14C":16.7,"gustRaceKmh":34}},
+    "val-di-sole-2026": {"date":"2026-08-29","dateSource":"Tissot timing schedule + Pinkbike schedule","modeled":{"rainDayMm":0.7,"rainRaceMm":0.5,"rainPrior48Mm":18.2,"tempMaxC":23.5,"temp14C":23.4,"gustRaceKmh":32}},
+    "whistler-2026": {"date":"2026-09-27","dateSource":"Wikipedia season page + timing vendor","modeled":{"rainDayMm":0,"rainRaceMm":0,"rainPrior48Mm":28.4,"tempMaxC":15.5,"temp14C":15,"gustRaceKmh":16}},
+    "lake-placid-2026": {"date":"2026-10-04","dateSource":"Wikipedia season page + timing vendor","modeled":{"rainDayMm":0,"rainRaceMm":0,"rainPrior48Mm":20.8,"tempMaxC":16.3,"temp14C":15.9,"gustRaceKmh":50}}
   }
 }
