@@ -1,0 +1,2460 @@
+{
+ "_about": "Elite downhill before the UCI data starts in 2009. World Cup top 3 per round and overall top 3 to 6 (1993-2008), World Championship medals (1990-2008). Podiums only: no times, no full results. Names use the spelling in results.json where the rider appears there. See docs/data-roadmap.md, Phase 2.",
+ "credit": "Results from Wikipedia contributors (CC BY-SA 4.0)",
+ "retrieved": "2027-01-02",
+ "worldsSourceRef": {
+  "men": "https://en.wikipedia.org/w/index.php?title=UCI_Mountain_Bike_%26_Trials_World_Championships_%E2%80%93_Men%27s_downhill&oldid=1378973470",
+  "women": "https://en.wikipedia.org/w/index.php?title=UCI_Mountain_Bike_%26_Trials_World_Championships_%E2%80%93_Women%27s_downhill&oldid=1310043078"
+ },
+ "seasons": {
+  "1990": {
+   "worlds": {
+    "venue": "Durango",
+    "slug": "durango-worlds-1990",
+    "country": "USA",
+    "men": [
+     {"rank": 1, "name": "Greg Herbold", "nat": "USA"},
+     {"rank": 2, "name": "Mike Kloser", "nat": "USA"},
+     {"rank": 3, "name": "Paul Thomasberg", "nat": "USA"}
+    ],
+    "women": [
+     {"rank": 1, "name": "Cindy Devine", "nat": "CAN"},
+     {"rank": 2, "name": "Elladee Brown", "nat": "CAN"},
+     {"rank": 3, "name": "Penny Davidson", "nat": "USA"}
+    ]
+   }
+  },
+  "1991": {
+   "worlds": {
+    "venue": "Ciocco",
+    "slug": "ciocco-worlds-1991",
+    "country": "ITA",
+    "men": [
+     {"rank": 1, "name": "Albert Iten", "nat": "SUI"},
+     {"rank": 2, "name": "John Tomac", "nat": "USA"},
+     {"rank": 3, "name": "Glen Adams", "nat": "USA"}
+    ],
+    "women": [
+     {"rank": 1, "name": "Giovanna Bonazzi", "nat": "ITA"},
+     {"rank": 2, "name": "Nathalie Fiat", "nat": "FRA"},
+     {"rank": 3, "name": "Cindy Devine", "nat": "CAN"}
+    ]
+   }
+  },
+  "1992": {
+   "worlds": {
+    "venue": "Bromont",
+    "slug": "bromont-worlds-1992",
+    "country": "CAN",
+    "men": [
+     {"rank": 1, "name": "Dave Cullinan", "nat": "USA"},
+     {"rank": 2, "name": "Jimmy Deaton", "nat": "USA"},
+     {"rank": 3, "name": "Christian Taillefer", "nat": "FRA"}
+    ],
+    "women": [
+     {"rank": 1, "name": "Juli Furtado", "nat": "USA"},
+     {"rank": 2, "name": "Kim Sonier", "nat": "USA"},
+     {"rank": 3, "name": "Cindy Devine", "nat": "CAN"}
+    ]
+   }
+  },
+  "1993": {
+   "worldCup": {
+    "sourceRef": "https://de.wikipedia.org/w/index.php?title=UCI-Mountainbike-Weltcup_1993&oldid=263333122",
+    "rounds": [
+     {
+      "round": 1,
+      "venue": "Cap-d'Ail",
+      "slug": "cap-d-ail-1993",
+      "country": "FRA",
+      "date": "1993-06-06",
+      "men": [
+       {"rank": 1, "name": "Nicolas Vouilloz", "nat": "FRA"},
+       {"rank": 2, "name": "Jürgen Beneke", "nat": "GER"},
+       {"rank": 3, "name": "Stefano Migliorini", "nat": "ITA"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Giovanna Bonazzi", "nat": "ITA"},
+       {"rank": 2, "name": "Regina Stiefl", "nat": "GER"},
+       {"rank": 3, "name": "Rita Bürgi", "nat": "SUI"}
+      ]
+     },
+     {
+      "round": 2,
+      "venue": "Lillehammer",
+      "slug": "lillehammer-1993",
+      "country": "NOR",
+      "date": "1993-06-13",
+      "men": [
+       {"rank": 1, "name": "Rune Høydahl", "nat": "NOR"},
+       {"rank": 2, "name": "Jürgen Beneke", "nat": "GER"},
+       {"rank": 3, "name": "Morten Jemtegaard", "nat": "NOR"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Regina Stiefl", "nat": "GER"},
+       {"rank": 2, "name": "Giovanna Bonazzi", "nat": "ITA"},
+       {"rank": 3, "name": "Brigitta Kasper", "nat": "SUI"}
+      ]
+     },
+     {
+      "round": 3,
+      "venue": "Mont-Sainte-Anne",
+      "slug": "mont-sainte-anne-1993",
+      "country": "CAN",
+      "date": "1993-06-27",
+      "men": [
+       {"rank": 1, "name": "John Tomac", "nat": "USA"},
+       {"rank": 2, "name": "Dave Cullinan", "nat": "USA"},
+       {"rank": 3, "name": "Jake Watson", "nat": "USA"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Missy Giove", "nat": "USA"},
+       {"rank": 2, "name": "Regina Stiefl", "nat": "GER"},
+       {"rank": 3, "name": "Penny Davidson", "nat": "USA"}
+      ]
+     },
+     {
+      "round": 4,
+      "venue": "Vail",
+      "slug": "vail-1993",
+      "country": "USA",
+      "date": "1993-07-10",
+      "men": [
+       {"rank": 1, "name": "Dave Cullinan", "nat": "USA"},
+       {"rank": 2, "name": "Jimmy Deaton", "nat": "USA"},
+       {"rank": 3, "name": "Stefano Migliorini", "nat": "ITA"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Missy Giove", "nat": "USA"},
+       {"rank": 2, "name": "Giovanna Bonazzi", "nat": "ITA"},
+       {"rank": 3, "name": "Penny Davidson", "nat": "USA"}
+      ]
+     },
+     {
+      "round": 5,
+      "venue": "Hunter Mountain",
+      "slug": "hunter-mountain-1993",
+      "country": "USA",
+      "date": "1993-07-31",
+      "men": [
+       {"rank": 1, "name": "Jürgen Beneke", "nat": "GER"},
+       {"rank": 2, "name": "Stefano Migliorini", "nat": "ITA"},
+       {"rank": 3, "name": "John Tomac", "nat": "USA"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Regina Stiefl", "nat": "GER"},
+       {"rank": 2, "name": "Giovanna Bonazzi", "nat": "ITA"},
+       {"rank": 3, "name": "Leigh Donovan", "nat": "USA"}
+      ]
+     },
+     {
+      "round": 6,
+      "venue": "Kaprun",
+      "slug": "kaprun-1993",
+      "country": "AUT",
+      "date": "1993-08-15",
+      "men": [
+       {"rank": 1, "name": "Jürgen Beneke", "nat": "GER"},
+       {"rank": 2, "name": "Jürgen Sprich", "nat": "GER"},
+       {"rank": 3, "name": "John Tomac", "nat": "USA"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Regina Stiefl", "nat": "GER"},
+       {"rank": 2, "name": "Giovanna Bonazzi", "nat": "ITA"},
+       {"rank": 3, "name": "Missy Giove", "nat": "USA"}
+      ]
+     }
+    ],
+    "overall": {
+     "men": [
+      {"rank": 1, "name": "Jürgen Beneke", "nat": "GER"},
+      {"rank": 2, "name": "John Tomac", "nat": "USA"},
+      {"rank": 3, "name": "Stefano Migliorini", "nat": "ITA"}
+     ],
+     "women": [
+      {"rank": 1, "name": "Regina Stiefl", "nat": "GER"},
+      {"rank": 2, "name": "Giovanna Bonazzi", "nat": "ITA"},
+      {"rank": 3, "name": "Missy Giove", "nat": "USA"}
+     ]
+    }
+   },
+   "worlds": {
+    "venue": "Métabief",
+    "slug": "metabief-worlds-1993",
+    "country": "FRA",
+    "men": [
+     {"rank": 1, "name": "Mike King", "nat": "USA"},
+     {"rank": 2, "name": "Paolo Caramellino", "nat": "ITA"},
+     {"rank": 3, "name": "Myles Rockwell", "nat": "USA"}
+    ],
+    "women": [
+     {"rank": 1, "name": "Giovanna Bonazzi", "nat": "ITA"},
+     {"rank": 2, "name": "Kim Sonier", "nat": "USA"},
+     {"rank": 3, "name": "Missy Giove", "nat": "USA"}
+    ]
+   }
+  },
+  "1994": {
+   "worldCup": {
+    "sourceRef": "https://de.wikipedia.org/w/index.php?title=UCI-Mountainbike-Weltcup_1994&oldid=259072873",
+    "rounds": [
+     {
+      "round": 1,
+      "venue": "Cap-d'Ail",
+      "slug": "cap-d-ail-1994",
+      "country": "FRA",
+      "date": "1994-06-11",
+      "men": [
+       {"rank": 1, "name": "François Gachet", "nat": "FRA"},
+       {"rank": 2, "name": "François Dola", "nat": "FRA"},
+       {"rank": 3, "name": "Nicolas Vouilloz", "nat": "FRA"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Anne-Caroline Chausson", "nat": "FRA"},
+       {"rank": 2, "name": "Kim Sonier", "nat": "USA"},
+       {"rank": 3, "name": "Missy Giove", "nat": "USA"}
+      ]
+     },
+     {
+      "round": 2,
+      "venue": "Bad Hindelang",
+      "slug": "bad-hindelang-1994",
+      "country": "GER",
+      "date": null,
+      "men": [
+       {"rank": 1, "name": "François Gachet", "nat": "FRA"},
+       {"rank": 2, "name": "Christian Taillefer", "nat": "FRA"},
+       {"rank": 3, "name": "Franck Roman", "nat": "FRA"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Missy Giove", "nat": "USA"},
+       {"rank": 2, "name": "Anne-Caroline Chausson", "nat": "FRA"},
+       {"rank": 3, "name": "Leigh Donovan", "nat": "USA"}
+      ]
+     },
+     {
+      "round": 3,
+      "venue": "Mont-Sainte-Anne",
+      "slug": "mont-sainte-anne-1994",
+      "country": "CAN",
+      "date": null,
+      "men": [
+       {"rank": 1, "name": "Jürgen Beneke", "nat": "GER"},
+       {"rank": 2, "name": "François Gachet", "nat": "FRA"},
+       {"rank": 3, "name": "Rob Warner", "nat": "GBR"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Elke Brutsaert", "nat": "USA"},
+       {"rank": 2, "name": "Missy Giove", "nat": "USA"},
+       {"rank": 3, "name": "Regina Stiefl", "nat": "GER"}
+      ]
+     },
+     {
+      "round": 4,
+      "venue": "Mammoth Lakes",
+      "slug": "mammoth-lakes-1994",
+      "country": "USA",
+      "date": "1994-07-09",
+      "men": [
+       {"rank": 1, "name": "Jürgen Beneke", "nat": "GER"},
+       {"rank": 2, "name": "John Tomac", "nat": "USA"},
+       {"rank": 3, "name": "Todd Tanner", "nat": "USA"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Kim Sonier", "nat": "USA"},
+       {"rank": 2, "name": "Giovanna Bonazzi", "nat": "ITA"},
+       {"rank": 3, "name": "Regina Stiefl", "nat": "GER"}
+      ]
+     },
+     {
+      "round": 5,
+      "venue": "Kaprun",
+      "slug": "kaprun-1994",
+      "country": "AUT",
+      "date": null,
+      "men": [
+       {"rank": 1, "name": "François Gachet", "nat": "FRA"},
+       {"rank": 2, "name": "Nicolas Vouilloz", "nat": "FRA"},
+       {"rank": 3, "name": "Myles Rockwell", "nat": "USA"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Missy Giove", "nat": "USA"},
+       {"rank": 2, "name": "Anne-Caroline Chausson", "nat": "FRA"},
+       {"rank": 3, "name": "Kim Sonier", "nat": "USA"}
+      ]
+     },
+     {
+      "round": 6,
+      "venue": "Silver Star",
+      "slug": "silver-star-1994",
+      "country": "CAN",
+      "date": null,
+      "men": [
+       {"rank": 1, "name": "François Gachet", "nat": "FRA"},
+       {"rank": 2, "name": "Myles Rockwell", "nat": "USA"},
+       {"rank": 3, "name": "Stefano Migliorini", "nat": "ITA"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Kim Sonier", "nat": "USA"},
+       {"rank": 2, "name": "Anne-Caroline Chausson", "nat": "FRA"},
+       {"rank": 3, "name": "Regina Stiefl", "nat": "GER"}
+      ]
+     }
+    ],
+    "overall": {
+     "men": [
+      {"rank": 1, "name": "François Gachet", "nat": "FRA"},
+      {"rank": 2, "name": "Jürgen Beneke", "nat": "GER"},
+      {"rank": 3, "name": "Nicolas Vouilloz", "nat": "FRA"}
+     ],
+     "women": [
+      {"rank": 1, "name": "Kim Sonier", "nat": "USA"},
+      {"rank": 2, "name": "Anne-Caroline Chausson", "nat": "FRA"},
+      {"rank": 3, "name": "Missy Giove", "nat": "USA"}
+     ]
+    }
+   },
+   "worlds": {
+    "venue": "Vail",
+    "slug": "vail-worlds-1994",
+    "country": "USA",
+    "men": [
+     {"rank": 1, "name": "François Gachet", "nat": "FRA"},
+     {"rank": 2, "name": "Tommy Johansson", "nat": "SWE"},
+     {"rank": 3, "name": "Corrado Hérin", "nat": "ITA"}
+    ],
+    "women": [
+     {"rank": 1, "name": "Missy Giove", "nat": "USA"},
+     {"rank": 2, "name": "Sophie Kempf", "nat": "FRA"},
+     {"rank": 3, "name": "Giovanna Bonazzi", "nat": "ITA"}
+    ]
+   }
+  },
+  "1995": {
+   "worldCup": {
+    "sourceRef": "https://de.wikipedia.org/w/index.php?title=UCI-Mountainbike-Weltcup_1995&oldid=259072872",
+    "rounds": [
+     {
+      "round": 1,
+      "venue": "Cap-d'Ail",
+      "slug": "cap-d-ail-1995",
+      "country": "FRA",
+      "date": "1995-05-21",
+      "men": [
+       {"rank": 1, "name": "Nicolas Vouilloz", "nat": "FRA"},
+       {"rank": 2, "name": "Mike King", "nat": "USA"},
+       {"rank": 3, "name": "Denis Bonnet", "nat": "FRA"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Missy Giove", "nat": "USA"},
+       {"rank": 2, "name": "Giovanna Bonazzi", "nat": "ITA"},
+       {"rank": 3, "name": "Nolvenn Le Caër", "nat": "FRA"}
+      ]
+     },
+     {
+      "round": 2,
+      "venue": "Åre",
+      "slug": "are-1995",
+      "country": "SWE",
+      "date": "1995-05-28",
+      "men": [
+       {"rank": 1, "name": "Bruno Zanchi", "nat": "ITA"},
+       {"rank": 2, "name": "Nicolas Vouilloz", "nat": "FRA"},
+       {"rank": 3, "name": "Corrado Hérin", "nat": "ITA"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Missy Giove", "nat": "USA"},
+       {"rank": 2, "name": "Giovanna Bonazzi", "nat": "ITA"},
+       {"rank": 3, "name": "Kim Sonier", "nat": "USA"}
+      ]
+     },
+     {
+      "round": 3,
+      "venue": "Mount Snow",
+      "slug": "mount-snow-1995",
+      "country": "USA",
+      "date": "1995-06-17",
+      "men": [
+       {"rank": 1, "name": "Todd Tanner", "nat": "USA"},
+       {"rank": 2, "name": "Mike King", "nat": "USA"},
+       {"rank": 3, "name": "Myles Rockwell", "nat": "USA"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Kim Sonier", "nat": "USA"},
+       {"rank": 2, "name": "Regina Stiefl", "nat": "GER"},
+       {"rank": 3, "name": "Leigh Donovan", "nat": "USA"}
+      ]
+     },
+     {
+      "round": 4,
+      "venue": "Mont-Sainte-Anne",
+      "slug": "mont-sainte-anne-1995",
+      "country": "CAN",
+      "date": "1995-06-24",
+      "men": [
+       {"rank": 1, "name": "Franck Roman", "nat": "FRA"},
+       {"rank": 2, "name": "Nicolas Vouilloz", "nat": "FRA"},
+       {"rank": 3, "name": "Corrado Hérin", "nat": "ITA"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Nolvenn Le Caër", "nat": "FRA"},
+       {"rank": 2, "name": "Giovanna Bonazzi", "nat": "ITA"},
+       {"rank": 3, "name": "Rita Bürgi", "nat": "SUI"}
+      ]
+     },
+     {
+      "round": 5,
+      "venue": "Big Bear Lake",
+      "slug": "big-bear-lake-1995",
+      "country": "USA",
+      "date": "1995-07-16",
+      "men": [
+       {"rank": 1, "name": "Mike King", "nat": "USA"},
+       {"rank": 2, "name": "Brian Lopes", "nat": "USA"},
+       {"rank": 3, "name": "François Gachet", "nat": "FRA"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Elke Brutsaert", "nat": "USA"},
+       {"rank": 2, "name": "Regina Stiefl", "nat": "GER"},
+       {"rank": 3, "name": "Leigh Donovan", "nat": "USA"}
+      ]
+     },
+     {
+      "round": 6,
+      "venue": "Kaprun",
+      "slug": "kaprun-1995",
+      "country": "AUT",
+      "date": "1995-08-13",
+      "men": [
+       {"rank": 1, "name": "Myles Rockwell", "nat": "USA"},
+       {"rank": 2, "name": "Nicolas Vouilloz", "nat": "FRA"},
+       {"rank": 3, "name": "Tomas Misser", "nat": "ESP"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Regina Stiefl", "nat": "GER"},
+       {"rank": 2, "name": "Anne-Caroline Chausson", "nat": "FRA"},
+       {"rank": 3, "name": "Elke Brutsaert", "nat": "USA"}
+      ]
+     }
+    ],
+    "overall": {
+     "men": [
+      {"rank": 1, "name": "Nicolas Vouilloz", "nat": "FRA"},
+      {"rank": 2, "name": "Mike King", "nat": "USA"},
+      {"rank": 3, "name": "Myles Rockwell", "nat": "USA"}
+     ],
+     "women": [
+      {"rank": 1, "name": "Regina Stiefl", "nat": "GER"},
+      {"rank": 2, "name": "Giovanna Bonazzi", "nat": "ITA"},
+      {"rank": 3, "name": "Kim Sonier", "nat": "USA"}
+     ]
+    }
+   },
+   "worlds": {
+    "venue": "Kirchzarten",
+    "slug": "kirchzarten-worlds-1995",
+    "country": "GER",
+    "men": [
+     {"rank": 1, "name": "Nicolas Vouilloz", "nat": "FRA"},
+     {"rank": 2, "name": "François Gachet", "nat": "FRA"},
+     {"rank": 3, "name": "Mike King", "nat": "USA"}
+    ],
+    "women": [
+     {"rank": 1, "name": "Leigh Donovan", "nat": "USA"},
+     {"rank": 2, "name": "Mercedes González", "nat": "ESP"},
+     {"rank": 3, "name": "Giovanna Bonazzi", "nat": "ITA"}
+    ]
+   }
+  },
+  "1996": {
+   "worldCup": {
+    "sourceRef": "https://de.wikipedia.org/w/index.php?title=UCI-Mountainbike-Weltcup_1996&oldid=259072871",
+    "rounds": [
+     {
+      "round": 1,
+      "venue": "Panticosa",
+      "slug": "panticosa-1996",
+      "country": "ESP",
+      "date": "1996-05-12",
+      "men": [
+       {"rank": 1, "name": "Tomas Misser", "nat": "ESP"},
+       {"rank": 2, "name": "Steve Peat", "nat": "GBR"},
+       {"rank": 3, "name": "Nicolas Vouilloz", "nat": "FRA"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Anne-Caroline Chausson", "nat": "FRA"},
+       {"rank": 2, "name": "Missy Giove", "nat": "USA"},
+       {"rank": 3, "name": "Nolvenn Le Caër", "nat": "FRA"}
+      ]
+     },
+     {
+      "round": 2,
+      "venue": "Nevegal",
+      "slug": "nevegal-1996",
+      "country": "ITA",
+      "date": "1996-05-19",
+      "men": [
+       {"rank": 1, "name": "Marcus Klausmann", "nat": "GER"},
+       {"rank": 2, "name": "Mike King", "nat": "USA"},
+       {"rank": 3, "name": "Nicolas Vouilloz", "nat": "FRA"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Anne-Caroline Chausson", "nat": "FRA"},
+       {"rank": 2, "name": "Missy Giove", "nat": "USA"},
+       {"rank": 3, "name": "Rita Bürgi", "nat": "SUI"}
+      ]
+     },
+     {
+      "round": 3,
+      "venue": "Mont-Sainte-Anne",
+      "slug": "mont-sainte-anne-1996",
+      "country": "CAN",
+      "date": "1996-06-15",
+      "men": [
+       {"rank": 1, "name": "Tomas Misser", "nat": "ESP"},
+       {"rank": 2, "name": "Mike King", "nat": "USA"},
+       {"rank": 3, "name": "Nicolas Vouilloz", "nat": "FRA"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Leigh Donovan", "nat": "USA"},
+       {"rank": 2, "name": "Anne-Caroline Chausson", "nat": "FRA"},
+       {"rank": 3, "name": "Nolvenn Le Caër", "nat": "FRA"}
+      ]
+     },
+     {
+      "round": 4,
+      "venue": "Les Gets",
+      "slug": "les-gets-1996",
+      "country": "FRA",
+      "date": "1996-08-10",
+      "men": [
+       {"rank": 1, "name": "Nicolas Vouilloz", "nat": "FRA"},
+       {"rank": 2, "name": "Shaun Palmer", "nat": "USA"},
+       {"rank": 3, "name": "Marcus Klausmann", "nat": "GER"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Anne-Caroline Chausson", "nat": "FRA"},
+       {"rank": 2, "name": "Mercedes González", "nat": "ESP"},
+       {"rank": 3, "name": "Kim Sonier", "nat": "USA"}
+      ]
+     },
+     {
+      "round": 5,
+      "venue": "Kaprun",
+      "slug": "kaprun-1996",
+      "country": "AUT",
+      "date": "1996-08-19",
+      "men": [
+       {"rank": 1, "name": "Rob Warner", "nat": "GBR"},
+       {"rank": 2, "name": "Nicolas Vouilloz", "nat": "FRA"},
+       {"rank": 3, "name": "Alexandre Balaud", "nat": "FRA"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Missy Giove", "nat": "USA"},
+       {"rank": 2, "name": "Kim Sonier", "nat": "USA"},
+       {"rank": 3, "name": "Elke Brutsaert", "nat": "USA"}
+      ]
+     },
+     {
+      "round": 6,
+      "venue": "Hawaii",
+      "slug": "hawaii-1996",
+      "country": "USA",
+      "date": "1996-09-07",
+      "men": [
+       {"rank": 1, "name": "John Tomac", "nat": "USA"},
+       {"rank": 2, "name": "Todd Snider", "nat": "USA"},
+       {"rank": 3, "name": "Myles Rockwell", "nat": "USA"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Missy Giove", "nat": "USA"},
+       {"rank": 2, "name": "Leigh Donovan", "nat": "USA"},
+       {"rank": 3, "name": "Elke Brutsaert", "nat": "USA"}
+      ]
+     }
+    ],
+    "overall": {
+     "men": [
+      {"rank": 1, "name": "Nicolas Vouilloz", "nat": "FRA", "points": 201},
+      {"rank": 2, "name": "Marcus Klausmann", "nat": "GER", "points": 184},
+      {"rank": 3, "name": "Tomas Misser", "nat": "ESP", "points": 169},
+      {"rank": 4, "name": "Mike King", "nat": "USA", "points": 166},
+      {"rank": 5, "name": "Shaun Palmer", "nat": "USA", "points": 152},
+      {"rank": 6, "name": "Steve Peat", "nat": "GBR", "points": 150}
+     ],
+     "women": [
+      {"rank": 1, "name": "Missy Giove", "nat": "USA", "points": 127},
+      {"rank": 2, "name": "Anne-Caroline Chausson", "nat": "FRA", "points": 125},
+      {"rank": 3, "name": "Leigh Donovan", "nat": "USA", "points": 100},
+      {"rank": 4, "name": "Mercedes González", "nat": "ESP", "points": 86},
+      {"rank": 5, "name": "Nolvenn Le Caër", "nat": "FRA", "points": 80},
+      {"rank": 6, "name": "Kim Sonier", "nat": "USA", "points": 78}
+     ]
+    }
+   },
+   "worlds": {
+    "venue": "Cairns",
+    "slug": "cairns-worlds-1996",
+    "country": "AUS",
+    "men": [
+     {"rank": 1, "name": "Nicolas Vouilloz", "nat": "FRA"},
+     {"rank": 2, "name": "Shaun Palmer", "nat": "USA"},
+     {"rank": 3, "name": "Bas de Bever", "nat": "NED"}
+    ],
+    "women": [
+     {"rank": 1, "name": "Anne-Caroline Chausson", "nat": "FRA"},
+     {"rank": 2, "name": "Leigh Donovan", "nat": "USA"},
+     {"rank": 3, "name": "Missy Giove", "nat": "USA"}
+    ]
+   }
+  },
+  "1997": {
+   "worldCup": {
+    "sourceRef": "https://de.wikipedia.org/w/index.php?title=UCI-Mountainbike-Weltcup_1997&oldid=259072869",
+    "rounds": [
+     {
+      "round": 1,
+      "venue": "Stellenbosch",
+      "slug": "stellenbosch-1997",
+      "country": "RSA",
+      "date": "1997-05-18",
+      "men": [
+       {"rank": 1, "name": "Bas de Bever", "nat": "NED"},
+       {"rank": 2, "name": "Jürgen Beneke", "nat": "GER"},
+       {"rank": 3, "name": "Tomas Misser", "nat": "ESP"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Elke Brutsaert", "nat": "USA"},
+       {"rank": 2, "name": "Missy Giove", "nat": "USA"},
+       {"rank": 3, "name": "Marla Streb", "nat": "USA"}
+      ]
+     },
+     {
+      "round": 2,
+      "venue": "Nevegal",
+      "slug": "nevegal-1997",
+      "country": "ITA",
+      "date": "1997-05-25",
+      "men": [
+       {"rank": 1, "name": "Corrado Hérin", "nat": "ITA"},
+       {"rank": 2, "name": "David Vázquez López", "nat": "ESP"},
+       {"rank": 3, "name": "Johan Engström", "nat": "SWE"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Anne-Caroline Chausson", "nat": "FRA"},
+       {"rank": 2, "name": "Giovanna Bonazzi", "nat": "ITA"},
+       {"rank": 3, "name": "Missy Giove", "nat": "USA"}
+      ]
+     },
+     {
+      "round": 3,
+      "venue": "Sierra Nevada",
+      "slug": "sierra-nevada-1997",
+      "country": "ESP",
+      "date": "1997-06-01",
+      "men": [
+       {"rank": 1, "name": "Corrado Hérin", "nat": "ITA"},
+       {"rank": 2, "name": "John Tomac", "nat": "USA"},
+       {"rank": 3, "name": "Steve Peat", "nat": "GBR"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Anne-Caroline Chausson", "nat": "FRA"},
+       {"rank": 2, "name": "Missy Giove", "nat": "USA"},
+       {"rank": 3, "name": "Leigh Donovan", "nat": "USA"}
+      ]
+     },
+     {
+      "round": 4,
+      "venue": "Mont-Sainte-Anne",
+      "slug": "mont-sainte-anne-1997",
+      "country": "CAN",
+      "date": "1997-06-28",
+      "men": [
+       {"rank": 1, "name": "Corrado Hérin", "nat": "ITA"},
+       {"rank": 2, "name": "Steve Peat", "nat": "GBR"},
+       {"rank": 3, "name": "Marcus Klausmann", "nat": "GER"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Missy Giove", "nat": "USA"},
+       {"rank": 2, "name": "Anne-Caroline Chausson", "nat": "FRA"},
+       {"rank": 3, "name": "Giovanna Bonazzi", "nat": "ITA"}
+      ]
+     },
+     {
+      "round": 5,
+      "venue": "Harrisonburg",
+      "slug": "harrisonburg-1997",
+      "country": "USA",
+      "date": "1997-07-06",
+      "men": [
+       {"rank": 1, "name": "Tomas Misser", "nat": "ESP"},
+       {"rank": 2, "name": "Jürgen Beneke", "nat": "GER"},
+       {"rank": 3, "name": "Myles Rockwell", "nat": "USA"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Leigh Donovan", "nat": "USA"},
+       {"rank": 2, "name": "Anne-Caroline Chausson", "nat": "FRA"},
+       {"rank": 3, "name": "Missy Giove", "nat": "USA"}
+      ]
+     },
+     {
+      "round": 6,
+      "venue": "Kaprun",
+      "slug": "kaprun-1997",
+      "country": "AUT",
+      "date": "1997-08-15",
+      "men": [
+       {"rank": 1, "name": "John Tomac", "nat": "USA"},
+       {"rank": 2, "name": "Jürgen Beneke", "nat": "GER"},
+       {"rank": 3, "name": "Nicolas Vouilloz", "nat": "FRA"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Missy Giove", "nat": "USA"},
+       {"rank": 2, "name": "Anne-Caroline Chausson", "nat": "FRA"},
+       {"rank": 3, "name": "Malin Lindgren", "nat": "SWE"}
+      ]
+     }
+    ],
+    "overall": {
+     "men": [
+      {"rank": 1, "name": "Corrado Hérin", "nat": "ITA", "points": 277},
+      {"rank": 2, "name": "Jürgen Beneke", "nat": "GER", "points": 265},
+      {"rank": 3, "name": "Tomas Misser", "nat": "ESP", "points": 233},
+      {"rank": 4, "name": "Bas de Bever", "nat": "NED", "points": 225},
+      {"rank": 5, "name": "John Tomac", "nat": "USA", "points": 222},
+      {"rank": 6, "name": "Rob Warner", "nat": "GBR", "points": 211}
+     ],
+     "women": [
+      {"rank": 1, "name": "Missy Giove", "nat": "USA", "points": 190},
+      {"rank": 2, "name": "Anne-Caroline Chausson", "nat": "FRA", "points": 190},
+      {"rank": 3, "name": "Leigh Donovan", "nat": "USA", "points": 152},
+      {"rank": 4, "name": "Giovanna Bonazzi", "nat": "ITA", "points": 149},
+      {"rank": 5, "name": "Elke Brutsaert", "nat": "USA", "points": 132},
+      {"rank": 6, "name": "Mercedes González", "nat": "ESP", "points": 126}
+     ]
+    }
+   },
+   "worlds": {
+    "venue": "Château-d'Œx",
+    "slug": "chateau-d-x-worlds-1997",
+    "country": "SUI",
+    "men": [
+     {"rank": 1, "name": "Nicolas Vouilloz", "nat": "FRA"},
+     {"rank": 2, "name": "John Tomac", "nat": "USA"},
+     {"rank": 3, "name": "Cédric Gracia", "nat": "FRA"}
+    ],
+    "women": [
+     {"rank": 1, "name": "Anne-Caroline Chausson", "nat": "FRA"},
+     {"rank": 2, "name": "Marielle Saner", "nat": "SUI"},
+     {"rank": 3, "name": "Katja Repo", "nat": "FIN"}
+    ]
+   }
+  },
+  "1998": {
+   "worldCup": {
+    "sourceRef": "https://de.wikipedia.org/w/index.php?title=UCI-Mountainbike-Weltcup_1998&oldid=259072866",
+    "rounds": [
+     {
+      "round": 1,
+      "venue": "Stellenbosch",
+      "slug": "stellenbosch-1998",
+      "country": "RSA",
+      "date": "1998-04-05",
+      "men": [
+       {"rank": 1, "name": "Nicolas Vouilloz", "nat": "FRA"},
+       {"rank": 2, "name": "David Vázquez López", "nat": "ESP"},
+       {"rank": 3, "name": "Óscar Saiz", "nat": "ESP"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Anne-Caroline Chausson", "nat": "FRA"},
+       {"rank": 2, "name": "Leigh Donovan", "nat": "USA"},
+       {"rank": 3, "name": "Elke Brutsaert", "nat": "USA"}
+      ]
+     },
+     {
+      "round": 2,
+      "venue": "Nevegal",
+      "slug": "nevegal-1998",
+      "country": "ITA",
+      "date": "1998-05-24",
+      "men": [
+       {"rank": 1, "name": "Cédric Gracia", "nat": "FRA"},
+       {"rank": 2, "name": "Nicolas Vouilloz", "nat": "FRA"},
+       {"rank": 3, "name": "Johan Engström", "nat": "SWE"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Sari Jörgensen", "nat": "SUI"},
+       {"rank": 2, "name": "Leigh Donovan", "nat": "USA"},
+       {"rank": 3, "name": "Missy Giove", "nat": "USA"}
+      ]
+     },
+     {
+      "round": 3,
+      "venue": "Les Gets",
+      "slug": "les-gets-1998",
+      "country": "FRA",
+      "date": "1998-05-31",
+      "men": [
+       {"rank": 1, "name": "Christian Taillefer", "nat": "FRA"},
+       {"rank": 2, "name": "Johan Engström", "nat": "SWE"},
+       {"rank": 3, "name": "Mickaël Deldycke", "nat": "FRA"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Anne-Caroline Chausson", "nat": "FRA"},
+       {"rank": 2, "name": "Sabrina Jonnier", "nat": "FRA"},
+       {"rank": 3, "name": "Missy Giove", "nat": "USA"}
+      ]
+     },
+     {
+      "round": 4,
+      "venue": "Big Bear Lake",
+      "slug": "big-bear-lake-1998",
+      "country": "USA",
+      "date": "1998-06-21",
+      "men": [
+       {"rank": 1, "name": "David Vázquez López", "nat": "ESP"},
+       {"rank": 2, "name": "Scott Sharples", "nat": "AUS"},
+       {"rank": 3, "name": "Mickaël Pascal", "nat": "FRA"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Anne-Caroline Chausson", "nat": "FRA"},
+       {"rank": 2, "name": "Missy Giove", "nat": "USA"},
+       {"rank": 3, "name": "Cheri Elliott", "nat": "USA"}
+      ]
+     },
+     {
+      "round": 5,
+      "venue": "Snoqualmie Pass",
+      "slug": "snoqualmie-pass-1998",
+      "country": "USA",
+      "date": "1998-06-28",
+      "men": [
+       {"rank": 1, "name": "Steve Peat", "nat": "GBR"},
+       {"rank": 2, "name": "Nicolas Vouilloz", "nat": "FRA"},
+       {"rank": 3, "name": "David Vázquez López", "nat": "ESP"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Anne-Caroline Chausson", "nat": "FRA"},
+       {"rank": 2, "name": "Mercedes González", "nat": "ESP"},
+       {"rank": 3, "name": "Missy Giove", "nat": "USA"}
+      ]
+     },
+     {
+      "round": 6,
+      "venue": "Sierra Nevada",
+      "slug": "sierra-nevada-1998",
+      "country": "ESP",
+      "date": "1998-08-09",
+      "men": [
+       {"rank": 1, "name": "Nicolas Vouilloz", "nat": "FRA"},
+       {"rank": 2, "name": "Pau Misser", "nat": "ESP"},
+       {"rank": 3, "name": "Scott Sharples", "nat": "AUS"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Anne-Caroline Chausson", "nat": "FRA"},
+       {"rank": 2, "name": "Leigh Donovan", "nat": "USA"},
+       {"rank": 3, "name": "Marla Streb", "nat": "USA"}
+      ]
+     },
+     {
+      "round": 7,
+      "venue": "Kaprun",
+      "slug": "kaprun-1998",
+      "country": "AUT",
+      "date": "1998-08-16",
+      "men": [
+       {"rank": 1, "name": "Nicolas Vouilloz", "nat": "FRA"},
+       {"rank": 2, "name": "David Vázquez López", "nat": "ESP"},
+       {"rank": 3, "name": "Scott Sharples", "nat": "AUS"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Anne-Caroline Chausson", "nat": "FRA"},
+       {"rank": 2, "name": "Nolvenn Le Caër", "nat": "FRA"},
+       {"rank": 3, "name": "Missy Giove", "nat": "USA"}
+      ]
+     },
+     {
+      "round": 8,
+      "venue": "Arai",
+      "slug": "arai-1998",
+      "country": "JPN",
+      "date": "1998-08-30",
+      "men": [
+       {"rank": 1, "name": "Nicolas Vouilloz", "nat": "FRA"},
+       {"rank": 2, "name": "Mickaël Pascal", "nat": "FRA"},
+       {"rank": 3, "name": "Gerwin Peters", "nat": "NED"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Anne-Caroline Chausson", "nat": "FRA"},
+       {"rank": 2, "name": "Nolvenn Le Caër", "nat": "FRA"},
+       {"rank": 3, "name": "Sari Jörgensen", "nat": "SUI"}
+      ]
+     }
+    ],
+    "overall": {
+     "men": [
+      {"rank": 1, "name": "Nicolas Vouilloz", "nat": "FRA", "points": 440},
+      {"rank": 2, "name": "David Vázquez López", "nat": "ESP", "points": 351},
+      {"rank": 3, "name": "Cédric Gracia", "nat": "FRA", "points": 343},
+      {"rank": 4, "name": "Steve Peat", "nat": "GBR", "points": 335},
+      {"rank": 5, "name": "Mickaël Pascal", "nat": "FRA", "points": 329},
+      {"rank": 6, "name": "Johan Engström", "nat": "SWE", "points": 328}
+     ],
+     "women": [
+      {"rank": 1, "name": "Anne-Caroline Chausson", "nat": "FRA", "points": 300},
+      {"rank": 2, "name": "Missy Giove", "nat": "USA", "points": 231},
+      {"rank": 3, "name": "Nolvenn Le Caër", "nat": "FRA", "points": 216},
+      {"rank": 4, "name": "Leigh Donovan", "nat": "USA", "points": 185},
+      {"rank": 5, "name": "Mercedes González", "nat": "ESP", "points": 179},
+      {"rank": 6, "name": "Kim Sonier", "nat": "USA", "points": 169}
+     ]
+    }
+   },
+   "worlds": {
+    "venue": "Mont-Sainte-Anne",
+    "slug": "mont-sainte-anne-worlds-1998",
+    "country": "CAN",
+    "men": [
+     {"rank": 1, "name": "Nicolas Vouilloz", "nat": "FRA"},
+     {"rank": 2, "name": "Gerwin Peters", "nat": "NED"},
+     {"rank": 3, "name": "Mickaël Pascal", "nat": "FRA"}
+    ],
+    "women": [
+     {"rank": 1, "name": "Anne-Caroline Chausson", "nat": "FRA"},
+     {"rank": 2, "name": "Nolvenn Le Caër", "nat": "FRA"},
+     {"rank": 3, "name": "Cheri Elliott", "nat": "USA"}
+    ]
+   }
+  },
+  "1999": {
+   "worldCup": {
+    "sourceRef": "https://de.wikipedia.org/w/index.php?title=UCI-Mountainbike-Weltcup_1999&oldid=268074843",
+    "rounds": [
+     {
+      "round": 1,
+      "venue": "Les Gets",
+      "slug": "les-gets-1999",
+      "country": "FRA",
+      "date": "1999-05-22",
+      "men": [
+       {"rank": 1, "name": "Steve Peat", "nat": "GBR"},
+       {"rank": 2, "name": "Cédric Gracia", "nat": "FRA"},
+       {"rank": 3, "name": "Nicolas Vouilloz", "nat": "FRA"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Anne-Caroline Chausson", "nat": "FRA"},
+       {"rank": 2, "name": "Missy Giove", "nat": "USA"},
+       {"rank": 3, "name": "Marla Streb", "nat": "USA"}
+      ]
+     },
+     {
+      "round": 2,
+      "venue": "Maribor",
+      "slug": "maribor-1999",
+      "country": "SLO",
+      "date": "1999-05-29",
+      "men": [
+       {"rank": 1, "name": "Nicolas Vouilloz", "nat": "FRA"},
+       {"rank": 2, "name": "Steve Peat", "nat": "GBR"},
+       {"rank": 3, "name": "Gerwin Peters", "nat": "NED"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Anne-Caroline Chausson", "nat": "FRA"},
+       {"rank": 2, "name": "Leigh Donovan", "nat": "USA"},
+       {"rank": 3, "name": "Katja Repo", "nat": "FIN"}
+      ]
+     },
+     {
+      "round": 3,
+      "venue": "Nevegal",
+      "slug": "nevegal-1999",
+      "country": "ITA",
+      "date": "1999-06-05",
+      "men": [
+       {"rank": 1, "name": "Nicolas Vouilloz", "nat": "FRA"},
+       {"rank": 2, "name": "Mickaël Pascal", "nat": "FRA"},
+       {"rank": 3, "name": "Steve Peat", "nat": "GBR"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Anne-Caroline Chausson", "nat": "FRA"},
+       {"rank": 2, "name": "Missy Giove", "nat": "USA"},
+       {"rank": 3, "name": "Marielle Saner", "nat": "SUI"}
+      ]
+     },
+     {
+      "round": 4,
+      "venue": "Big Bear Lake",
+      "slug": "big-bear-lake-1999",
+      "country": "USA",
+      "date": "1999-06-26",
+      "men": [
+       {"rank": 1, "name": "Shaun Palmer", "nat": "USA"},
+       {"rank": 2, "name": "Steve Peat", "nat": "GBR"},
+       {"rank": 3, "name": "Gerwin Peters", "nat": "NED"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Missy Giove", "nat": "USA"},
+       {"rank": 2, "name": "Anne-Caroline Chausson", "nat": "FRA"},
+       {"rank": 3, "name": "Marla Streb", "nat": "USA"}
+      ]
+     },
+     {
+      "round": 5,
+      "venue": "Squaw Valley",
+      "slug": "squaw-valley-1999",
+      "country": "USA",
+      "date": "1999-07-10",
+      "men": [
+       {"rank": 1, "name": "Nicolas Vouilloz", "nat": "FRA"},
+       {"rank": 2, "name": "Chris Kovarik", "nat": "AUS"},
+       {"rank": 3, "name": "David Vázquez López", "nat": "ESP"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Anne-Caroline Chausson", "nat": "FRA"},
+       {"rank": 2, "name": "Mercedes González", "nat": "ESP"},
+       {"rank": 3, "name": "Katja Repo", "nat": "FIN"}
+      ]
+     },
+     {
+      "round": 6,
+      "venue": "Mont-Sainte-Anne",
+      "slug": "mont-sainte-anne-1999",
+      "country": "CAN",
+      "date": "1999-07-31",
+      "men": [
+       {"rank": 1, "name": "Steve Peat", "nat": "GBR"},
+       {"rank": 2, "name": "Nicolas Vouilloz", "nat": "FRA"},
+       {"rank": 3, "name": "Mickaël Pascal", "nat": "FRA"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Anne-Caroline Chausson", "nat": "FRA"},
+       {"rank": 2, "name": "Missy Giove", "nat": "USA"},
+       {"rank": 3, "name": "Leigh Donovan", "nat": "USA"}
+      ]
+     },
+     {
+      "round": 7,
+      "venue": "Bromont",
+      "slug": "bromont-1999",
+      "country": "CAN",
+      "date": "1999-08-07",
+      "men": [
+       {"rank": 1, "name": "Nicolas Vouilloz", "nat": "FRA"},
+       {"rank": 2, "name": "Mickaël Pascal", "nat": "FRA"},
+       {"rank": 3, "name": "Eric Carter", "nat": "USA"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Anne-Caroline Chausson", "nat": "FRA"},
+       {"rank": 2, "name": "Katja Repo", "nat": "FIN"},
+       {"rank": 3, "name": "Marla Streb", "nat": "USA"}
+      ]
+     },
+     {
+      "round": 8,
+      "venue": "Kaprun",
+      "slug": "kaprun-1999",
+      "country": "AUT",
+      "date": "1999-08-15",
+      "men": [
+       {"rank": 1, "name": "Gerwin Peters", "nat": "NED"},
+       {"rank": 2, "name": "Johan Engström", "nat": "SWE"},
+       {"rank": 3, "name": "Marcus Klausmann", "nat": "GER"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Anne-Caroline Chausson", "nat": "FRA"},
+       {"rank": 2, "name": "Sari Jörgensen", "nat": "SUI"},
+       {"rank": 3, "name": "Sabrina Jonnier", "nat": "FRA"}
+      ]
+     }
+    ],
+    "overall": {
+     "men": [
+      {"rank": 1, "name": "Nicolas Vouilloz", "nat": "FRA", "points": 1493},
+      {"rank": 2, "name": "Steve Peat", "nat": "GBR", "points": 1276},
+      {"rank": 3, "name": "Gerwin Peters", "nat": "NED", "points": 1100},
+      {"rank": 4, "name": "Mickaël Pascal", "nat": "FRA", "points": 1005},
+      {"rank": 5, "name": "Cédric Gracia", "nat": "FRA", "points": 773},
+      {"rank": 6, "name": "Shaun Palmer", "nat": "USA", "points": 638}
+     ],
+     "women": [
+      {"rank": 1, "name": "Anne-Caroline Chausson", "nat": "FRA", "points": 1950},
+      {"rank": 2, "name": "Missy Giove", "nat": "USA", "points": 1250},
+      {"rank": 3, "name": "Katja Repo", "nat": "FIN", "points": 1085},
+      {"rank": 4, "name": "Leigh Donovan", "nat": "USA", "points": 882},
+      {"rank": 5, "name": "Mercedes González", "nat": "ESP", "points": 871},
+      {"rank": 6, "name": "Marla Streb", "nat": "USA", "points": 849}
+     ]
+    }
+   },
+   "worlds": {
+    "venue": "Åre",
+    "slug": "are-worlds-1999",
+    "country": "SWE",
+    "men": [
+     {"rank": 1, "name": "Nicolas Vouilloz", "nat": "FRA"},
+     {"rank": 2, "name": "Mickaël Pascal", "nat": "FRA"},
+     {"rank": 3, "name": "Eric Carter", "nat": "USA"}
+    ],
+    "women": [
+     {"rank": 1, "name": "Anne-Caroline Chausson", "nat": "FRA"},
+     {"rank": 2, "name": "Katja Repo", "nat": "FIN"},
+     {"rank": 3, "name": "Sari Jörgensen", "nat": "SUI"}
+    ]
+   }
+  },
+  "2000": {
+   "worldCup": {
+    "sourceRef": "https://de.wikipedia.org/w/index.php?title=UCI-Mountainbike-Weltcup_2000&oldid=264930813",
+    "rounds": [
+     {
+      "round": 1,
+      "venue": "Les Gets",
+      "slug": "les-gets-2000",
+      "country": "FRA",
+      "date": "2000-05-21",
+      "men": [
+       {"rank": 1, "name": "David Vázquez López", "nat": "ESP"},
+       {"rank": 2, "name": "Nicolas Vouilloz", "nat": "FRA"},
+       {"rank": 3, "name": "Mickaël Pascal", "nat": "FRA"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Anne-Caroline Chausson", "nat": "FRA"},
+       {"rank": 2, "name": "Sabrina Jonnier", "nat": "FRA"},
+       {"rank": 3, "name": "Missy Giove", "nat": "USA"}
+      ]
+     },
+     {
+      "round": 2,
+      "venue": "Cortina",
+      "slug": "cortina-2000",
+      "country": "ITA",
+      "date": "2000-05-28",
+      "men": [
+       {"rank": 1, "name": "Nicolas Vouilloz", "nat": "FRA"},
+       {"rank": 2, "name": "Bas de Bever", "nat": "NED"},
+       {"rank": 3, "name": "Eric Carter", "nat": "USA"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Anne-Caroline Chausson", "nat": "FRA"},
+       {"rank": 2, "name": "Missy Giove", "nat": "USA"},
+       {"rank": 3, "name": "Leigh Donovan", "nat": "USA"}
+      ]
+     },
+     {
+      "round": 3,
+      "venue": "Maribor",
+      "slug": "maribor-2000",
+      "country": "SLO",
+      "date": "2000-06-03",
+      "men": [
+       {"rank": 1, "name": "Nicolas Vouilloz", "nat": "FRA"},
+       {"rank": 2, "name": "Mickaël Pascal", "nat": "FRA"},
+       {"rank": 3, "name": "Steve Peat", "nat": "GBR"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Leigh Donovan", "nat": "USA"},
+       {"rank": 2, "name": "Anne-Caroline Chausson", "nat": "FRA"},
+       {"rank": 3, "name": "Missy Giove", "nat": "USA"}
+      ]
+     },
+     {
+      "round": 4,
+      "venue": "Mont-Sainte-Anne",
+      "slug": "mont-sainte-anne-2000",
+      "country": "CAN",
+      "date": "2000-07-01",
+      "men": [
+       {"rank": 1, "name": "Fabien Barel", "nat": "FRA"},
+       {"rank": 2, "name": "Nicolas Vouilloz", "nat": "FRA"},
+       {"rank": 3, "name": "Steve Peat", "nat": "GBR"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Missy Giove", "nat": "USA"},
+       {"rank": 2, "name": "Anne-Caroline Chausson", "nat": "FRA"},
+       {"rank": 3, "name": "Katja Repo", "nat": "FIN"}
+      ]
+     },
+     {
+      "round": 5,
+      "venue": "Vail",
+      "slug": "vail-2000",
+      "country": "USA",
+      "date": "2000-07-16",
+      "men": [
+       {"rank": 1, "name": "Steve Peat", "nat": "GBR"},
+       {"rank": 2, "name": "Nicolas Vouilloz", "nat": "FRA"},
+       {"rank": 3, "name": "Nathan Rennie", "nat": "AUS"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Anne-Caroline Chausson", "nat": "FRA"},
+       {"rank": 2, "name": "Missy Giove", "nat": "USA"},
+       {"rank": 3, "name": "Katja Repo", "nat": "FIN"}
+      ]
+     },
+     {
+      "round": 6,
+      "venue": "Arai",
+      "slug": "arai-2000",
+      "country": "JPN",
+      "date": "2000-07-23",
+      "men": [
+       {"rank": 1, "name": "Nicolas Vouilloz", "nat": "FRA"},
+       {"rank": 2, "name": "Steve Peat", "nat": "GBR"},
+       {"rank": 3, "name": "Gerwin Peters", "nat": "NED"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Anne-Caroline Chausson", "nat": "FRA"},
+       {"rank": 2, "name": "Missy Giove", "nat": "USA"},
+       {"rank": 3, "name": "Marla Streb", "nat": "USA"}
+      ]
+     },
+     {
+      "round": 7,
+      "venue": "Kaprun",
+      "slug": "kaprun-2000",
+      "country": "AUT",
+      "date": "2000-08-13",
+      "men": [
+       {"rank": 1, "name": "Nicolas Vouilloz", "nat": "FRA"},
+       {"rank": 2, "name": "Steve Peat", "nat": "GBR"},
+       {"rank": 3, "name": "David Vázquez López", "nat": "ESP"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Anne-Caroline Chausson", "nat": "FRA"},
+       {"rank": 2, "name": "Missy Giove", "nat": "USA"},
+       {"rank": 3, "name": "Leigh Donovan", "nat": "USA"}
+      ]
+     },
+     {
+      "round": 8,
+      "venue": "Leysin",
+      "slug": "leysin-2000",
+      "country": "SUI",
+      "date": "2000-08-27",
+      "men": [
+       {"rank": 1, "name": "Cédric Gracia", "nat": "FRA"},
+       {"rank": 2, "name": "Nicolas Vouilloz", "nat": "FRA"},
+       {"rank": 3, "name": "Mickaël Pascal", "nat": "FRA"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Anne-Caroline Chausson", "nat": "FRA"},
+       {"rank": 2, "name": "Leigh Donovan", "nat": "USA"},
+       {"rank": 3, "name": "Céline Gros", "nat": "FRA"}
+      ]
+     }
+    ],
+    "overall": {
+     "men": [
+      {"rank": 1, "name": "Nicolas Vouilloz", "nat": "FRA", "points": 1800},
+      {"rank": 2, "name": "Steve Peat", "nat": "GBR", "points": 1330},
+      {"rank": 3, "name": "David Vázquez López", "nat": "ESP", "points": 1139},
+      {"rank": 4, "name": "Cédric Gracia", "nat": "FRA", "points": 806},
+      {"rank": 5, "name": "Mickaël Pascal", "nat": "FRA", "points": 788},
+      {"rank": 6, "name": "Fabien Barel", "nat": "FRA", "points": 765}
+     ],
+     "women": [
+      {"rank": 1, "name": "Anne-Caroline Chausson", "nat": "FRA", "points": 1900},
+      {"rank": 2, "name": "Missy Giove", "nat": "USA", "points": 1540},
+      {"rank": 3, "name": "Leigh Donovan", "nat": "USA", "points": 1020},
+      {"rank": 4, "name": "Sabrina Jonnier", "nat": "FRA", "points": 971},
+      {"rank": 5, "name": "Katja Repo", "nat": "FIN", "points": 964},
+      {"rank": 6, "name": "Marla Streb", "nat": "USA", "points": 707}
+     ]
+    }
+   },
+   "worlds": {
+    "venue": "Sierra Nevada",
+    "slug": "sierra-nevada-worlds-2000",
+    "country": "ESP",
+    "men": [
+     {"rank": 1, "name": "Myles Rockwell", "nat": "USA"},
+     {"rank": 2, "name": "Steve Peat", "nat": "GBR"},
+     {"rank": 3, "name": "Mickaël Pascal", "nat": "FRA"}
+    ],
+    "women": [
+     {"rank": 1, "name": "Anne-Caroline Chausson", "nat": "FRA"},
+     {"rank": 2, "name": "Katja Repo", "nat": "FIN"},
+     {"rank": 3, "name": "Marla Streb", "nat": "USA"}
+    ]
+   }
+  },
+  "2001": {
+   "worldCup": {
+    "sourceRef": "https://de.wikipedia.org/w/index.php?title=UCI-Mountainbike-Weltcup_2001&oldid=259072861",
+    "rounds": [
+     {
+      "round": 1,
+      "venue": "Maribor",
+      "slug": "maribor-2001",
+      "country": "SLO",
+      "date": "2001-06-10",
+      "men": [
+       {"rank": 1, "name": "Steve Peat", "nat": "GBR"},
+       {"rank": 2, "name": "Nicolas Vouilloz", "nat": "FRA"},
+       {"rank": 3, "name": "Fabien Barel", "nat": "FRA"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Anne-Caroline Chausson", "nat": "FRA"},
+       {"rank": 2, "name": "Leigh Donovan", "nat": "USA"},
+       {"rank": 3, "name": "Missy Giove", "nat": "USA"}
+      ]
+     },
+     {
+      "round": 2,
+      "venue": "Vars",
+      "slug": "vars-2001",
+      "country": "FRA",
+      "date": "2001-06-17",
+      "men": [
+       {"rank": 1, "name": "Steve Peat", "nat": "GBR"},
+       {"rank": 2, "name": "Chris Kovarik", "nat": "AUS"},
+       {"rank": 3, "name": "Fabien Barel", "nat": "FRA"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Anne-Caroline Chausson", "nat": "FRA"},
+       {"rank": 2, "name": "Fionn Griffiths", "nat": "GBR"},
+       {"rank": 3, "name": "Missy Giove", "nat": "USA"}
+      ]
+     },
+     {
+      "round": 3,
+      "venue": "Grouse Mountain",
+      "slug": "grouse-mountain-2001",
+      "country": "CAN",
+      "date": "2001-07-08",
+      "men": [
+       {"rank": 1, "name": "Fabien Barel", "nat": "FRA"},
+       {"rank": 2, "name": "Chris Kovarik", "nat": "AUS"},
+       {"rank": 3, "name": "Michael Hannah", "nat": "AUS"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Anne-Caroline Chausson", "nat": "FRA"},
+       {"rank": 2, "name": "Missy Giove", "nat": "USA"},
+       {"rank": 3, "name": "Tracy Moseley", "nat": "GBR"}
+      ]
+     },
+     {
+      "round": 4,
+      "venue": "Durango",
+      "slug": "durango-2001",
+      "country": "USA",
+      "date": "2001-07-15",
+      "men": [
+       {"rank": 1, "name": "Mickaël Pascal", "nat": "FRA"},
+       {"rank": 2, "name": "Eric Carter", "nat": "USA"},
+       {"rank": 3, "name": "Colin Bailey", "nat": "USA"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Anne-Caroline Chausson", "nat": "FRA"},
+       {"rank": 2, "name": "Tracy Moseley", "nat": "GBR"},
+       {"rank": 3, "name": "Missy Giove", "nat": "USA"}
+      ]
+     },
+     {
+      "round": 5,
+      "venue": "Arai",
+      "slug": "arai-2001",
+      "country": "JPN",
+      "date": "2001-07-29",
+      "men": [
+       {"rank": 1, "name": "Nicolas Vouilloz", "nat": "FRA"},
+       {"rank": 2, "name": "Sean McCarroll", "nat": "AUS"},
+       {"rank": 3, "name": "Michael Ronning", "nat": "AUS"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Anne-Caroline Chausson", "nat": "FRA"},
+       {"rank": 2, "name": "Missy Giove", "nat": "USA"},
+       {"rank": 3, "name": "Sabrina Jonnier", "nat": "FRA"}
+      ]
+     },
+     {
+      "round": 6,
+      "venue": "Leysin",
+      "slug": "leysin-2001",
+      "country": "SUI",
+      "date": "2001-08-05",
+      "men": [
+       {"rank": 1, "name": "Mickaël Pascal", "nat": "FRA"},
+       {"rank": 2, "name": "Greg Minnaar", "nat": "RSA"},
+       {"rank": 3, "name": "Cédric Gracia", "nat": "FRA"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Katja Repo", "nat": "FIN"},
+       {"rank": 2, "name": "Anne-Caroline Chausson", "nat": "FRA"},
+       {"rank": 3, "name": "Céline Gros", "nat": "FRA"}
+      ]
+     },
+     {
+      "round": 7,
+      "venue": "Kaprun",
+      "slug": "kaprun-2001",
+      "country": "AUT",
+      "date": "2001-08-12",
+      "men": [
+       {"rank": 1, "name": "Greg Minnaar", "nat": "RSA"},
+       {"rank": 2, "name": "Cédric Gracia", "nat": "FRA"},
+       {"rank": 3, "name": "Nicolas Vouilloz", "nat": "FRA"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Anne-Caroline Chausson", "nat": "FRA"},
+       {"rank": 2, "name": "Tracy Moseley", "nat": "GBR"},
+       {"rank": 3, "name": "Sabrina Jonnier", "nat": "FRA"}
+      ]
+     },
+     {
+      "round": 8,
+      "venue": "Mont-Sainte-Anne",
+      "slug": "mont-sainte-anne-2001",
+      "country": "CAN",
+      "date": "2001-08-26",
+      "men": [
+       {"rank": 1, "name": "Chris Kovarik", "nat": "AUS"},
+       {"rank": 2, "name": "Greg Minnaar", "nat": "RSA"},
+       {"rank": 3, "name": "Nicolas Vouilloz", "nat": "FRA"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Sabrina Jonnier", "nat": "FRA"},
+       {"rank": 2, "name": "Leigh Donovan", "nat": "USA"},
+       {"rank": 3, "name": "Céline Gros", "nat": "FRA"}
+      ]
+     }
+    ],
+    "overall": {
+     "men": [
+      {"rank": 1, "name": "Greg Minnaar", "nat": "RSA", "points": 1222},
+      {"rank": 2, "name": "Nicolas Vouilloz", "nat": "FRA", "points": 1210},
+      {"rank": 3, "name": "Mickaël Pascal", "nat": "FRA", "points": 1055},
+      {"rank": 4, "name": "Chris Kovarik", "nat": "AUS", "points": 852},
+      {"rank": 5, "name": "Cédric Gracia", "nat": "FRA", "points": 851},
+      {"rank": 6, "name": "Fabien Barel", "nat": "FRA", "points": 834}
+     ],
+     "women": [
+      {"rank": 1, "name": "Anne-Caroline Chausson", "nat": "FRA", "points": 1695},
+      {"rank": 2, "name": "Missy Giove", "nat": "USA", "points": 1360},
+      {"rank": 3, "name": "Sabrina Jonnier", "nat": "FRA", "points": 1161},
+      {"rank": 4, "name": "Fionn Griffiths", "nat": "GBR", "points": 1114},
+      {"rank": 5, "name": "Katja Repo", "nat": "FIN", "points": 1097},
+      {"rank": 6, "name": "Leigh Donovan", "nat": "USA", "points": 1039}
+     ]
+    }
+   },
+   "worlds": {
+    "venue": "Vail",
+    "slug": "vail-worlds-2001",
+    "country": "USA",
+    "men": [
+     {"rank": 1, "name": "Nicolas Vouilloz", "nat": "FRA"},
+     {"rank": 2, "name": "Steve Peat", "nat": "GBR"},
+     {"rank": 3, "name": "Greg Minnaar", "nat": "RSA"}
+    ],
+    "women": [
+     {"rank": 1, "name": "Anne-Caroline Chausson", "nat": "FRA"},
+     {"rank": 2, "name": "Fionn Griffiths", "nat": "GBR"},
+     {"rank": 3, "name": "Leigh Donovan", "nat": "USA"}
+    ]
+   }
+  },
+  "2002": {
+   "worldCup": {
+    "sourceRef": "https://de.wikipedia.org/w/index.php?title=UCI-Mountainbike-Weltcup_2002&oldid=259072860",
+    "rounds": [
+     {
+      "round": 1,
+      "venue": "Fort William",
+      "slug": "fort-william-2002",
+      "country": "GBR",
+      "date": "2002-06-02",
+      "men": [
+       {"rank": 1, "name": "Chris Kovarik", "nat": "AUS"},
+       {"rank": 2, "name": "Cédric Gracia", "nat": "FRA"},
+       {"rank": 3, "name": "Nathan Rennie", "nat": "AUS"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Tracy Moseley", "nat": "GBR"},
+       {"rank": 2, "name": "Vanessa Quin", "nat": "NZL"},
+       {"rank": 3, "name": "Missy Giove", "nat": "USA"}
+      ]
+     },
+     {
+      "round": 2,
+      "venue": "Maribor",
+      "slug": "maribor-2002",
+      "country": "SLO",
+      "date": "2002-06-09",
+      "men": [
+       {"rank": 1, "name": "Chris Kovarik", "nat": "AUS"},
+       {"rank": 2, "name": "Steve Peat", "nat": "GBR"},
+       {"rank": 3, "name": "Fabien Barel", "nat": "FRA"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Anne-Caroline Chausson", "nat": "FRA"},
+       {"rank": 2, "name": "Sabrina Jonnier", "nat": "FRA"},
+       {"rank": 3, "name": "Petra Bernhard", "nat": "AUT"}
+      ]
+     },
+     {
+      "round": 3,
+      "venue": "Mont-Sainte-Anne",
+      "slug": "mont-sainte-anne-2002",
+      "country": "CAN",
+      "date": "2002-06-30",
+      "men": [
+       {"rank": 1, "name": "Steve Peat", "nat": "GBR"},
+       {"rank": 2, "name": "Cédric Gracia", "nat": "FRA"},
+       {"rank": 3, "name": "Greg Minnaar", "nat": "RSA"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Anne-Caroline Chausson", "nat": "FRA"},
+       {"rank": 2, "name": "Sabrina Jonnier", "nat": "FRA"},
+       {"rank": 3, "name": "Tracy Moseley", "nat": "GBR"}
+      ]
+     },
+     {
+      "round": 4,
+      "venue": "Telluride",
+      "slug": "telluride-2002",
+      "country": "USA",
+      "date": "2002-07-14",
+      "men": [
+       {"rank": 1, "name": "Steve Peat", "nat": "GBR"},
+       {"rank": 2, "name": "Fabien Barel", "nat": "FRA"},
+       {"rank": 3, "name": "Cyril Lagneau", "nat": "FRA"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Anne-Caroline Chausson", "nat": "FRA"},
+       {"rank": 2, "name": "Sabrina Jonnier", "nat": "FRA"},
+       {"rank": 3, "name": "Marielle Saner", "nat": "SUI"}
+      ]
+     },
+     {
+      "round": 5,
+      "venue": "Les Gets",
+      "slug": "les-gets-2002",
+      "country": "FRA",
+      "date": "2002-09-08",
+      "men": [
+       {"rank": 1, "name": "Steve Peat", "nat": "GBR"},
+       {"rank": 2, "name": "Nicolas Vouilloz", "nat": "FRA"},
+       {"rank": 3, "name": "Fabien Barel", "nat": "FRA"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Anne-Caroline Chausson", "nat": "FRA"},
+       {"rank": 2, "name": "Sabrina Jonnier", "nat": "FRA"},
+       {"rank": 3, "name": "Fionn Griffiths", "nat": "GBR"}
+      ]
+     }
+    ],
+    "overall": {
+     "men": [
+      {"rank": 1, "name": "Steve Peat", "nat": "GBR", "points": 1002},
+      {"rank": 2, "name": "Cédric Gracia", "nat": "FRA", "points": 729},
+      {"rank": 3, "name": "Chris Kovarik", "nat": "AUS", "points": 709},
+      {"rank": 4, "name": "Mickaël Pascal", "nat": "FRA", "points": 660},
+      {"rank": 5, "name": "Fabien Barel", "nat": "FRA", "points": 659},
+      {"rank": 6, "name": "Nicolas Vouilloz", "nat": "FRA", "points": 495}
+     ],
+     "women": [
+      {"rank": 1, "name": "Anne-Caroline Chausson", "nat": "FRA", "points": 1027},
+      {"rank": 2, "name": "Sabrina Jonnier", "nat": "FRA", "points": 915},
+      {"rank": 3, "name": "Tracy Moseley", "nat": "GBR", "points": 795},
+      {"rank": 4, "name": "Marielle Saner", "nat": "SUI", "points": 643},
+      {"rank": 5, "name": "Fionn Griffiths", "nat": "GBR", "points": 621},
+      {"rank": 6, "name": "Vanessa Quin", "nat": "NZL", "points": 492}
+     ]
+    }
+   },
+   "worlds": {
+    "venue": "Kaprun",
+    "slug": "kaprun-worlds-2002",
+    "country": "AUT",
+    "men": [
+     {"rank": 1, "name": "Nicolas Vouilloz", "nat": "FRA"},
+     {"rank": 2, "name": "Steve Peat", "nat": "GBR"},
+     {"rank": 3, "name": "Chris Kovarik", "nat": "AUS"}
+    ],
+    "women": [
+     {"rank": 1, "name": "Anne-Caroline Chausson", "nat": "FRA"},
+     {"rank": 2, "name": "Fionn Griffiths", "nat": "GBR"},
+     {"rank": 3, "name": "Missy Giove", "nat": "USA"}
+    ]
+   }
+  },
+  "2003": {
+   "worldCup": {
+    "sourceRef": "https://de.wikipedia.org/w/index.php?title=UCI-Mountainbike-Weltcup_2003&oldid=259072857",
+    "rounds": [
+     {
+      "round": 1,
+      "venue": "Fort William",
+      "slug": "fort-william-2003",
+      "country": "GBR",
+      "date": "2003-06-01",
+      "men": [
+       {"rank": 1, "name": "Cédric Gracia", "nat": "FRA"},
+       {"rank": 2, "name": "Mickaël Pascal", "nat": "FRA"},
+       {"rank": 3, "name": "Nathan Rennie", "nat": "AUS"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Céline Gros", "nat": "FRA"},
+       {"rank": 2, "name": "Sabrina Jonnier", "nat": "FRA"},
+       {"rank": 3, "name": "Emmeline Ragot", "nat": "FRA"}
+      ]
+     },
+     {
+      "round": 2,
+      "venue": "L'Alpe d'Huez",
+      "slug": "l-alpe-d-huez-2003",
+      "country": "FRA",
+      "date": "2003-06-08",
+      "men": [
+       {"rank": 1, "name": "Nathan Rennie", "nat": "AUS"},
+       {"rank": 2, "name": "Chris Kovarik", "nat": "AUS"},
+       {"rank": 3, "name": "Fabien Barel", "nat": "FRA"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Anne-Caroline Chausson", "nat": "FRA"},
+       {"rank": 2, "name": "Tracy Moseley", "nat": "GBR"},
+       {"rank": 3, "name": "Céline Gros", "nat": "FRA"}
+      ]
+     },
+     {
+      "round": 3,
+      "venue": "Mont-Sainte-Anne",
+      "slug": "mont-sainte-anne-2003",
+      "country": "CAN",
+      "date": "2003-06-28",
+      "men": [
+       {"rank": 1, "name": "Steve Peat", "nat": "GBR"},
+       {"rank": 2, "name": "Greg Minnaar", "nat": "RSA"},
+       {"rank": 3, "name": "Cédric Gracia", "nat": "FRA"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Fionn Griffiths", "nat": "GBR"},
+       {"rank": 2, "name": "Tracy Moseley", "nat": "GBR"},
+       {"rank": 3, "name": "Marla Streb", "nat": "USA"}
+      ]
+     },
+     {
+      "round": 4,
+      "venue": "Telluride",
+      "slug": "telluride-2003",
+      "country": "USA",
+      "date": "2003-07-06",
+      "status": "cancelled"
+     },
+     {
+      "round": 5,
+      "venue": "Grouse Mountain",
+      "slug": "grouse-mountain-2003",
+      "country": "CAN",
+      "date": "2003-07-12",
+      "men": [
+       {"rank": 1, "name": "Iván Oulego", "nat": "ESP"},
+       {"rank": 2, "name": "Kirt Voreis", "nat": "USA"},
+       {"rank": 3, "name": "Colin Bailey", "nat": "USA"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Fionn Griffiths", "nat": "GBR"},
+       {"rank": 2, "name": "Sabrina Jonnier", "nat": "FRA"},
+       {"rank": 3, "name": "Kathleen Pruitt", "nat": "USA"}
+      ]
+     },
+     {
+      "round": 6,
+      "venue": "Kaprun",
+      "slug": "kaprun-2003",
+      "country": "AUT",
+      "date": "2003-09-13",
+      "men": [
+       {"rank": 1, "name": "David Vázquez López", "nat": "ESP"},
+       {"rank": 2, "name": "Greg Minnaar", "nat": "RSA"},
+       {"rank": 3, "name": "Nathan Rennie", "nat": "AUS"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Marla Streb", "nat": "USA"},
+       {"rank": 2, "name": "Sabrina Jonnier", "nat": "FRA"},
+       {"rank": 3, "name": "Fionn Griffiths", "nat": "GBR"}
+      ]
+     }
+    ],
+    "overall": {
+     "men": [
+      {"rank": 1, "name": "Nathan Rennie", "nat": "AUS", "points": 702},
+      {"rank": 2, "name": "Mickaël Pascal", "nat": "FRA", "points": 671},
+      {"rank": 3, "name": "Cédric Gracia", "nat": "FRA", "points": 662},
+      {"rank": 4, "name": "Greg Minnaar", "nat": "RSA", "points": 641},
+      {"rank": 5, "name": "David Vázquez López", "nat": "ESP", "points": 492},
+      {"rank": 6, "name": "Chris Kovarik", "nat": "AUS", "points": 465}
+     ],
+     "women": [
+      {"rank": 1, "name": "Sabrina Jonnier", "nat": "FRA", "points": 834},
+      {"rank": 2, "name": "Fionn Griffiths", "nat": "GBR", "points": 814},
+      {"rank": 3, "name": "Tracy Moseley", "nat": "GBR", "points": 770},
+      {"rank": 4, "name": "Marla Streb", "nat": "USA", "points": 757},
+      {"rank": 5, "name": "Marielle Saner", "nat": "SUI", "points": 548},
+      {"rank": 6, "name": "Céline Gros", "nat": "FRA", "points": 527}
+     ]
+    }
+   },
+   "worlds": {
+    "venue": "Lugano",
+    "slug": "lugano-worlds-2003",
+    "country": "SUI",
+    "men": [
+     {"rank": 1, "name": "Greg Minnaar", "nat": "RSA"},
+     {"rank": 2, "name": "Mickaël Pascal", "nat": "FRA"},
+     {"rank": 3, "name": "Fabien Barel", "nat": "FRA"}
+    ],
+    "women": [
+     {"rank": 1, "name": "Anne-Caroline Chausson", "nat": "FRA"},
+     {"rank": 2, "name": "Sabrina Jonnier", "nat": "FRA"},
+     {"rank": 3, "name": "Nolvenn Le Caër", "nat": "FRA"}
+    ]
+   }
+  },
+  "2004": {
+   "worldCup": {
+    "sourceRef": "https://de.wikipedia.org/w/index.php?title=UCI-Mountainbike-Weltcup_2004&oldid=259072850",
+    "rounds": [
+     {
+      "round": 1,
+      "venue": "Fort William",
+      "slug": "fort-william-2004",
+      "country": "GBR",
+      "date": "2004-06-06",
+      "men": [
+       {"rank": 1, "name": "Greg Minnaar", "nat": "RSA"},
+       {"rank": 2, "name": "Cédric Gracia", "nat": "FRA"},
+       {"rank": 3, "name": "Samuel Hill", "nat": "AUS"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Anne-Caroline Chausson", "nat": "FRA"},
+       {"rank": 2, "name": "Sabrina Jonnier", "nat": "FRA"},
+       {"rank": 3, "name": "Helen Gaskell", "nat": "GBR"}
+      ]
+     },
+     {
+      "round": 2,
+      "venue": "Les Deux Alpes",
+      "slug": "les-deux-alpes-2004",
+      "country": "FRA",
+      "date": "2004-06-13",
+      "men": [
+       {"rank": 1, "name": "Steve Peat", "nat": "GBR"},
+       {"rank": 2, "name": "Cédric Gracia", "nat": "FRA"},
+       {"rank": 3, "name": "Mickaël Pascal", "nat": "FRA"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Tracy Moseley", "nat": "GBR"},
+       {"rank": 2, "name": "Anne-Caroline Chausson", "nat": "FRA"},
+       {"rank": 3, "name": "Sabrina Jonnier", "nat": "FRA"}
+      ]
+     },
+     {
+      "round": 3,
+      "venue": "Schladming",
+      "slug": "schladming-2004",
+      "country": "AUT",
+      "date": "2004-06-19",
+      "men": [
+       {"rank": 1, "name": "Gee Atherton", "nat": "GBR"},
+       {"rank": 2, "name": "Nathan Rennie", "nat": "AUS"},
+       {"rank": 3, "name": "Samuel Hill", "nat": "AUS"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Marielle Saner", "nat": "SUI"},
+       {"rank": 2, "name": "Sabrina Jonnier", "nat": "FRA"},
+       {"rank": 3, "name": "Vanessa Quin", "nat": "NZL"}
+      ]
+     },
+     {
+      "round": 4,
+      "venue": "Mont-Sainte-Anne",
+      "slug": "mont-sainte-anne-2004",
+      "country": "CAN",
+      "date": "2004-06-26",
+      "men": [
+       {"rank": 1, "name": "Steve Peat", "nat": "GBR"},
+       {"rank": 2, "name": "Samuel Hill", "nat": "AUS"},
+       {"rank": 3, "name": "Nathan Rennie", "nat": "AUS"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Sabrina Jonnier", "nat": "FRA"},
+       {"rank": 2, "name": "Kathleen Pruitt", "nat": "USA"},
+       {"rank": 3, "name": "Céline Gros", "nat": "FRA"}
+      ]
+     },
+     {
+      "round": 5,
+      "venue": "Calgary",
+      "slug": "calgary-2004",
+      "country": "CAN",
+      "date": "2004-07-02",
+      "men": [
+       {"rank": 1, "name": "David Vázquez López", "nat": "ESP"},
+       {"rank": 2, "name": "Markolf Erasmus Berchtold", "nat": "BRA"},
+       {"rank": 3, "name": "Steve Peat", "nat": "GBR"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Céline Gros", "nat": "FRA"},
+       {"rank": 2, "name": "Sabrina Jonnier", "nat": "FRA"},
+       {"rank": 3, "name": "Tracy Moseley", "nat": "GBR"}
+      ]
+     },
+     {
+      "round": 6,
+      "venue": "Livigno",
+      "slug": "livigno-2004",
+      "country": "ITA",
+      "date": "2004-09-18",
+      "men": [
+       {"rank": 1, "name": "Fabien Barel", "nat": "FRA"},
+       {"rank": 2, "name": "Nathan Rennie", "nat": "AUS"},
+       {"rank": 3, "name": "Samuel Hill", "nat": "AUS"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Céline Gros", "nat": "FRA"},
+       {"rank": 2, "name": "Kathleen Pruitt", "nat": "USA"},
+       {"rank": 3, "name": "Marielle Saner", "nat": "SUI"}
+      ]
+     }
+    ],
+    "overall": {
+     "men": [
+      {"rank": 1, "name": "Steve Peat", "nat": "GBR", "points": 1085},
+      {"rank": 2, "name": "Samuel Hill", "nat": "AUS", "points": 907},
+      {"rank": 3, "name": "Nathan Rennie", "nat": "AUS", "points": 858},
+      {"rank": 4, "name": "Cédric Gracia", "nat": "FRA", "points": 764},
+      {"rank": 5, "name": "Mickaël Pascal", "nat": "FRA", "points": 751},
+      {"rank": 6, "name": "David Vázquez López", "nat": "ESP", "points": 695}
+     ],
+     "women": [
+      {"rank": 1, "name": "Céline Gros", "nat": "FRA", "points": 1045},
+      {"rank": 2, "name": "Sabrina Jonnier", "nat": "FRA", "points": 977},
+      {"rank": 3, "name": "Marielle Saner", "nat": "SUI", "points": 862},
+      {"rank": 4, "name": "Tracy Moseley", "nat": "GBR", "points": 762},
+      {"rank": 5, "name": "Vanessa Quin", "nat": "NZL", "points": 719},
+      {"rank": 6, "name": "Helen Gaskell", "nat": "GBR", "points": 644}
+     ]
+    }
+   },
+   "worlds": {
+    "venue": "Les Gets",
+    "slug": "les-gets-worlds-2004",
+    "country": "FRA",
+    "men": [
+     {"rank": 1, "name": "Fabien Barel", "nat": "FRA"},
+     {"rank": 2, "name": "Greg Minnaar", "nat": "RSA"},
+     {"rank": 3, "name": "Samuel Hill", "nat": "AUS"}
+    ],
+    "women": [
+     {"rank": 1, "name": "Vanessa Quin", "nat": "NZL"},
+     {"rank": 2, "name": "Mio Suemasa", "nat": "JPN"},
+     {"rank": 3, "name": "Céline Gros", "nat": "FRA"}
+    ]
+   }
+  },
+  "2005": {
+   "worldCup": {
+    "sourceRef": "https://de.wikipedia.org/w/index.php?title=UCI-Mountainbike-Weltcup_2005&oldid=269074941",
+    "rounds": [
+     {
+      "round": 1,
+      "venue": "Vigo",
+      "slug": "vigo-2005",
+      "country": "ESP",
+      "date": "2005-04-30",
+      "men": [
+       {"rank": 1, "name": "Steve Peat", "nat": "GBR"},
+       {"rank": 2, "name": "Greg Minnaar", "nat": "RSA"},
+       {"rank": 3, "name": "Samuel Hill", "nat": "AUS"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Sabrina Jonnier", "nat": "FRA"},
+       {"rank": 2, "name": "Tracy Moseley", "nat": "GBR"},
+       {"rank": 3, "name": "Kathleen Pruitt", "nat": "USA"}
+      ]
+     },
+     {
+      "round": 2,
+      "venue": "Willingen",
+      "slug": "willingen-2005",
+      "country": "GER",
+      "date": "2005-06-05",
+      "men": [
+       {"rank": 1, "name": "Greg Minnaar", "nat": "RSA"},
+       {"rank": 2, "name": "Dan Atherton", "nat": "GBR"},
+       {"rank": 3, "name": "Nathan Rennie", "nat": "AUS"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Anne-Caroline Chausson", "nat": "FRA"},
+       {"rank": 2, "name": "Emmeline Ragot", "nat": "FRA"},
+       {"rank": 3, "name": "Vanessa Quin", "nat": "NZL"}
+      ]
+     },
+     {
+      "round": 3,
+      "venue": "Schladming",
+      "slug": "schladming-2005",
+      "country": "AUT",
+      "date": "2005-06-12",
+      "men": [
+       {"rank": 1, "name": "Samuel Hill", "nat": "AUS"},
+       {"rank": 2, "name": "Chris Kovarik", "nat": "AUS"},
+       {"rank": 3, "name": "Nathan Rennie", "nat": "AUS"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Anne-Caroline Chausson", "nat": "FRA"},
+       {"rank": 2, "name": "Vanessa Quin", "nat": "NZL"},
+       {"rank": 3, "name": "Sabrina Jonnier", "nat": "FRA"}
+      ]
+     },
+     {
+      "round": 4,
+      "venue": "Mont-Sainte-Anne",
+      "slug": "mont-sainte-anne-2005",
+      "country": "CAN",
+      "date": "2005-06-26",
+      "men": [
+       {"rank": 1, "name": "Fabien Barel", "nat": "FRA"},
+       {"rank": 2, "name": "Greg Minnaar", "nat": "RSA"},
+       {"rank": 3, "name": "Marc Beaumont", "nat": "GBR"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Tracy Moseley", "nat": "GBR"},
+       {"rank": 2, "name": "Sabrina Jonnier", "nat": "FRA"},
+       {"rank": 3, "name": "Marielle Saner", "nat": "SUI"}
+      ]
+     },
+     {
+      "round": 5,
+      "venue": "Balneário Camboriú",
+      "slug": "balneario-camboriu-2005",
+      "country": "BRA",
+      "date": "2005-07-03",
+      "men": [
+       {"rank": 1, "name": "Greg Minnaar", "nat": "RSA"},
+       {"rank": 2, "name": "Markolf Erasmus Berchtold", "nat": "BRA"},
+       {"rank": 3, "name": "Mickaël Pascal", "nat": "FRA"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Tracy Moseley", "nat": "GBR"},
+       {"rank": 2, "name": "Rachel Atherton", "nat": "GBR"},
+       {"rank": 3, "name": "Sabrina Jonnier", "nat": "FRA"}
+      ]
+     },
+     {
+      "round": 6,
+      "venue": "Angel Fire Resort",
+      "slug": "angel-fire-resort-2005",
+      "country": "USA",
+      "date": "2005-07-10",
+      "men": [
+       {"rank": 1, "name": "Greg Minnaar", "nat": "RSA"},
+       {"rank": 2, "name": "Jared Graves", "nat": "AUS"},
+       {"rank": 3, "name": "Chris Kovarik", "nat": "AUS"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Sabrina Jonnier", "nat": "FRA"},
+       {"rank": 2, "name": "Scarlett Hagen", "nat": "NZL"},
+       {"rank": 3, "name": "Tracy Moseley", "nat": "GBR"}
+      ]
+     },
+     {
+      "round": 7,
+      "venue": "Pila",
+      "slug": "pila-2005",
+      "country": "ITA",
+      "date": "2005-08-21",
+      "men": [
+       {"rank": 1, "name": "Samuel Hill", "nat": "AUS"},
+       {"rank": 2, "name": "Greg Minnaar", "nat": "RSA"},
+       {"rank": 3, "name": "Brendan Fairclough", "nat": "GBR"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Anne-Caroline Chausson", "nat": "FRA"},
+       {"rank": 2, "name": "Rachel Atherton", "nat": "GBR"},
+       {"rank": 3, "name": "Emmeline Ragot", "nat": "FRA"}
+      ]
+     },
+     {
+      "round": 8,
+      "venue": "Fort William",
+      "slug": "fort-william-2005",
+      "country": "GBR",
+      "date": "2005-09-11",
+      "men": [
+       {"rank": 1, "name": "Steve Peat", "nat": "GBR"},
+       {"rank": 2, "name": "Greg Minnaar", "nat": "RSA"},
+       {"rank": 3, "name": "Nathan Rennie", "nat": "AUS"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Tracy Moseley", "nat": "GBR"},
+       {"rank": 2, "name": "Rachel Atherton", "nat": "GBR"},
+       {"rank": 3, "name": "Sabrina Jonnier", "nat": "FRA"}
+      ]
+     }
+    ],
+    "overall": {
+     "men": [
+      {"rank": 1, "name": "Greg Minnaar", "nat": "RSA", "points": 1660},
+      {"rank": 2, "name": "Samuel Hill", "nat": "AUS", "points": 905},
+      {"rank": 3, "name": "Nathan Rennie", "nat": "AUS", "points": 890},
+      {"rank": 4, "name": "Cédric Gracia", "nat": "FRA", "points": 735},
+      {"rank": 5, "name": "Gee Atherton", "nat": "GBR", "points": 722},
+      {"rank": 6, "name": "Fabien Barel", "nat": "FRA", "points": 714}
+     ],
+     "women": [
+      {"rank": 1, "name": "Sabrina Jonnier", "nat": "FRA", "points": 1454},
+      {"rank": 2, "name": "Tracy Moseley", "nat": "GBR", "points": 1419},
+      {"rank": 3, "name": "Rachel Atherton", "nat": "GBR", "points": 1115},
+      {"rank": 4, "name": "Vanessa Quin", "nat": "NZL", "points": 1014},
+      {"rank": 5, "name": "Marielle Saner", "nat": "SUI", "points": 1004},
+      {"rank": 6, "name": "Helen Gaskell", "nat": "GBR", "points": 811}
+     ]
+    }
+   },
+   "worlds": {
+    "venue": "Livigno",
+    "slug": "livigno-worlds-2005",
+    "country": "ITA",
+    "men": [
+     {"rank": 1, "name": "Fabien Barel", "nat": "FRA"},
+     {"rank": 2, "name": "Samuel Hill", "nat": "AUS"},
+     {"rank": 3, "name": "Greg Minnaar", "nat": "RSA"}
+    ],
+    "women": [
+     {"rank": 1, "name": "Anne-Caroline Chausson", "nat": "FRA"},
+     {"rank": 2, "name": "Sabrina Jonnier", "nat": "FRA"},
+     {"rank": 3, "name": "Emmeline Ragot", "nat": "FRA"}
+    ]
+   }
+  },
+  "2006": {
+   "worldCup": {
+    "sourceRef": "https://de.wikipedia.org/w/index.php?title=UCI-Mountainbike-Weltcup_2006&oldid=235737190",
+    "rounds": [
+     {
+      "round": 1,
+      "venue": "Vigo",
+      "slug": "vigo-2006",
+      "country": "ESP",
+      "date": "2006-05-07",
+      "men": [
+       {"rank": 1, "name": "Michael Hannah", "nat": "AUS"},
+       {"rank": 2, "name": "Nathan Rennie", "nat": "AUS"},
+       {"rank": 3, "name": "Steve Peat", "nat": "GBR"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Tracy Moseley", "nat": "GBR"},
+       {"rank": 2, "name": "Sabrina Jonnier", "nat": "FRA"},
+       {"rank": 3, "name": "Emmeline Ragot", "nat": "FRA"}
+      ]
+     },
+     {
+      "round": 2,
+      "venue": "Fort William",
+      "slug": "fort-william-2006",
+      "country": "GBR",
+      "date": "2006-05-28",
+      "men": [
+       {"rank": 1, "name": "Samuel Hill", "nat": "AUS"},
+       {"rank": 2, "name": "Cédric Gracia", "nat": "FRA"},
+       {"rank": 3, "name": "Greg Minnaar", "nat": "RSA"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Tracy Moseley", "nat": "GBR"},
+       {"rank": 2, "name": "Rachel Atherton", "nat": "GBR"},
+       {"rank": 3, "name": "Sabrina Jonnier", "nat": "FRA"}
+      ]
+     },
+     {
+      "round": 3,
+      "venue": "Willingen",
+      "slug": "willingen-2006",
+      "country": "GER",
+      "date": "2006-06-04",
+      "men": [
+       {"rank": 1, "name": "Steve Peat", "nat": "GBR"},
+       {"rank": 2, "name": "Greg Minnaar", "nat": "RSA"},
+       {"rank": 3, "name": "Gee Atherton", "nat": "GBR"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Tracy Moseley", "nat": "GBR"},
+       {"rank": 2, "name": "Sabrina Jonnier", "nat": "FRA"},
+       {"rank": 3, "name": "Rachel Atherton", "nat": "GBR"}
+      ]
+     },
+     {
+      "round": 4,
+      "venue": "Mont-Sainte-Anne",
+      "slug": "mont-sainte-anne-2006",
+      "country": "CAN",
+      "date": "2006-06-24",
+      "men": [
+       {"rank": 1, "name": "Chris Kovarik", "nat": "AUS"},
+       {"rank": 2, "name": "Greg Minnaar", "nat": "RSA"},
+       {"rank": 3, "name": "Samuel Hill", "nat": "AUS"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Sabrina Jonnier", "nat": "FRA"},
+       {"rank": 2, "name": "Tracy Moseley", "nat": "GBR"},
+       {"rank": 3, "name": "Marielle Saner", "nat": "SUI"}
+      ]
+     },
+     {
+      "round": 5,
+      "venue": "Balneário Camboriú",
+      "slug": "balneario-camboriu-2006",
+      "country": "BRA",
+      "date": "2006-07-01",
+      "men": [
+       {"rank": 1, "name": "Matti Lehikoinen", "nat": "FIN"},
+       {"rank": 2, "name": "Steve Peat", "nat": "GBR"},
+       {"rank": 3, "name": "Michael Hannah", "nat": "AUS"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Rachel Atherton", "nat": "GBR"},
+       {"rank": 2, "name": "Sabrina Jonnier", "nat": "FRA"},
+       {"rank": 3, "name": "Tracy Moseley", "nat": "GBR"}
+      ]
+     },
+     {
+      "round": 6,
+      "venue": "Schladming",
+      "slug": "schladming-2006",
+      "country": "AUT",
+      "date": "2006-09-10",
+      "men": [
+       {"rank": 1, "name": "Samuel Hill", "nat": "AUS"},
+       {"rank": 2, "name": "Nathan Rennie", "nat": "AUS"},
+       {"rank": 3, "name": "Greg Minnaar", "nat": "RSA"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Sabrina Jonnier", "nat": "FRA"},
+       {"rank": 2, "name": "Emmeline Ragot", "nat": "FRA"},
+       {"rank": 3, "name": "Tracy Moseley", "nat": "GBR"}
+      ]
+     }
+    ],
+    "overall": {
+     "men": [
+      {"rank": 1, "name": "Steve Peat", "nat": "GBR", "points": 974},
+      {"rank": 2, "name": "Samuel Hill", "nat": "AUS", "points": 936},
+      {"rank": 3, "name": "Greg Minnaar", "nat": "RSA", "points": 890},
+      {"rank": 4, "name": "Nathan Rennie", "nat": "AUS", "points": 809},
+      {"rank": 5, "name": "Gee Atherton", "nat": "GBR", "points": 758},
+      {"rank": 6, "name": "Matti Lehikoinen", "nat": "FIN", "points": 695}
+     ],
+     "women": [
+      {"rank": 1, "name": "Tracy Moseley", "nat": "GBR", "points": 1263},
+      {"rank": 2, "name": "Sabrina Jonnier", "nat": "FRA", "points": 1205},
+      {"rank": 3, "name": "Rachel Atherton", "nat": "GBR", "points": 1020},
+      {"rank": 4, "name": "Emmeline Ragot", "nat": "FRA", "points": 907},
+      {"rank": 5, "name": "Helen Gaskell", "nat": "GBR", "points": 674},
+      {"rank": 6, "name": "Céline Gros", "nat": "FRA", "points": 658}
+     ]
+    }
+   },
+   "worlds": {
+    "venue": "Rotorua",
+    "slug": "rotorua-worlds-2006",
+    "country": "NZL",
+    "men": [
+     {"rank": 1, "name": "Samuel Hill", "nat": "AUS"},
+     {"rank": 2, "name": "Greg Minnaar", "nat": "RSA"},
+     {"rank": 3, "name": "Nathan Rennie", "nat": "AUS"}
+    ],
+    "women": [
+     {"rank": 1, "name": "Sabrina Jonnier", "nat": "FRA"},
+     {"rank": 2, "name": "Tracy Moseley", "nat": "GBR"},
+     {"rank": 3, "name": "Rachel Atherton", "nat": "GBR"}
+    ]
+   }
+  },
+  "2007": {
+   "worldCup": {
+    "sourceRef": "https://de.wikipedia.org/w/index.php?title=UCI-Mountainbike-Weltcup_2007&oldid=269074949",
+    "rounds": [
+     {
+      "round": 1,
+      "venue": "Vigo",
+      "slug": "vigo-2007",
+      "country": "ESP",
+      "date": "2007-05-13",
+      "men": [
+       {"rank": 1, "name": "Marc Beaumont", "nat": "GBR"},
+       {"rank": 2, "name": "David Vázquez López", "nat": "ESP"},
+       {"rank": 3, "name": "Greg Minnaar", "nat": "RSA"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Sabrina Jonnier", "nat": "FRA"},
+       {"rank": 2, "name": "Tracy Moseley", "nat": "GBR"},
+       {"rank": 3, "name": "Emmeline Ragot", "nat": "FRA"}
+      ]
+     },
+     {
+      "round": 2,
+      "venue": "Champéry",
+      "slug": "champery-2007",
+      "country": "SUI",
+      "date": "2007-06-10",
+      "men": [
+       {"rank": 1, "name": "Matti Lehikoinen", "nat": "FIN"},
+       {"rank": 2, "name": "Steve Peat", "nat": "GBR"},
+       {"rank": 3, "name": "Samuel Hill", "nat": "AUS"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Marielle Saner", "nat": "SUI"},
+       {"rank": 2, "name": "Emmeline Ragot", "nat": "FRA"},
+       {"rank": 3, "name": "Sabrina Jonnier", "nat": "FRA"}
+      ]
+     },
+     {
+      "round": 3,
+      "venue": "Mont-Sainte-Anne",
+      "slug": "mont-sainte-anne-2007",
+      "country": "CAN",
+      "date": "2007-06-24",
+      "men": [
+       {"rank": 1, "name": "Samuel Hill", "nat": "AUS"},
+       {"rank": 2, "name": "Greg Minnaar", "nat": "RSA"},
+       {"rank": 3, "name": "Steve Peat", "nat": "GBR"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Sabrina Jonnier", "nat": "FRA"},
+       {"rank": 2, "name": "Tracy Moseley", "nat": "GBR"},
+       {"rank": 3, "name": "Emmeline Ragot", "nat": "FRA"}
+      ]
+     },
+     {
+      "round": 4,
+      "venue": "Schladming",
+      "slug": "schladming-2007",
+      "country": "AUT",
+      "date": "2007-07-08",
+      "men": [
+       {"rank": 1, "name": "Samuel Hill", "nat": "AUS"},
+       {"rank": 2, "name": "Gee Atherton", "nat": "GBR"},
+       {"rank": 3, "name": "Greg Minnaar", "nat": "RSA"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Tracey Hannah", "nat": "AUS"},
+       {"rank": 2, "name": "Sabrina Jonnier", "nat": "FRA"},
+       {"rank": 3, "name": "Marielle Saner", "nat": "SUI"}
+      ]
+     },
+     {
+      "round": 5,
+      "venue": "Maribor",
+      "slug": "maribor-2007",
+      "country": "SLO",
+      "date": "2007-09-16",
+      "men": [
+       {"rank": 1, "name": "Samuel Hill", "nat": "AUS"},
+       {"rank": 2, "name": "Gee Atherton", "nat": "GBR"},
+       {"rank": 3, "name": "Julien Camellini", "nat": "FRA"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Rachel Atherton", "nat": "GBR"},
+       {"rank": 2, "name": "Tracy Moseley", "nat": "GBR"},
+       {"rank": 3, "name": "Tracey Hannah", "nat": "AUS"}
+      ]
+     }
+    ],
+    "overall": {
+     "men": [
+      {"rank": 1, "name": "Samuel Hill", "nat": "AUS", "points": 1057},
+      {"rank": 2, "name": "Matti Lehikoinen", "nat": "FIN", "points": 673},
+      {"rank": 3, "name": "Steve Peat", "nat": "GBR", "points": 646},
+      {"rank": 4, "name": "Gee Atherton", "nat": "GBR", "points": 575},
+      {"rank": 5, "name": "Marc Beaumont", "nat": "GBR", "points": 526},
+      {"rank": 6, "name": "Greg Minnaar", "nat": "RSA", "points": 520}
+     ],
+     "women": [
+      {"rank": 1, "name": "Sabrina Jonnier", "nat": "FRA", "points": 975},
+      {"rank": 2, "name": "Tracy Moseley", "nat": "GBR", "points": 845},
+      {"rank": 3, "name": "Tracey Hannah", "nat": "AUS", "points": 800},
+      {"rank": 4, "name": "Emmeline Ragot", "nat": "FRA", "points": 718},
+      {"rank": 5, "name": "Marielle Saner", "nat": "SUI", "points": 661},
+      {"rank": 6, "name": "Céline Gros", "nat": "FRA", "points": 592}
+     ]
+    }
+   },
+   "worlds": {
+    "venue": "Fort William",
+    "slug": "fort-william-worlds-2007",
+    "country": "GBR",
+    "men": [
+     {"rank": 1, "name": "Samuel Hill", "nat": "AUS"},
+     {"rank": 2, "name": "Fabien Barel", "nat": "FRA"},
+     {"rank": 3, "name": "Gee Atherton", "nat": "GBR"}
+    ],
+    "women": [
+     {"rank": 1, "name": "Sabrina Jonnier", "nat": "FRA"},
+     {"rank": 2, "name": "Rachel Atherton", "nat": "GBR"},
+     {"rank": 3, "name": "Tracey Hannah", "nat": "AUS"}
+    ]
+   }
+  },
+  "2008": {
+   "worldCup": {
+    "sourceRef": "https://de.wikipedia.org/w/index.php?title=UCI-Mountainbike-Weltcup_2008&oldid=259072841",
+    "rounds": [
+     {
+      "round": 1,
+      "venue": "Maribor",
+      "slug": "maribor-2008",
+      "country": "SLO",
+      "date": "2008-05-11",
+      "men": [
+       {"rank": 1, "name": "Samuel Hill", "nat": "AUS"},
+       {"rank": 2, "name": "Julien Camellini", "nat": "FRA"},
+       {"rank": 3, "name": "Steve Peat", "nat": "GBR"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Sabrina Jonnier", "nat": "FRA"},
+       {"rank": 2, "name": "Rachel Atherton", "nat": "GBR"},
+       {"rank": 3, "name": "Emmeline Ragot", "nat": "FRA"}
+      ]
+     },
+     {
+      "round": 2,
+      "venue": "Vallnord",
+      "slug": "vallnord-2008",
+      "country": "AND",
+      "date": "2008-06-01",
+      "men": [
+       {"rank": 1, "name": "Gee Atherton", "nat": "GBR"},
+       {"rank": 2, "name": "Samuel Hill", "nat": "AUS"},
+       {"rank": 3, "name": "Greg Minnaar", "nat": "RSA"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Rachel Atherton", "nat": "GBR"},
+       {"rank": 2, "name": "Sabrina Jonnier", "nat": "FRA"},
+       {"rank": 3, "name": "Floriane Pugin", "nat": "FRA"}
+      ]
+     },
+     {
+      "round": 3,
+      "venue": "Fort William",
+      "slug": "fort-william-2008",
+      "country": "GBR",
+      "date": "2008-06-08",
+      "men": [
+       {"rank": 1, "name": "Greg Minnaar", "nat": "RSA"},
+       {"rank": 2, "name": "Gee Atherton", "nat": "GBR"},
+       {"rank": 3, "name": "Steve Peat", "nat": "GBR"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Tracy Moseley", "nat": "GBR"},
+       {"rank": 2, "name": "Sabrina Jonnier", "nat": "FRA"},
+       {"rank": 3, "name": "Rachel Atherton", "nat": "GBR"}
+      ]
+     },
+     {
+      "round": 4,
+      "venue": "Mont-Sainte-Anne",
+      "slug": "mont-sainte-anne-2008",
+      "country": "CAN",
+      "date": "2008-07-26",
+      "men": [
+       {"rank": 1, "name": "Greg Minnaar", "nat": "RSA"},
+       {"rank": 2, "name": "Samuel Hill", "nat": "AUS"},
+       {"rank": 3, "name": "Gee Atherton", "nat": "GBR"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Rachel Atherton", "nat": "GBR"},
+       {"rank": 2, "name": "Sabrina Jonnier", "nat": "FRA"},
+       {"rank": 3, "name": "Tracy Moseley", "nat": "GBR"}
+      ]
+     },
+     {
+      "round": 5,
+      "venue": "Bromont",
+      "slug": "bromont-2008",
+      "country": "CAN",
+      "date": "2008-08-02",
+      "men": [
+       {"rank": 1, "name": "Samuel Hill", "nat": "AUS"},
+       {"rank": 2, "name": "Greg Minnaar", "nat": "RSA"},
+       {"rank": 3, "name": "Steve Peat", "nat": "GBR"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Rachel Atherton", "nat": "GBR"},
+       {"rank": 2, "name": "Sabrina Jonnier", "nat": "FRA"},
+       {"rank": 3, "name": "Tracy Moseley", "nat": "GBR"}
+      ]
+     },
+     {
+      "round": 6,
+      "venue": "Canberra",
+      "slug": "canberra-2008",
+      "country": "AUS",
+      "date": "2008-08-31",
+      "men": [
+       {"rank": 1, "name": "Greg Minnaar", "nat": "RSA"},
+       {"rank": 2, "name": "Nathan Rennie", "nat": "AUS"},
+       {"rank": 3, "name": "Gee Atherton", "nat": "GBR"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Tracy Moseley", "nat": "GBR"},
+       {"rank": 2, "name": "Rachel Atherton", "nat": "GBR"},
+       {"rank": 3, "name": "Sabrina Jonnier", "nat": "FRA"}
+      ]
+     },
+     {
+      "round": 7,
+      "venue": "Schladming",
+      "slug": "schladming-2008",
+      "country": "AUT",
+      "date": "2008-09-14",
+      "men": [
+       {"rank": 1, "name": "Sam Blenkinsop", "nat": "NZL"},
+       {"rank": 2, "name": "Samuel Hill", "nat": "AUS"},
+       {"rank": 3, "name": "Gee Atherton", "nat": "GBR"}
+      ],
+      "women": [
+       {"rank": 1, "name": "Rachel Atherton", "nat": "GBR"},
+       {"rank": 2, "name": "Floriane Pugin", "nat": "FRA"},
+       {"rank": 3, "name": "Sabrina Jonnier", "nat": "FRA"}
+      ]
+     }
+    ],
+    "overall": {
+     "men": [
+      {"rank": 1, "name": "Greg Minnaar", "nat": "RSA", "points": 1354},
+      {"rank": 2, "name": "Samuel Hill", "nat": "AUS", "points": 1293},
+      {"rank": 3, "name": "Gee Atherton", "nat": "GBR", "points": 1207},
+      {"rank": 4, "name": "Steve Peat", "nat": "GBR", "points": 1099},
+      {"rank": 5, "name": "Sam Blenkinsop", "nat": "NZL", "points": 794},
+      {"rank": 6, "name": "Fabien Barel", "nat": "FRA", "points": 717}
+     ],
+     "women": [
+      {"rank": 1, "name": "Rachel Atherton", "nat": "GBR", "points": 1533},
+      {"rank": 2, "name": "Sabrina Jonnier", "nat": "FRA", "points": 1335},
+      {"rank": 3, "name": "Tracy Moseley", "nat": "GBR", "points": 1272},
+      {"rank": 4, "name": "Emmeline Ragot", "nat": "FRA", "points": 898},
+      {"rank": 5, "name": "Floriane Pugin", "nat": "FRA", "points": 852},
+      {"rank": 6, "name": "Fionn Griffiths", "nat": "GBR", "points": 798}
+     ]
+    }
+   },
+   "worlds": {
+    "venue": "Val di Sole",
+    "slug": "val-di-sole-worlds-2008",
+    "country": "ITA",
+    "men": [
+     {"rank": 1, "name": "Gee Atherton", "nat": "GBR"},
+     {"rank": 2, "name": "Steve Peat", "nat": "GBR"},
+     {"rank": 3, "name": "Samuel Hill", "nat": "AUS"}
+    ],
+    "women": [
+     {"rank": 1, "name": "Rachel Atherton", "nat": "GBR"},
+     {"rank": 2, "name": "Sabrina Jonnier", "nat": "FRA"},
+     {"rank": 3, "name": "Emmeline Ragot", "nat": "FRA"}
+    ]
+   }
+  }
+ }
+}

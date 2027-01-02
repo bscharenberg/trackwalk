@@ -36,8 +36,8 @@ AI/automated agents in robots.txt — off-limits unless we get explicit permissi
 Korf's method (download UCI PDFs, parse) is the most defensible path and sidesteps the
 rootsandrain opt-out entirely. Pursue this before any third-party source.
 
-**Sources rejected:** rootsandrain (opt-out — see `outreach-rootsandrain.md` for the
-permission ask), mtbdata.com (opt-out), Tomczyk repo (no license + R&R-derived),
+**Sources rejected:** rootsandrain (opt-out; permission request drafted
+2027-01-02 for Bryon to send), mtbdata.com (opt-out), Tomczyk repo (no license + R&R-derived),
 **Mendeley "UCI race results 2010-2020" (Korf) — VERIFIED DEAD 2026-06-10: the CSV is
 100% para-cycling road/track, zero MTB/DH. Description was wrong. Do not revisit.**
 
@@ -220,8 +220,8 @@ Fixes touch live results.json → propose diff before writing; verify Results ta
   `--replace-season`). DNF/DSQ/DNS rows kept (rank:null, listed after finishers — "spirit of
   downhill"). Podiums spot-checked against known history for every season — all correct
   except one canon fix (below). See §9 for the post-ingest completeness audit and open items.
-- **P2 — deep tail 1991–2008:** rootsandrain *if* permission granted (email sent separately);
-  else Wikipedia podiums layer. Not started.
+- **P2 — deep tail 1990–2008:** Wikipedia podiums done 2027-01-02 (`public/history.json`, see
+  `data-roadmap.md` Phase 2). Full results wait on rootsandrain's permission.
 - **P3 — verification:** audit winners vs authoritative refs (Bielsko-Biała 2024 P1 already
   flagged, still open); file-size check → decide monolithic vs split-by-season lazy-load
   (now more pressing — see §9).
@@ -253,6 +253,18 @@ Totals: **25,197 result rows, 631 DNF, 38 DSQ, 908 DNS** across 148 sessions in 
   Could not identify the rider's full given name via search. Added alias
   `"DU PLESSIS J P": "J.P. du Plessis"` to `scripts/canon/riders-aliases.json` (initials-as-given-name,
   consistent with what DataRide itself provides). Revisit if the rider's real name surfaces.
+
+### Juniors in the 2011 and 2012 Worlds (fixed 2027-01-02)
+- DataRide filed the juniors in the elite sheets and ranked everyone together, so Troy Brosnan was
+  stored as elite 2nd in 2011. 61 juniors came out of Champéry 2011 and 80 out of Leogang 2012, and
+  the elites were re-ranked and given points for their real place (`scripts/lib/worlds-elite.mjs`).
+  The importer now does this for every Worlds, so a re-import won't bring them back.
+- Juniors were picked by age (18 or under that year). The fastest three in each race match the
+  junior medals on Wikipedia, and the new elite podiums match too.
+- The other Worlds from 2009 to 2024 have no juniors in them (checked against the raw cache).
+- **World Cups from 2009 to 2016 do include junior-age riders, and that is left alone.** It looks
+  right: the 2009, 2010 and 2012 podiums match German Wikipedia's elite podiums as stored. Junior
+  men all but disappear from them in 2013 and junior women in 2017.
 
 ### Known/expected gaps (no action needed)
 - **2009–2016: no qualifying sessions at all.** DataRide simply has no qualifying-race
