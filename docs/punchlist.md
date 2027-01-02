@@ -853,6 +853,17 @@ DataRide import now uses it first, because DataRide only gives the last day of t
 which is often the cross-country day. Add a line there for each new round. `chronorace-fetcher.mjs
 --merge` still never overwrites a stored date.
 
+## Open: 2027 finals days may be a day late
+
+`public/calendar.json` (built from `CALENDARS[2027]` in `results-fetcher.mjs`) puts 2027 finals on a
+**Sunday** at Leogang, Les Gets (June), La Thuile, Pal Arinsal, Lenzerheide and Val di Sole. Those
+venues' 2026 finals were on **Saturdays** (Val di Sole's was Worlds). If 2027 follows the same
+pattern, the app's "Next race" countdown is a day late for them.
+
+No day-by-day 2027 schedule had been found as of 2027-01-02, so the dates stand. When the UCI
+publishes each schedule, check the DH finals day, correct `CALENDARS[2027]` and rerun
+`node scripts/build-calendar.mjs`. Don't change a date without a source.
+
 ## Results pipeline, as it stands
 
 Three same-day sources, each covering what the others cannot, plus a delayed backstop:
