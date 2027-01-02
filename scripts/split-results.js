@@ -17,10 +17,53 @@
 
 const fs   = require('fs')
 const path = require('path')
+const { identify } = require('./lib/rider-identity')
 
 const ROOT        = path.join(__dirname, '..')
 const SOURCE      = path.join(ROOT, 'public', 'results.json')
 const OUT_DIR     = path.join(ROOT, 'public', 'results')
+
+// One spelling per rider, plus a `rid` where two riders share a name. Shards only:
+// results.json keeps the source's own spelling.
+function withRiderIdentity(round, usualNat) {
+  const sessions = {}
+  for (const [key, rows] of Object.entries(round.sessions || {})) {
+    if (!Array.isArray(rows)) { sessions[key] = rows; continue }
+    const kept = new Map()
+    sessions[key] = []
+    for (const row of rows) {
+      if (!row.name) { sessions[key].push(row); continue }
+      const { name, id, rid, unresolved } = identify(row, key, round)
+      if (unresolved) console.warn(`  ! ${name} in ${round.slug}: two riders share this name, add the round to riders-splits.json`)
+      const out = rid ? { ...row, name, rid } : { ...row, name }
+      // DataRide lists a few riders twice in one session, once per nationality, with the
+      // same result. Keep one row, under the nation they usually race for.
+      const same = `${id}|${row.rank}|${row.time}`
+      const i = kept.get(same)
+      if (i !== undefined && sessions[key][i].nat !== row.nat && (sessions[key][i].uciId || '') === (row.uciId || '')) {
+        if (row.nat === usualNat.get(id)) sessions[key][i] = out
+        continue
+      }
+      kept.set(same, sessions[key].length)
+      sessions[key].push(out)
+    }
+  }
+  return { ...round, sessions }
+}
+
+// rider id → the nation on most of their rows
+function usualNations(seasons) {
+  const counts = new Map()
+  for (const { rounds } of Object.values(seasons)) for (const round of rounds || []) {
+    for (const [key, rows] of Object.entries(round.sessions || {})) for (const row of Array.isArray(rows) ? rows : []) {
+      if (!row.name || !row.nat) continue
+      const { id } = identify(row, key, round)
+      if (!counts.has(id)) counts.set(id, {})
+      counts.get(id)[row.nat] = (counts.get(id)[row.nat] || 0) + 1
+    }
+  }
+  return new Map([...counts].map(([id, c]) => [id, Object.keys(c).sort((a, b) => c[b] - c[a])[0]]))
+}
 
 function main() {
   if (!fs.existsSync(SOURCE)) {
@@ -50,9 +93,10 @@ function main() {
     seasons: [],
   }
 
+  const usualNat = usualNations(seasons)
   let total = 0
   for (const year of years) {
-    const rounds = seasons[year].rounds
+    const rounds = seasons[year].rounds.map(r => withRiderIdentity(r, usualNat))
     const body = JSON.stringify({ year, rounds })
     fs.writeFileSync(path.join(OUT_DIR, `${year}.json`), body)
     total += body.length

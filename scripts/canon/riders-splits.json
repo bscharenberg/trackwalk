@@ -1,0 +1,71 @@
+{
+  "_comment": "Names shared by more than one rider. Each person lists the round slugs they raced, settled from DataRide birth dates. A new round with one of these names shows up as unresolved in scripts/check-riders.js until it is added here.",
+  "splits": [
+    {
+      "name": "Pedro Fernandes",
+      "gender": "men",
+      "people": [
+        {
+          "born": 1984,
+          "rounds": [
+            "vallnord-2009"
+          ]
+        },
+        {
+          "born": 2001,
+          "rounds": ["les-gets-2024", "loudenvielle-2024"]
+        }
+      ]
+    },
+    {
+      "name": "Peter Williams",
+      "gender": "men",
+      "people": [
+        {
+          "born": 1986,
+          "rounds": ["fort-william-2012", "val-d-isere-2012"]
+        },
+        {
+          "born": 1988,
+          "rounds": [
+            "champery-2010",
+            "val-di-sole-2010",
+            "la-bresse-2011",
+            "val-di-sole-2011",
+            "fort-william-2013",
+            "val-di-sole-2013",
+            "vallnord-2013",
+            "hafjell-2013",
+            "leogang-2013",
+            "pietermaritzburg-2014",
+            "fort-william-2014",
+            "mont-sainte-anne-2014",
+            "windham-2014",
+            "lourdes-2015",
+            "fort-william-2015",
+            "leogang-2015",
+            "val-di-sole-2015",
+            "fort-william-2016",
+            "leogang-2016",
+            "lenzerheide-2016",
+            "vallnord-2016"
+          ]
+        }
+      ]
+    }
+  ],
+  "_different_note": "Pairs check-riders.js would otherwise suggest as one rider, already looked at and confirmed to be two people.",
+  "different": [
+    ["Sam Dale", "Sam Gale"],
+    ["Martin Hanák", "Martin Hájek"],
+    ["Niko Länsiö", "Riku Lansio"],
+    ["David Hosang", "David Hogan"],
+    ["Deon Baker", "Ben Baker"],
+    ["Petr Mach", "Petr Malý"],
+    ["Valentin Popov", "Valentyn Popov"],
+    ["Katherine Short", "Katherine Sharp"],
+    ["William Jones", "William Hynes"],
+    ["Jack Geoghegan", "Nick Geoghegan"],
+    ["Zac Hudson", "Zac Bradley-Hudson"]
+  ]
+}
