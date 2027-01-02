@@ -46,18 +46,19 @@ These cost almost nothing because the data is already on disk.
 
 **Effort:** small for Wikipedia. **Accuracy:** high for winners.
 
-## Phase 3 (January): venue weather
+## Phase 3 (January): venue weather. Built 2027-01-02 for 2009–2026
 
-**Source, tested:** Open-Meteo historical weather (ERA5 reanalysis), free with no key. Hourly temperature, rain and wind for any coordinates back to 1940. Tested on Leogang finals day 2026: 5.2mm of rain that day, 20.7°C at noon.
+**Where it is:** `public/weather.json`, one entry per round, built by `node scripts/build-weather.mjs`. Not shown in the app yet. Inputs are `scripts/canon/venue-coords.json` and `scripts/canon/race-days.json`.
 
-**Limitation that must show on any graphic:** it is **modeled** weather for a grid point, not a reading on the track. The Leogang grid point sits at 841m. Use it for "wet race / dry race" and "hottest finals day"; never quote a top-of-track temperature from it.
+**Two sources, kept separate in the file:**
+- **`sheet`:** the weather and temperature printed on the official results sheet, taken from the copies on 365mountainbike.it. Observed on site, so prefer it. Sheets carry it from 2012 on, plus a few earlier.
+- **`modeled`:** ERA5 reanalysis (Open-Meteo's public S3 copy, back to 1940): race-day rain, rain 11:00–17:00, rain in the 48 hours before, temperature, gusts.
 
-**Work:**
-- Add coordinates to the ~45 venues in `scripts/canon/venues.json` (they have none today).
-- Fetch finals-day weather for every round from 1993 to 2026.
-- Pair it with Bryon's hand-entered conditions tag for recent rounds (PBI 43) as ground truth.
+**How good the model is:** against the sheets, the median temperature miss is under 2°C and it finds rain on nearly every day a sheet says rain. It also shows rain on some days the sheet calls sunny, because a 25 km square catches showers that missed the hill. Use it for wet vs dry and hottest finals, label it modeled on any graphic, and never quote it as a track reading.
 
-**Effort:** small–medium. **Accuracy:** good for wet/dry, weak for exact numbers.
+**Race days had to be verified first.** `date` in `results.json` is one day early for about half the DataRide rounds: `jsonDate()` in `dataride-fetcher.mjs` reads Swiss midnight as UTC, which lands on the day before. Les Gets 2023 is a week late and Champéry Worlds 2025 is six days late for a different reason (the event's end date). `race-days.json` holds the verified days. **`results.json` itself has not been corrected.**
+
+**Left to do:** pair with Bryon's hand-entered conditions tag (PBI 43); add 1993–2008 once those rounds exist (Phase 2).
 
 ## Phase 4 (February–March): split times, going forward only
 
