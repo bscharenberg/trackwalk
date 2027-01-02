@@ -28,7 +28,7 @@ _Answered 2026-12-18._
 - **WynTV: yes.**
 - **Rémy Métailler: dated.** A candidate to drop as a source.
 - **Bernard Kerr:** has a cult following, but Bryon doesn't watch it. Race-week content is fine; the moto and e-bike road-trip vlogs are not what Trackwalk is for.
-- **Legends: racing-related only**, but "racing-related" includes their role in the sport now: Minnaar managing a team, the Athertons building a brand, Peat's involvement, Hart still racing. **Rob Warner is always in. Everyone loves Rob.**
+- **Legends: racing-related only**, but "racing-related" includes their role in the sport now: Minnaar managing a team, the Athertons building a brand, Peat's involvement, Hart still racing. **Rob Warner is mostly in, when it's DH-related** (updated 2027-01-01; his Turbo Cross video was ruled a cut). Everyone loves Rob.
 - **Juniors and up-and-comers: more, please.** There are great up-and-comer stories and Trackwalk hasn't covered them. A feature focused on them would be welcome. (Gap: the results pipeline stores elite only, so junior results aren't in the data yet.)
 
 ## 3. Tone no-gos

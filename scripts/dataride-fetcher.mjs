@@ -14,6 +14,7 @@
  *   node scripts/dataride-fetcher.mjs <year> --fill-gaps       # add ONLY missing rounds/sessions — never overwrites
  *   node scripts/dataride-fetcher.mjs <year> --replace-season  # replace ALL of a season's rounds with DataRide's
  *   node scripts/dataride-fetcher.mjs 2025 --validate           # fetch + diff against existing results.json
+ *   … --skip-unpublished   # exit 0 if DataRide hasn't opened this season yet (scheduled runs, Jan to ~May)
  *
  * Raw API responses are cached under data/raw/dataride/ so re-runs never re-hit the UCI API.
  */
@@ -98,7 +99,14 @@ async function getSeasons() {
 async function seasonId(year) {
   const seasons = asRows(await getSeasons())
   const hit = seasons.find(s => String(s.Name) === String(year))
-  if (!hit) throw new Error(`No DataRide season for ${year}. Available: ${seasons.map(s => s.Name).join(', ')}`)
+  if (!hit) {
+    const err = new Error(`No DataRide season for ${year}. Available: ${seasons.map(s => s.Name).join(', ')}`)
+    // "Not published yet" means a real list came back and it ends the year before the one asked
+    // for. An empty list, or one that stops earlier, is a broken API; a past year is a real miss.
+    const years = seasons.map(s => Number(s.Name)).filter(Number.isInteger)
+    err.seasonUnpublished = years.length > 0 && Number(year) === Math.max(...years) + 1
+    throw err
+  }
   return hit.Id
 }
 async function getCompetitions(sId) {
@@ -304,7 +312,15 @@ async function main() {
   if (!year) { console.log('Usage: node scripts/dataride-fetcher.mjs <year> [--merge|--fill-gaps|--replace-season|--validate] [--only=slug,slug]'); process.exit(0) }
   if (only && replace) { console.error('💥 --only cannot be combined with --replace-season (it would drop every round not listed)'); process.exit(1) }
 
-  let { rounds, reviewNames } = await fetchSeason(year, { onLog: s => console.log(s) })
+  let season
+  try {
+    season = await fetchSeason(year, { onLog: s => console.log(s) })
+  } catch (e) {
+    if (!(e.seasonUnpublished && process.argv.includes('--skip-unpublished'))) throw e
+    console.log(`⏭️  ${e.message}\n   Not published yet, nothing to fetch.`)
+    return
+  }
+  let { rounds, reviewNames } = season
   console.log(`\n${year}: ${rounds.length} rounds assembled`)
 
   if (only) {
