@@ -105,6 +105,14 @@ jobs:
         continue-on-error: true
         run: node scripts/chronorace-fetcher.mjs "$(date -u +%Y)" --merge
 
+      # Split times live only in ChronoRace's live feed, which doesn't keep every round: three
+      # of 2026's nine were missing by January. Saved once per session, from noon UTC the day after.
+      - name: Save split times (ChronoRace)
+        if: steps.venue.outputs.slug != 'unknown'
+        continue-on-error: true
+        timeout-minutes: 3   # never hold up the results commit below
+        run: node scripts/chronorace-splits.mjs "$(date -u +%Y)" --auto
+
       # results.json is the canonical artifact; public/results/ is what the app fetches.
       # Must run after every merge above, or the app serves last run's results.
       - name: Rebuild per-season result shards
@@ -119,7 +127,7 @@ jobs:
           git config user.name "Trackwalk Bot"
           git config user.email "trackwalk-bot@users.noreply.github.com"
 
-          git add public/results.json public/results/
+          git add public/results.json public/results/ public/splits/
 
           # Nothing changed (e.g. finals already committed on an earlier run) → done.
           if git diff --staged --quiet; then

@@ -4,7 +4,12 @@
  * The results endpoint that chronorace-fetcher.mjs reads has no splits. They are only in
  * live/DHI/situation/{competitionId}, which does not keep every round, so save them early.
  *
- *   node scripts/chronorace-splits.mjs <year> [--dry]
+ *   node scripts/chronorace-splits.mjs <year> [--dry] [--auto]
+ *
+ * --auto is for the race-weekend job, which polls every 10 minutes. It looks only at events that
+ * ended in the last week or are on now, skips sessions already on file, and waits until noon UTC
+ * the day after a session, so a half-run session is never saved. To pick up a later correction,
+ * run it by hand without --auto.
  *
  * Writes public/splits/<year>.json: { rounds: { slug: { sessionKey: [row] } } }, elite only.
  *   row = { rank, bib, uciId, name, speed, splits: [{ time, rank }] }
@@ -59,7 +64,13 @@ export function mapSession(payload) {
 
 const filled = rows => (rows || []).reduce((n, r) => n + r.splits.filter(Boolean).length, 0)
 
+const DAY = 86400000
+const dayOf = d => Date.parse(`${String(d).slice(0, 10)}T00:00:00Z`)
+export const isCurrent = (ev, now) => dayOf(ev.StartDate) <= now && now < dayOf(ev.EndDate) + 7 * DAY
+export const isSettled = (comp, now) => now >= dayOf(comp.Date) + 1.5 * DAY
+
 async function main() {
+  const auto = process.argv.includes('--auto')
   const year = process.argv[2]
   if (!/^\d{4}$/.test(year || '')) { console.error('Usage: node scripts/chronorace-splits.mjs <year> [--dry]'); process.exit(1) }
   const out = path.join(ROOT, 'public', 'splits', `${year}.json`)
@@ -67,7 +78,7 @@ async function main() {
   const before = JSON.stringify(stored)
 
   const events = (await api(`/discovery/event-list?season=${year}`)) || []
-  for (const ev of events.filter(e => e.Disciplines?.includes('DHI'))) {
+  for (const ev of events.filter(e => e.Disciplines?.includes('DHI') && (!auto || isCurrent(e, Date.now())))) {
     const slug = `${resolveVenue(ev).slug}-${year}`
     let comps
     try { comps = (await api(`/discovery/competition-list/${ev.EventId}`)) || [] }
@@ -75,6 +86,7 @@ async function main() {
     for (const c of comps.filter(c => c.Discipline === 'DHI' && GENDER[c.CategoryCode])) {
       const key = sessionKey(c.Phase, c.PhaseName, GENDER[c.CategoryCode])
       if (!key) continue
+      if (auto && (stored.rounds[slug]?.[key] || !isSettled(c, Date.now()))) continue
       await sleep(300)
       let rows
       try { rows = mapSession(await api(`/live/DHI/situation/${c.CompetitionId}`)) }
