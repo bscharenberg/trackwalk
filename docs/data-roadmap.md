@@ -84,7 +84,7 @@ These cost almost nothing because the data is already on disk.
 
 **2026 saved 2027-01-02.** `public/splits/2026.json` has four splits plus the finish for every elite session of six rounds: Lenzerheide, La Thuile, Pal Arinsal, Les Gets, Whistler and Lake Placid.
 - **Source:** ChronoRace's live feed (`live/DHI/situation/{competitionId}`), saved by `node scripts/chronorace-splits.mjs <year>`. The results endpoint has no splits.
-- **Gaps:** the feed returned 404 for the first three rounds of 2026 and nothing for 2025. It doesn't keep every round, so run the script after each 2027 round.
+- **Gaps:** the feed returned 404 for the first three rounds of 2026 and nothing for 2025. It doesn't keep every round, so `fetch-results.yml` saves each 2027 session with `--auto`, from noon UTC the day after it's raced. To pick up a later correction, run the script by hand without `--auto`.
 - **Storage:** kept apart from `results.json`, because the app doesn't show splits and they would add weight to the season files. Match to results by rank and time, or UCI ID where stored, not by name.
 - Official results sheets also print splits back to at least 2010. Collecting those waits on permission from the site that hosts them.
 
