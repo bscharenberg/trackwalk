@@ -84,7 +84,7 @@ Build the two templates with the `social` agent and test them on 2026 data befor
 ## To-do (Bryon, 2027-01-01): go deeper. Not yet scoped
 A historical database of every kind of data relevant to racing, beyond results. This also feeds the content workstream (data-driven Reels). Candidates so far:
 - **Weather:** already Phase 3 above.
-- **Who raced and who didn't:** absences, injuries, wildcards, a rider missing a round they'd normally race. Partly derivable from entry lists vs. finals sheets; injury reasons need a news source.
+- **Who raced and who didn't: list built 2027-01-02.** `node scripts/list-absences.js` writes `scripts/canon/absences.json`: every World Cup round since 2017 missed by a top-20 man or top-10 woman (that season or the one before). Re-run it after results change. `reason` and `source` are filled in by hand and survive a re-run; leave them null rather than guess. Before 2017 we hold no qualifying, so an absence can't be told apart from not qualifying.
 - **Equipment** (bike brand, wheel size, mullet vs 29er, tyres): **conflicts with "Not worth doing" below.** Re-open that call with a better source (bike checks, team announcements) before building anything. Don't derive it from team names.
 - More to add as they come up.
 
