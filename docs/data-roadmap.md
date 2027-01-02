@@ -19,6 +19,12 @@ These cost almost nothing because the data is already on disk.
 
 ## Phase 1 (November): rider identity. Do this first, everything else depends on it
 
+**Built 2027-01-02.** `split-results.js` applies `scripts/canon/riders-aliases.json` (one rider, several spellings) and `scripts/canon/riders-splits.json` (one name, several riders) to the season files. `results.json` is untouched. `node scripts/check-riders.js` tests the "done when" cases and lists possible duplicates for a human. What building it showed:
+- Birth date can't be used to merge: twins share one (George and Henry Kerr, the Gehrigs). It only separates.
+- Only two names needed splitting. The birth-date list stays out of the public repo (`data/rider-births.json`, made by `scripts/extract-rider-births.mjs` on the XPS). The cache holds 25,361 rows, not 27,247.
+- ChronoRace does return a UCI rider number and birth date for 2026 (checked on three results sheets). The fetcher now stores the number, so 2027 rounds can be checked by number, not just by name. Its birth dates disagree with DataRide at least once (Pinkerton, day and month swapped), so trust the number.
+- DataRide lists three riders twice in some sessions, once per nationality (15 rows). The split drops the repeat.
+
 **The problem is worse than PBI 71 recorded.** Name-only matching both *splits* one rider into several (Pinkerton is spelled three ways in 2026) and *merges* different riders into one:
 - **Pedro Fernandes (POR):** born 1984 and 2001, two riders stored as one
 - **Peter Williams (GBR):** born 1986 and 1988, two riders stored as one

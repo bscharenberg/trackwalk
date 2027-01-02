@@ -99,6 +99,10 @@ function normalizeRow(row) {
     gap:    null,
     points: Number.isFinite(row.Points) ? row.Points : null,
   }
+  // The UCI's own rider number. Names change between sources and seasons, this doesn't, so
+  // check-riders.js uses it to catch a wrong or missing alias. Same field tissot stores.
+  const uciId = String(row.UciRiderId || '').trim()
+  if (/^\d{10,11}$/.test(uciId)) out.uciId = uciId
   if (irm === 'DNF') out.dnf = true
   else if (irm === 'DNS') out.dns = true
   else if (irm === 'DSQ' || irm === 'DQ') out.dsq = true
