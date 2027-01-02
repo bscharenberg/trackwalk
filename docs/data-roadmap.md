@@ -40,17 +40,32 @@ These cost almost nothing because the data is already on disk.
 
 **Effort:** medium. **Accuracy:** high for 2009–2024, good for 2025+.
 
-## Phase 2 (November–December): pre-2009 results
+## Phase 2 (November–December): pre-2009 results. Podiums built 2027-01-02
 
-**Sources, tested:**
-- **Wikipedia per-season World Cup pages (1993–2008):** each round's **men's and women's winner only**, plus the **overall top 3**. No podiums, no times. Race results are facts; cite Wikipedia as the source.
-- **rootsandrain:** has the full deep archive but **blocks automated access** (robots.txt). We can only use it with written permission. A permission request was drafted at some point, but it isn't in the repo, and there's no record it was ever sent.
+**Where it is:** `public/history.json`. Not shown in the app yet. `node scripts/check-history.mjs` checks the file, and `--wins` adds career World Cup win totals from 1993 to now.
 
-**What winners-only data unlocks:** career win counts across the whole history of the World Cup (Peat, Chausson, Vouilloz, Minnaar), first winners at each venue, and "most wins ever" claims that are actually true. It **does not** unlock podium, top-10 or time comparisons before 2009.
+| What | Years | Depth |
+|---|---|---|
+| World Cup rounds (104 raced, 1 cancelled) | 1993–2008 | Top 3, men and women |
+| World Cup overall | 1993–2008 | Top 3 (1993–95), top 6 after |
+| World Championships | 1990–2008 | Gold, silver, bronze |
 
-**Recommendation:** load the Wikipedia winners now, and send rootsandrain a short permission request (Bryon sends it, I draft it). If they say yes, depth comes later through the same pipeline.
+**It is a separate file on purpose.** `results.json` means full finals, and the app would show a three-rider round as a complete result.
 
-**Effort:** small for Wikipedia. **Accuracy:** high for winners.
+**Source:** German Wikipedia's season pages, which carry podiums. This section used to say English Wikipedia had every season from 1993, winners only. It has no page for 11 of the 16 seasons, and none of the winners for 1999. Medals come from the English men's and women's downhill pages. Each season links to the exact page version used. Wikipedia text is CC BY-SA; we take the facts and credit it.
+
+**How far to trust it:**
+- The same German pages for 2009, 2010 and 2012 match our UCI data on all 126 podium places.
+- Every winner in 2001, 2005, 2006 and 2008 matches English Wikipedia, and so do the 2008 podiums. The other 12 seasons' rounds rest on the German pages alone.
+- All 114 medals match between the two Wikipedias.
+- The 2003 men's overall disagrees on 2nd and 3rd. We use the German order (Pascal 671, Gracia 662) because it gives points.
+- **Dates are weaker than names.** Four 1994 rounds have none. Two 2008 rounds (Mont-Sainte-Anne, Bromont) are a day later on English Wikipedia. Check a date before publishing it or using it for weather.
+
+**Names** follow `results.json` where the rider appears there, so "Samuel Hill" is one rider across both files. Nathan Rennie was listed once as NZL (Vail 2000) and is stored as AUS.
+
+**What it allows:** career win and podium counts, first winners at a venue, "most wins ever". **What it doesn't:** times, margins, top 10s or who entered before 2009. All-time win counts are also short by two rounds, because `results.json` has no Mont-Sainte-Anne or Windham 2015.
+
+**Full results before 2009** still need rootsandrain, which blocks automated access (robots.txt). A permission request is drafted for Bryon to send. Nothing is collected from that site without a yes.
 
 ## Phase 3 (January): venue weather
 
@@ -98,6 +113,6 @@ Scope each one the same way as Phases 1–4: tested source, coverage, accuracy, 
 
 ## Rules that apply to all of it
 
-- Every claim is bounded by the coverage of the dataset behind it. Winners go back to 1993; full results to 2009; splits to whenever capture starts.
+- Every claim is bounded by the coverage of the dataset behind it. World Cup podiums go back to 1993 and Worlds medals to 1990; full results to 2009; splits to whenever capture starts.
 - Every percentage uses the same population top and bottom (finishers/finishers, or starters/starters), and the graphic says which.
 - Any source with an opt-out is off-limits without written permission.
