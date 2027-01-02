@@ -112,7 +112,7 @@ Also set as GitHub Secrets for Actions.
 this table, decides when the poller actually runs. The dates below have drifted from it before
 (Les Gets and Val di Sole were both a day out), and `CALENDAR_2026` in `results-fetcher.mjs` has
 been wrong too. Treat this table as orientation, never as the schedule. See punchlist
-"Open: 2026 round dates disagree across sources".
+"Fixed: round dates".
 
 | Round | Venue | Date | Slug |
 |---|---|---|---|

@@ -30,6 +30,8 @@ const RAW_DIR      = path.join(ROOT, 'data', 'raw', 'dataride')
 const STAGING_DIR  = path.join(ROOT, 'data', 'staging')
 const RESULTS_PATH = path.join(ROOT, 'public', 'results.json')
 
+const RACE_DAYS    = JSON.parse(fs.readFileSync(path.join(__dirname, 'canon', 'race-days.json'), 'utf8'))
+
 const BASE = 'https://dataride.uci.ch'
 const DISCIPLINE_MTB = 7
 const RACETYPE_DHI   = 19
@@ -64,12 +66,13 @@ async function drPost(pathname, body) {
 }
 const asRows = j => (Array.isArray(j) ? j : (j.data || []))
 
-// /Date(1727992800000)/ → 'YYYY-MM-DD' (UTC)
+// /Date(1727992800000)/ → 'YYYY-MM-DD'. DataRide sends midnight Swiss time, which in UTC is
+// still the evening before, so read it in Swiss time or every date comes out a day early.
 function jsonDate(s) {
   const m = /(-?\d+)/.exec(s || '')
   if (!m) return null
   const d = new Date(Number(m[1]))
-  return isNaN(d) ? null : d.toISOString().slice(0, 10)
+  return isNaN(d) ? null : d.toLocaleDateString('sv-SE', { timeZone: 'Europe/Zurich' })
 }
 
 // ─── Raw cache (so re-runs never re-hit the API) ──────────────────────────────
@@ -291,6 +294,10 @@ async function fetchSeason(year, { onLog = () => {} } = {}) {
       onLog(`  ⚠ slug collision resolved → ${r.slug}`)
     }
   }
+
+  // DataRide's date is the last day of the whole event. When cross-country shares the weekend
+  // that is often the day after the DH finals, so a hand-verified race day wins.
+  for (const r of rounds) r.date = RACE_DAYS[r.slug]?.date || r.date
 
   if (review.length) onLog(`  ⚠ ${review.length} ambiguous-cased names flagged for canon review: ${[...new Set(review)].slice(0,10).join('; ')}`)
   return { year: String(year), rounds, reviewNames: [...new Set(review)] }

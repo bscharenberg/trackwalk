@@ -25,12 +25,12 @@ const UCI_API     = 'https://www.ucimtbworldseries.com/api/race-results'
 // Exported so scripts/build-calendar.mjs can emit public/calendar.json from it. The app's
 // "next round" countdown reads that file, and the race-day workflows gate on it through
 // scripts/round-for-date.mjs, so the countdown, the fetcher and the workflows can never
-// disagree about when a round is — see docs/punchlist.md "2026 round dates disagree across sources".
+// disagree about when a round is — see docs/punchlist.md "Fixed: round dates".
 //
 // SEASON ROLLOVER: add next year's list to CALENDARS. Nothing else needs a date edited.
 const CALENDAR_2026 = [
   { slug: 'race-of-south-korea-2026', uciVenue: 'mona-yongpyong', name: 'Mona YongPyong', date: '2026-05-02', round: 1 },
-  { slug: 'loudenvielle-2026',        uciVenue: 'loudenvielle',    name: 'Loudenvielle',   date: '2026-05-28', round: 2 },
+  { slug: 'loudenvielle-2026',        uciVenue: 'loudenvielle',    name: 'Loudenvielle',   date: '2026-05-31', round: 2 },
   { slug: 'leogang-2026',             uciVenue: 'leogang',         name: 'Leogang',        date: '2026-06-13', round: 3 },
   { slug: 'lenzerheide-2026',         uciVenue: 'lenzerheide',     name: 'Lenzerheide',    date: '2026-06-20', round: 4 },
   { slug: 'la-thuile-2026',           uciVenue: 'la-thuile',       name: 'La Thuile',      date: '2026-07-04', round: 5 },
