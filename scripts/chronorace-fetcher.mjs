@@ -401,7 +401,7 @@ async function main() {
   if (process.argv.includes('--merge')) merge(year, rounds)
 }
 
-export { fetchSeason, mergeSession, preserveFilled, preflight, preflightReport }
+export { api, GENDER, sessionKey, resolveVenue, fetchSeason, mergeSession, preserveFilled, preflight, preflightReport }
 if (import.meta.url === pathToFileURL(process.argv[1]).href) {
   main().catch(e => { console.error('💥', e.message); process.exit(1) })
 }
