@@ -173,7 +173,7 @@ from Cloudflare long ago, kept only as reference for possible future historical 
 | 37 | ~~results.json file size~~ | — | Done | ~~Decide: split per season or keep monolithic.~~ Superseded by #46, which shipped the split (2026-09-03). results.json is now 8.7 MB and canonical-only — the app never fetches it; it reads the per-season shards in `public/results/`. Also `Disallow`ed in robots.txt so crawlers do not spend budget on it. |
 | 38 | 2023–2024 finals-women possibly truncated | M | Medium | Most 2023–2024 World Cup rounds show only ~10–13 finals-women rows (vs ~15–18 in 2021–22, ~32–40 at Worlds), with no DNF/DSQ/DNS entries. DataRide's own Results endpoint returns only those rows — unclear if this is a DataRide data gap (need PDF supplement) or a real 2023+ format change (smaller finals fields at regular rounds). Needs research before deciding on a fix. See `docs/historical-data.md` §9. |
 | 72 | Old Helltrack web-app installs still show the stale shell | M | Low | `workers/helltrack-sw-retire` (deployed 2026-10-09) serves a retirement service worker on helltrack.app. Tested on Bryon's Mac Safari web app: the **first** launch ran it (caches cleared, a browser tab opened at trackwalk.racing) but the app window stayed on Helltrack, and **later launches show the stale 98-day-old shell again** with no jump. Cause not found — Safari web apps couldn't be inspected in the time available. Leads: (a) the retirement script's `client.navigate()` to another domain escapes the installed app instead of moving it — better to `navigate()` the app to an in-scope "Trackwalk has moved — reinstall" page served by the Worker; (b) WebKit may hold the stale shell outside Cache Storage (HTTP cache or a cached redirect); (c) an older manifest was scoped `/helltrack/`, so some installs may live at `bscharenberg.github.io/helltrack/`, which now 404s and the Worker can't reach. Affects only people who still have the pre-rebrand app installed; reinstalling from trackwalk.racing fixes it. Mostly a mobile question — test on an iPhone with an old home-screen install before spending time on it. |
-| 71 | Rider name variants across result sources | M | **High** | **2026-10-25: Phase 1 of `docs/data-roadmap.md`.** Worse than first recorded: name-only matching also MERGES different riders (Pedro Fernandes POR b.1984/2001, Peter Williams GBR b.1986/1988). Fix with DataRide `BirthDate` (100% of 27,247 raw rows) as the identity key for 2009–24. Original note: | The same rider is stored under different names depending on which source fetched the round. Ryan Pinkerton is `Kenneth Ryan Pinkerton` (ChronoRace), `Kenneth Pinkerton` (Tissot) and `Ryan Pinkerton` (DataRide) **inside the 2026 season alone**. Consequences: (a) rider search (#8) returns a partial career — searching "Ryan Pinkerton" misses his Mona YongPyong and Val di Sole rounds; (b) any aggregate keyed on exact name undercounts, which is how "4 men made every final" shipped when the answer was 6. Fix is a canon map in `scripts/normalize-results.mjs` (it already holds venue/session canon maps) keyed on nat + surname, with an explicit split list for genuine same-surname pairs — `Till Alran` / `Max Alran`, `Luke Meier-Smith` / `Remy Meier-Smith`. Found 2026-10-07 via an Instagram comment, which is the worst way to find it. |
+| 71 | Rider name variants across result sources | M | **High** | **Built 2027-01-02, see Phase 1 in `docs/data-roadmap.md`.** After each round run `node scripts/check-riders.js`. Earlier notes: **2026-10-25: Phase 1 of `docs/data-roadmap.md`.** Worse than first recorded: name-only matching also MERGES different riders (Pedro Fernandes POR b.1984/2001, Peter Williams GBR b.1986/1988). Fix with DataRide `BirthDate` (100% of 27,247 raw rows) as the identity key for 2009–24. Original note: | The same rider is stored under different names depending on which source fetched the round. Ryan Pinkerton is `Kenneth Ryan Pinkerton` (ChronoRace), `Kenneth Pinkerton` (Tissot) and `Ryan Pinkerton` (DataRide) **inside the 2026 season alone**. Consequences: (a) rider search (#8) returns a partial career — searching "Ryan Pinkerton" misses his Mona YongPyong and Val di Sole rounds; (b) any aggregate keyed on exact name undercounts, which is how "4 men made every final" shipped when the answer was 6. Fix is a canon map in `scripts/normalize-results.mjs` (it already holds venue/session canon maps) keyed on nat + surname, with an explicit split list for genuine same-surname pairs — `Till Alran` / `Max Alran`, `Luke Meier-Smith` / `Remy Meier-Smith`. Found 2026-10-07 via an Instagram comment, which is the worst way to find it. |
 | 69 | Pre-2009 results (the deep tail) | L | Medium | **2026-10-25: Phase 2 of `docs/data-roadmap.md`.** Wikipedia gives per-round winners + overall top 3 for 1993–2008 (tested); rootsandrain needs written permission. Original note: | DataRide starts at 2009, so every superlative Trackwalk can state is bounded to 18 seasons. Blocks any "first/most/never" claim covering the Chausson, Vouilloz and Peat eras — and those claims are the ones most likely to be wrong: Chausson's peak seasons very likely beat Höll's 7 wins in 2026. Needs a new adapter (rootsandrain, by permission, or Wikipedia podiums) feeding the existing `scripts/normalize-results.mjs` → merge path; the normalizer and merger are already source-agnostic, so only the adapter is new. See `docs/historical-data.md` §2 "1991 → 2008". Until this lands, social copy must say "in 18 years", never "ever" — see the superlative grep in `.claude/agents/social.md`. |
 | 70 | `riders.json` shape is a footgun | S | Low | The file is `{ men: [...], women: [...] }`, not a flat array. Ad-hoc scripts that grab the first array they find read 150 men and silently drop all 62 women, which looks like a complete dataset. This bit the lead session during a social build: it reported the app had no women riders at all, and it corrupted probation fixture 6 (fixed 2026-10-05). Either flatten with a `category` field, or add a sibling `riders-flat.json`. Low priority, but every future one-off query is exposed to it. |
 | 39 | 2022 Lenzerheide missing qualifying-men | S | Low | DataRide has no Men Elite qualifying race for this competition. Likely a genuine source gap; no known fix. See `docs/historical-data.md` §9. |
@@ -842,30 +842,27 @@ When ready to build, write:
 - **File**: which file(s)
 - **Done when**: specific, testable criteria
 
-## Open: 2026 round dates disagree across sources
+## Fixed: round dates (2027-01-02)
 
-Three sources give three answers for some 2026 rounds. The hardcoded `CALENDAR_2026` in
-`results-fetcher.mjs` is the least trustworthy — it has already been proven a day wrong for
-Les Gets (08-23 → 08-22) and Val di Sole (08-30 → 08-29, confirmed against Tissot's phase
-schedule).
+Stored DataRide dates were a day early wherever Swiss midnight was read as UTC (`jsonDate()` in
+`dataride-fetcher.mjs`). Les Gets 2023 and Champéry Worlds 2025 were off by about a week, and
+Loudenvielle 2026 was stored as 05-28 when it was raced 05-31. All corrected in `results.json`.
 
-| Round | stored | DataRide | ChronoRace |
-|---|---|---|---|
-| race-of-south-korea | 2026-05-01 | 2026-05-02 | 2026-05-02 |
-| loudenvielle | 2026-05-28 | 2026-05-30 | 2026-05-31 |
-| lenzerheide | 2026-06-21 | 2026-06-20 | 2026-06-20 |
-| la-thuile | 2026-07-05 | 2026-07-04 | 2026-07-04 |
-| pal-arinsal | 2026-07-12 | 2026-07-11 | 2026-07-11 |
+`scripts/canon/race-days.json` holds the verified day for each round and where it was checked. The
+DataRide import now uses it first, because DataRide only gives the last day of the whole event,
+which is often the cross-country day. Add a line there for each new round. `chronorace-fetcher.mjs
+--merge` still never overwrites a stored date.
 
-Where DataRide and ChronoRace agree against the hardcoded calendar, they are almost certainly
-right. Loudenvielle is the one where they disagree with each other and needs a look.
+## Open: 2027 finals days may be a day late
 
-Deliberately NOT auto-corrected: `chronorace-fetcher.mjs --merge` fills round metadata only
-where it is missing and never overwrites a stored date or venue, so an unattended poll cannot
-rewrite the calendar. Fix these by hand once, then the fetchers will leave them alone.
+`public/calendar.json` (built from `CALENDARS[2027]` in `results-fetcher.mjs`) puts 2027 finals on a
+**Sunday** at Leogang, Les Gets (June), La Thuile, Pal Arinsal, Lenzerheide and Val di Sole. Those
+venues' 2026 finals were on **Saturdays** (Val di Sole's was Worlds). If 2027 follows the same
+pattern, the app's "Next race" countdown is a day late for them.
 
-ChronoRace also labels round 1 "Race of South Korea" where the site stores the venue
-"Mona YongPyong". Both are used by the UCI; the stored one wins until someone decides.
+No day-by-day 2027 schedule had been found as of 2027-01-02, so the dates stand. When the UCI
+publishes each schedule, check the DH finals day, correct `CALENDARS[2027]` and rerun
+`node scripts/build-calendar.mjs`. Don't change a date without a source.
 
 ## Results pipeline, as it stands
 

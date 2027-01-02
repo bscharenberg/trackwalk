@@ -3267,7 +3267,8 @@ function buildRiderIndex() {
       for (const sk of Object.keys(round.sessions || {})) {
         for (const r of round.sessions[sk]) {
           if (!r.name) continue
-          const key = normalizeName(r.name)
+          // rid is only present when two riders share a name (scripts/lib/rider-identity.js)
+          const key = r.rid || normalizeName(r.name)
           if (!idx[key]) idx[key] = { names: {}, nat: r.nat || '', entries: [] }
           idx[key].names[r.name] = (idx[key].names[r.name] || 0) + 1
           if (r.nat) idx[key].nat = r.nat
@@ -3283,6 +3284,15 @@ function buildRiderIndex() {
   for (const key of Object.keys(idx)) {
     const names = idx[key].names
     idx[key].name = Object.keys(names).sort((a, b) => names[b] - names[a])[0]
+  }
+  // Two riders with one name look identical in the picker, so show the years each raced.
+  const count = {}
+  for (const r of Object.values(idx)) { const n = normalizeName(r.name); count[n] = (count[n] || 0) + 1 }
+  for (const r of Object.values(idx)) {
+    if (count[normalizeName(r.name)] < 2) continue
+    const years = r.entries.map(e => e.year).sort()
+    const first = years[0], last = years[years.length - 1]
+    r.years = first === last ? first : `${first}\u2013${last}`
   }
   return idx
 }
@@ -3430,7 +3440,7 @@ function renderRiderSearchResults() {
 <div class="rs-search-pick" data-key="${escAttr(m.key)}" onclick="selectSearchRider(this)">
   <div class="rs-rider-info">
     <div class="rs-rider-name">${escHtml(formatName(m.name))}</div>
-    <div class="rs-rider-nat">${escHtml(m.nat)}</div>
+    <div class="rs-rider-nat">${escHtml(m.nat)}${m.years ? ' · ' + escHtml(m.years) : ''}</div>
   </div>
   <div class="rs-gap">${m.entries.length} result${m.entries.length !== 1 ? 's' : ''}</div>
 </div>`).join('') + (matches.length > 30
@@ -3445,7 +3455,7 @@ function renderRiderSearchResults() {
   el.innerHTML = `
 ${matches.length > 1 ? `<div class="rs-search-back" onclick="clearSearchSelection()">&larr; Back to results</div>` : ''}
 <div class="rs-rider-name" style="font-size:18px;margin-bottom:2px">${escHtml(formatName(rider.name))}</div>
-<div class="rs-rider-nat" style="margin-bottom:12px">${escHtml(rider.nat)} · ${venueGroups.length} venue${venueGroups.length !== 1 ? 's' : ''} · ${rider.entries.length} result${rider.entries.length !== 1 ? 's' : ''}</div>
+<div class="rs-rider-nat" style="margin-bottom:12px">${escHtml(rider.nat)}${rider.years ? ' · ' + escHtml(rider.years) : ''} · ${venueGroups.length} venue${venueGroups.length !== 1 ? 's' : ''} · ${rider.entries.length} result${rider.entries.length !== 1 ? 's' : ''}</div>
 ${cardsHtml}`
 }
 
