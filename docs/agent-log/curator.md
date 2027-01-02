@@ -58,11 +58,11 @@ Cache built: 2026-12-21T12:15:34.682Z. Near-misses: 8 of 20. Flagged: 5.
 
 | Item ID | Title | Channel | Score / bar | Verdict | Reason | Ruling |
 |---|---|---|---|---|---|---|
-| tK9EnfdTmaA | Average Rob Races Me Through Every Obstacle at Turbo Cross 2026 | Just Ride | 6 / 6 | ask Bryon | It's the 'average rider vs pro' format Bryon wants, but Turbo Cross is a fun obstacle event rather than a DH race, 'Average Rob' is a YouTuber and not Rob Warner, and it only scraped through at exactly 6 because Just Ride is a trusted chan… | |
+| tK9EnfdTmaA | Average Rob Races Me Through Every Obstacle at Turbo Cross 2026 | Just Ride | 6 / 6 | ask Bryon | It's the 'average rider vs pro' format Bryon wants, but Turbo Cross is a fun obstacle event rather than a DH race, 'Average Rob' is a YouTuber and not Rob Warner, and it only scraped through at exactly 6 because Just Ride is a trusted chan… | **cut** (Bryon, 2027-01-01): videos from trusted channels must be downhill too. |
 | CFrT-v7cRT4 | Asa Vermette starting his 2027 Lenzerheide preparations 🤞😉 | UCI MTB World Series | 12 / 10 | keep | Asa getting ready for Lenzerheide is race prep that the culture brief names as a keep, so this thin pass is doing its job. | |
 | https:/​/www​.pinkbike.com/news/video-l… | Video: Loic Bruni Is On a Comeback Mission | Pinkbike | 8 / 6 | keep | Bruni building toward a comeback is exactly the off-season story a World Cup fan wants, and it's from Pinkbike, Bryon's main outlet. | |
-| fUgGixkvts | Team Rumor Leaks & Dak's Geometry and Suspension Numbers Revealed - Vital's B P… | Vital MTB | 10 / 10 | keep | It's mostly silly-season team rumours, and the bike numbers are a World Cup racer's race setup rather than a product review, so it falls on the racing side of the gear line. | |
-| P1KxraalKU | Rainbow Stripes = Mario Kart Star Tilly Boadle | Downtime Podcast | 10 / 10 | ask Bryon | This is the third Downtime clip cut from the same Tilly Boadle interview this week, and the full episode is already a named keep, so it's worth deciding whether the extra shorts add anything or just crowd the feed. | |
+| fUgGixkvts | Team Rumor Leaks & Dak's Geometry and Suspension Numbers Revealed - Vital's B P… | Vital MTB | 10 / 10 | keep | It's mostly silly-season team rumours, and the bike numbers are a World Cup racer's race setup rather than a product review, so it falls on the racing side of the gear line. | **cut** (Bryon, 2027-01-01): keep Vital's rumors video (RMymWQ65xKU) instead. |
+| P1KxraalKU | Rainbow Stripes = Mario Kart Star Tilly Boadle | Downtime Podcast | 10 / 10 | ask Bryon | This is the third Downtime clip cut from the same Tilly Boadle interview this week, and the full episode is already a named keep, so it's worth deciding whether the extra shorts add anything or just crowd the feed. | **keep** (Bryon, 2027-01-01): keep the full episode and both shorts. |
 
 **Patterns handed to `filter`:** none
 
@@ -77,9 +77,9 @@ Cache built: 2026-12-21T12:15:34.682Z. Near-misses: 8 of 20. Flagged: 3.
 
 | Item ID | Title | Channel | Score / bar | Verdict | Reason | Ruling |
 |---|---|---|---|---|---|---|
-| tK9EnfdTmaA | Average Rob Races Me Through Every Obstacle at Turbo Cross 2026 | Just Ride | 6 / 6 | cut | By its title this is a creator having a go at a novelty bike race, not elite downhill, and nobody following the World Cup would miss it. | |
-| fUgGixkvts | Team Rumor Leaks & Dak's Geometry and Suspension Numbers Revealed - Vital's B P… | Vital MTB | 10 / 10 | ask Bryon | Team rumors are in, but half the title is Dak's bike numbers and Vital's separate 2027 rumors video (RMymWQ65xKU) went up the same day; if that covers the same rumors, keep the rumors video and drop this one. | |
-| P1KxraalKU | Rainbow Stripes = Mario Kart Star Tilly Boadle | Downtime Podcast | 10 / 10 | keep | The Mario Kart title is goofy and only makes sense if you know Tilly Boadle won a world title at 17, but she's the kind of up-and-comer the feed wants more of. | |
+| tK9EnfdTmaA | Average Rob Races Me Through Every Obstacle at Turbo Cross 2026 | Just Ride | 6 / 6 | cut | By its title this is a creator having a go at a novelty bike race, not elite downhill, and nobody following the World Cup would miss it. | **cut** (Bryon, 2027-01-01): videos from trusted channels must be downhill too. |
+| fUgGixkvts | Team Rumor Leaks & Dak's Geometry and Suspension Numbers Revealed - Vital's B P… | Vital MTB | 10 / 10 | ask Bryon | Team rumors are in, but half the title is Dak's bike numbers and Vital's separate 2027 rumors video (RMymWQ65xKU) went up the same day; if that covers the same rumors, keep the rumors video and drop this one. | **cut** (Bryon, 2027-01-01): keep Vital's rumors video (RMymWQ65xKU) instead. |
+| P1KxraalKU | Rainbow Stripes = Mario Kart Star Tilly Boadle | Downtime Podcast | 10 / 10 | keep | The Mario Kart title is goofy and only makes sense if you know Tilly Boadle won a world title at 17, but she's the kind of up-and-comer the feed wants more of. | **keep** (Bryon, 2027-01-01): keep the full episode and both shorts. |
 
 **Patterns handed to `filter`:** none
 
