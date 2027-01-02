@@ -36,8 +36,8 @@ AI/automated agents in robots.txt — off-limits unless we get explicit permissi
 Korf's method (download UCI PDFs, parse) is the most defensible path and sidesteps the
 rootsandrain opt-out entirely. Pursue this before any third-party source.
 
-**Sources rejected:** rootsandrain (opt-out — see `outreach-rootsandrain.md` for the
-permission ask), mtbdata.com (opt-out), Tomczyk repo (no license + R&R-derived),
+**Sources rejected:** rootsandrain (opt-out; permission request drafted
+2027-01-02 for Bryon to send), mtbdata.com (opt-out), Tomczyk repo (no license + R&R-derived),
 **Mendeley "UCI race results 2010-2020" (Korf) — VERIFIED DEAD 2026-06-10: the CSV is
 100% para-cycling road/track, zero MTB/DH. Description was wrong. Do not revisit.**
 
@@ -220,8 +220,8 @@ Fixes touch live results.json → propose diff before writing; verify Results ta
   `--replace-season`). DNF/DSQ/DNS rows kept (rank:null, listed after finishers — "spirit of
   downhill"). Podiums spot-checked against known history for every season — all correct
   except one canon fix (below). See §9 for the post-ingest completeness audit and open items.
-- **P2 — deep tail 1991–2008:** rootsandrain *if* permission granted (email sent separately);
-  else Wikipedia podiums layer. Not started.
+- **P2 — deep tail 1990–2008:** Wikipedia podiums done 2027-01-02 (`public/history.json`, see
+  `data-roadmap.md` Phase 2). Full results wait on rootsandrain's permission.
 - **P3 — verification:** audit winners vs authoritative refs (Bielsko-Biała 2024 P1 already
   flagged, still open); file-size check → decide monolithic vs split-by-season lazy-load
   (now more pressing — see §9).

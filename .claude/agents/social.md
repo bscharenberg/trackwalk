@@ -22,7 +22,7 @@ Then **verify the surprising ones a second way before they go on a graphic.** A 
 - **Entry-list PDFs carry a WCS column** — the UCI's own standings. Use it to cross-check anything computed.
 - Round data can carry a `status` of `Confirmed` or nothing at all; absence is not provisional.
 - **`public/riders.json` is `{ men: [...], women: [...] }`, not a flat array.** A reader that takes the first array it finds gets 150 men, drops all 62 women, and looks complete. Walk both keys. Total is 212.
-- **The data starts in 2009.** Every superlative is bounded by that, and the pre-2009 era is exactly where the counterexamples live (Chausson, Vouilloz, Peat). Before publishing, grep the copy:
+- **Full results start in 2009.** `public/history.json` adds World Cup podiums from 1993 and Worlds medals from 1990, so career wins and podiums can be counted further back (`node scripts/check-history.mjs --wins`). Times, margins, top 10s and starts cannot. Every superlative is bounded by the data behind it, and the pre-2009 era is exactly where the counterexamples live (Chausson, Vouilloz, Peat). Before publishing, grep the copy:
   ```
   grep -oE "(ever|never|nobody|no rider|first time|all.time|on record)[^<]{0,60}" <builder>
   ```
