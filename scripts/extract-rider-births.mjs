@@ -2,9 +2,10 @@
 /**
  * extract-rider-births.mjs: pull rider birth dates out of the local DataRide raw cache.
  *
- * The raw cache (data/raw/dataride/) is gitignored and lives on one machine. This writes the
- * only part rider identity needs to scripts/canon/rider-births.json, so nothing else depends
- * on that machine. Offline: reads the cache, never calls the UCI.
+ * The raw cache (data/raw/dataride/) is gitignored and lives on one machine. This writes
+ * data/rider-births.json next to it, also gitignored: the repo is public, and the file is a
+ * list of full birth dates. Use it to settle entries in scripts/canon/riders-splits.json.
+ * Offline: reads the cache, never calls the UCI.
  *
  *   node scripts/extract-rider-births.mjs [path/to/data/raw/dataride]
  *
@@ -19,7 +20,7 @@ import { canonName } from './lib/canon.mjs'
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..')
 const RAW  = process.argv[2] || path.join(ROOT, 'data', 'raw', 'dataride')
-const OUT  = path.join(ROOT, 'scripts', 'canon', 'rider-births.json')
+const OUT  = path.join(ROOT, 'data', 'rider-births.json')
 
 const load = key => {
   const f = path.join(RAW, key + '.json')
@@ -71,6 +72,7 @@ if (!rows) { console.error(`✗ no result rows under ${RAW}`); process.exit(1) }
 const out = [...riders.values()]
   .map(r => ({ ...r, comps: [...r.comps].sort((a, b) => a - b) }))
   .sort((a, b) => a.name.localeCompare(b.name) || (a.born || '').localeCompare(b.born || ''))
+fs.mkdirSync(path.dirname(OUT), { recursive: true })
 fs.writeFileSync(OUT, '[\n' + out.map(r => JSON.stringify(r)).join(',\n') + '\n]\n')
 console.log(`${rows} rows, ${dated} with a birth date, ${out.length} distinct riders → ${path.relative(ROOT, OUT)}`)
 console.log('UTC hours seen in birth dates:', JSON.stringify(hours))

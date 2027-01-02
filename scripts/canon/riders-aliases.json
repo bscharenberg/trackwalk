@@ -5,5 +5,23 @@
   "Lachlan Stevens-Mcnab": "Lachlan Stevens-McNab",
   "Oisin O Callaghan": "Oisin O'Callaghan",
   "DU PLESSIS J P": "J.P. du Plessis",
-  "_apostrophe_note": "DataRide stores some apostrophe surnames with a space (O'Callaghan → 'O CALLAGHAN'). Sweep for these during ingestion and add per name."
+  "_apostrophe_note": "DataRide stores some apostrophe surnames with a space (O'Callaghan → 'O CALLAGHAN'). Sweep for these during ingestion and add per name.",
+
+  "_identity_note": "Below: one rider spelled several ways across DataRide, ChronoRace and Tissot, each checked by hand (UCI number, birth date or team, and never both in one session). Two riders who share a name go in riders-splits.json instead.",
+  "Kenneth Ryan Pinkerton": "Ryan Pinkerton",
+  "Kenneth Pinkerton": "Ryan Pinkerton",
+  "Fernando Juan Muñoz": "Juan Fernando Muñoz",
+  "Juan Muñoz": "Juan Fernando Muñoz",
+  "Zac Bradley": "Zac Bradley-Hudson",
+  "Zachariah Bradley-Hudson": "Zac Bradley-Hudson",
+  "Tom Young": "Thomas Young",
+  "Samuel Hawkinberry": "Sam Hawkinberry",
+  "江 勝山 Sheng Shan Chiang": "Sheng Shan Chiang",
+  "Vladislav Sherryuble": "Vladislav Sherryble",
+  "- Mateo Negri Ferreyros": "Mateo Negri Ferreyros",
+  "- Raphael Kammlein Cutler": "Raphael Kammlein Cutler",
+  "Remi Thirion": "Rémi Thirion",
+  "Ondrej Kolecík": "Ondřej Kolečík",
+  "Jan Pajak": "Jan Pająk",
+  "Harriet Rucknagel": "Harriet Rücknagel"
 }
