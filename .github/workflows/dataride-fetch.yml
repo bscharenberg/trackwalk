@@ -69,12 +69,16 @@ jobs:
           YEAR: ${{ inputs.year }}
           MODE: ${{ inputs.mode }}
           ONLY: ${{ inputs.only }}
+          EVENT: ${{ github.event_name }}
         run: |
           # On a scheduled run there are no inputs: sweep the current season, additive only.
           [ -n "$YEAR" ] || YEAR=$(date -u +%Y)
           [ -n "$MODE" ] || MODE=fill-gaps
           args=("$YEAR" "--$MODE")
           if [ -n "$ONLY" ]; then args+=("--only=$ONLY"); fi
+          # DataRide opens a season around its first race, so from Jan 1 the sweep asks for a year
+          # that isn't there yet. That's a skip on a schedule, and still an error when dispatched.
+          if [ "$EVENT" = schedule ]; then args+=("--skip-unpublished"); fi
           echo "Running: node scripts/dataride-fetcher.mjs ${args[*]}"
           node scripts/dataride-fetcher.mjs "${args[@]}"
 
