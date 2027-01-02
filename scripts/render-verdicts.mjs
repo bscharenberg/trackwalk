@@ -11,6 +11,7 @@
  * script renders it deterministically:
  *   - titles, channels and scores are looked up by item ID in the real cache (via near-miss.mjs),
  *     never taken from the model; an ID that isn't in the cache is dropped and counted
+ *     (.weekly/all-items.json is used instead when it's newer than the checked-out cache)
  *   - verdicts must be keep / cut / ask, anything else is dropped
  *   - every free-text field goes through lib/md-safe.mjs
  *
@@ -41,8 +42,23 @@ if (!file) { console.error('usage: node scripts/render-verdicts.mjs verdicts.jso
 const input = JSON.parse(fs.readFileSync(file, 'utf8'))
 const nm = spawnSync(process.execPath, ['scripts/near-miss.mjs', '--all', '--json'], { cwd: ROOT, encoding: 'utf8', maxBuffer: 64 << 20 })
 if (nm.status !== 0) { console.error('render-verdicts: near-miss.mjs failed:', nm.stderr); process.exit(1) }
-const { meta, items } = JSON.parse(nm.stdout)
+let { meta, items } = JSON.parse(nm.stdout)
+
+// The weekly routine writes the log from the bot/curator-log branch, whose cache.json is as old
+// as the branch. The list the curator actually read is in .weekly/ (gitignored, so it survives
+// the checkout): use it when it's newer, or verdicts on newer items get dropped.
+const SNAPSHOT = path.join(ROOT, '.weekly/all-items.json')
+if (fs.existsSync(SNAPSHOT)) {
+  const snap = JSON.parse(fs.readFileSync(SNAPSHOT, 'utf8'))
+  if (Date.parse(snap.meta?.builtAt) > Date.parse(meta.builtAt)) ({ meta, items } = snap)
+}
+const ageHours = (Date.now() - Date.parse(meta.builtAt)) / 36e5
+if (!(ageHours < 24)) console.error(`render-verdicts: WARNING, item list is ${Math.round(ageHours)}h old (cache built ${meta.builtAt}). Verdicts on newer items will be dropped.`)
+
 const byId = new Map(items.map(i => [String(i.id), i]))
+
+// safe() strips underscores, which corrupts YouTube IDs. A plain video ID is inert as it is.
+const safeId = id => /^[\w-]{11}$/.test(id) ? id : safe(id, 40)
 
 let dropped = 0
 const flags = []
@@ -54,7 +70,7 @@ for (const f of Array.isArray(input.flags) ? input.flags : []) {
 }
 const proposals = (Array.isArray(input.proposals) ? input.proposals : []).slice(0, 10).map(p => ({
   pattern: safe(p?.pattern, 200),
-  ids: (Array.isArray(p?.ids) ? p.ids : []).map(String).filter(id => byId.has(id)).map(id => safe(id, 40)),
+  ids: (Array.isArray(p?.ids) ? p.ids : []).map(String).filter(id => byId.has(id)).map(safeId),
   suggestion: safe(p?.suggestion, 240),
   risk: safe(p?.risk, 200),
 })).filter(p => p.pattern)
@@ -70,7 +86,7 @@ function table(withRuling) {
   return [...head, ...flags.map(({ item, verdict, reason }) => {
     const t = safe(item.title, 80), c = safe(item.channelName, 40), s = `${item.score} / ${item.threshold}`
     return withRuling
-      ? `| ${safe(item.id, 40)} | ${t} | ${c} | ${s} | ${verdict} | ${reason} | |`
+      ? `| ${safeId(String(item.id))} | ${t} | ${c} | ${s} | ${verdict} | ${reason} | |`
       : `| **${verdict}** | ${t} | ${c} | ${s} | ${reason} |`
   })].join('\n')
 }
