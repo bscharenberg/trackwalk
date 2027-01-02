@@ -220,9 +220,6 @@ from Cloudflare long ago, kept only as reference for possible future historical 
 
 ---
 
-## Open: 2011 Worlds has juniors in the elite results
-`champery-wch-2011` in `results.json` ranks Troy Brosnan 2nd and Manon Carpenter 3rd. Both Wikipedias give the elite podiums as Hart, Spagnolo, Blenkinsop and Ragot, Atherton, Buchar. It looks like the junior and elite sheets were merged, so places and points below the winners are off. Found 2027-01-02 while checking `history.json` (PBI 69: podiums done, full results wait on rootsandrain). Not fixed.
-
 ## Pending PBIs — fantasy picking (rider/venue) batch
 
 Three sequenced PBIs aimed at the "fantasy team picking" use case: is this rider
