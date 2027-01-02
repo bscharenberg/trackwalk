@@ -62,7 +62,7 @@ These cost almost nothing because the data is already on disk.
 
 **How good the model is:** against the sheets, the median temperature miss is under 2°C and it finds rain on nearly every day a sheet says rain. It also shows rain on some days the sheet calls sunny, because a 25 km square catches showers that missed the hill. Use it for wet vs dry and hottest finals, label it modeled on any graphic, and never quote it as a track reading.
 
-**Race days had to be verified first.** `date` in `results.json` is one day early for about half the DataRide rounds: `jsonDate()` in `dataride-fetcher.mjs` reads Swiss midnight as UTC, which lands on the day before. Les Gets 2023 is a week late and Champéry Worlds 2025 is six days late for a different reason (the event's end date). `race-days.json` holds the verified days. **`results.json` itself has not been corrected.**
+**Race days had to be verified first.** More than half the stored dates were wrong, mostly a day early. `race-days.json` holds the checked day for each round, and `results.json` was corrected from it (see "Fixed: round dates" in `punchlist.md`).
 
 **Left to do:** pair with Bryon's hand-entered conditions tag (PBI 43); add 1993–2008 once those rounds exist (Phase 2).
 
