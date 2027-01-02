@@ -45300,836 +45300,596 @@
               },
               {
                 "rank": 2,
-                "name": "Troy Brosnan",
-                "nat": "AUS",
-                "team": "AUSTRALIA",
-                "time": "3:51.500",
-                "gap": "+9.520",
-                "points": 250,
-                "bib": null
-              },
-              {
-                "rank": 3,
                 "name": "Damien Spagnolo",
                 "nat": "FRA",
                 "team": "FRANCE",
                 "time": "3:53.680",
                 "gap": "+11.700",
-                "points": 200,
+                "points": 250,
                 "bib": null
               },
               {
-                "rank": 4,
+                "rank": 3,
                 "name": "Sam Blenkinsop",
                 "nat": "NZL",
                 "team": "NEW ZEALAND",
                 "time": "3:54.980",
                 "gap": "+13.000",
-                "points": 180,
+                "points": 200,
                 "bib": null
               },
               {
-                "rank": 5,
+                "rank": 4,
                 "name": "Brendan Fairclough",
                 "nat": "GBR",
                 "team": "GREAT BRITAIN",
                 "time": "3:55.120",
                 "gap": "+13.140",
-                "points": 160,
+                "points": 180,
                 "bib": null
               },
               {
-                "rank": 6,
+                "rank": 5,
                 "name": "Mickael Pascal",
                 "nat": "FRA",
                 "team": "FRANCE",
                 "time": "3:56.630",
                 "gap": "+14.650",
-                "points": 140,
+                "points": 160,
                 "bib": null
               },
               {
-                "rank": 7,
+                "rank": 6,
                 "name": "Marc Beaumont",
                 "nat": "GBR",
                 "team": "GREAT BRITAIN",
                 "time": "3:57.430",
                 "gap": "+15.450",
-                "points": 130,
+                "points": 140,
                 "bib": null
               },
               {
-                "rank": 8,
+                "rank": 7,
                 "name": "Samuel Hill",
                 "nat": "AUS",
                 "team": "AUSTRALIA",
                 "time": "3:57.890",
                 "gap": "+15.910",
-                "points": 120,
+                "points": 130,
                 "bib": null
               },
               {
-                "rank": 9,
+                "rank": 8,
                 "name": "Greg Minnaar",
                 "nat": "RSA",
                 "team": "SOUTH AFRICA",
                 "time": "3:57.970",
                 "gap": "+15.990",
-                "points": 110,
+                "points": 120,
                 "bib": null
               },
               {
-                "rank": 10,
+                "rank": 9,
                 "name": "Brook Macdonald",
                 "nat": "NZL",
                 "team": "NEW ZEALAND",
                 "time": "3:58.920",
                 "gap": "+16.940",
-                "points": 100,
+                "points": 110,
                 "bib": null
               },
               {
-                "rank": 11,
+                "rank": 10,
                 "name": "Fabien Barel",
                 "nat": "FRA",
                 "team": "FRANCE",
                 "time": "4:00.280",
                 "gap": "+18.300",
-                "points": 95,
+                "points": 100,
                 "bib": null
               },
               {
-                "rank": 12,
+                "rank": 11,
                 "name": "Rémi Thirion",
                 "nat": "FRA",
                 "team": "FRANCE",
                 "time": "4:01.750",
                 "gap": "+19.770",
-                "points": 90,
+                "points": 95,
                 "bib": null
               },
               {
-                "rank": 13,
+                "rank": 12,
                 "name": "Aaron Gwin",
                 "nat": "USA",
                 "team": "UNITED STATES",
                 "time": "4:02.410",
                 "gap": "+20.430",
-                "points": 85,
+                "points": 90,
                 "bib": null
               },
               {
-                "rank": 14,
-                "name": "David Trummer",
-                "nat": "AUT",
-                "team": "AUSTRIA",
-                "time": "4:03.690",
-                "gap": "+21.710",
-                "points": 80,
-                "bib": null
-              },
-              {
-                "rank": 15,
+                "rank": 13,
                 "name": "Marco Milivinti",
                 "nat": "ITA",
                 "team": "ITALY",
                 "time": "4:03.730",
                 "gap": "+21.750",
-                "points": 78,
+                "points": 85,
                 "bib": null
               },
               {
-                "rank": 16,
+                "rank": 14,
                 "name": "Florent Payet",
                 "nat": "FRA",
                 "team": "FRANCE",
                 "time": "4:04.120",
                 "gap": "+22.140",
-                "points": 76,
+                "points": 80,
                 "bib": null
               },
               {
-                "rank": 17,
+                "rank": 15,
                 "name": "Matthew Scoles",
                 "nat": "NZL",
                 "team": "NEW ZEALAND",
                 "time": "4:04.860",
                 "gap": "+22.880",
-                "points": 74,
+                "points": 78,
                 "bib": null
               },
               {
-                "rank": 18,
+                "rank": 16,
                 "name": "Markus Pekoll",
                 "nat": "AUT",
                 "team": "AUSTRIA",
                 "time": "4:05.690",
                 "gap": "+23.710",
-                "points": 72,
+                "points": 76,
                 "bib": null
               },
               {
-                "rank": 19,
+                "rank": 17,
                 "name": "Steve Peat",
                 "nat": "GBR",
                 "team": "GREAT BRITAIN",
                 "time": "4:06.750",
                 "gap": "+24.770",
-                "points": 70,
+                "points": 74,
                 "bib": null
               },
               {
-                "rank": 20,
+                "rank": 18,
                 "name": "Ludovic May",
                 "nat": "SUI",
                 "team": "SWITZERLAND",
                 "time": "4:07.300",
                 "gap": "+25.320",
-                "points": 68,
+                "points": 72,
                 "bib": null
               },
               {
-                "rank": 21,
+                "rank": 19,
                 "name": "Lorenzo Suding",
                 "nat": "ITA",
                 "team": "ITALY",
                 "time": "4:07.320",
                 "gap": "+25.340",
-                "points": 66,
+                "points": 70,
                 "bib": null
               },
               {
-                "rank": 22,
+                "rank": 20,
                 "name": "Bernat Guardia Pascual",
                 "nat": "ESP",
                 "team": "SPAIN",
                 "time": "4:07.780",
                 "gap": "+25.800",
-                "points": 64,
+                "points": 68,
                 "bib": null
               },
               {
-                "rank": 23,
+                "rank": 21,
                 "name": "Andrew Neethling",
                 "nat": "RSA",
                 "team": "SOUTH AFRICA",
                 "time": "4:10.120",
                 "gap": "+28.140",
-                "points": 62,
+                "points": 66,
                 "bib": null
               },
               {
-                "rank": 24,
-                "name": "Guillaume Cauvin",
-                "nat": "FRA",
-                "team": "FRANCE",
-                "time": "4:10.790",
-                "gap": "+28.810",
-                "points": 60,
-                "bib": null
-              },
-              {
-                "rank": 25,
+                "rank": 22,
                 "name": "Luke Strobel",
                 "nat": "USA",
                 "team": "UNITED STATES",
                 "time": "4:10.950",
                 "gap": "+28.970",
-                "points": 58,
+                "points": 64,
                 "bib": null
               },
               {
-                "rank": 26,
+                "rank": 23,
                 "name": "Justin Leov",
                 "nat": "NZL",
                 "team": "NEW ZEALAND",
                 "time": "4:10.990",
                 "gap": "+29.010",
-                "points": 56,
+                "points": 62,
                 "bib": null
               },
               {
-                "rank": 27,
-                "name": "Lewis Buchanan",
-                "nat": "GBR",
-                "team": "GREAT BRITAIN",
-                "time": "4:12.290",
-                "gap": "+30.310",
-                "points": 54,
-                "bib": null
-              },
-              {
-                "rank": 28,
-                "name": "Loïc Bruni",
-                "nat": "FRA",
-                "team": "FRANCE",
-                "time": "4:13.730",
-                "gap": "+31.750",
-                "points": 52,
-                "bib": null
-              },
-              {
-                "rank": 29,
-                "name": "Rafael Gutierrez Villegas",
-                "nat": "COL",
-                "team": "COLOMBIA",
-                "time": "4:14.130",
-                "gap": "+32.150",
-                "points": 50,
-                "bib": null
-              },
-              {
-                "rank": 30,
+                "rank": 24,
                 "name": "Marcelo Gutierrez Villegas",
                 "nat": "COL",
                 "team": "COLOMBIA",
                 "time": "4:14.320",
                 "gap": "+32.340",
-                "points": 48,
+                "points": 60,
                 "bib": null
               },
               {
-                "rank": 31,
+                "rank": 25,
                 "name": "Emanuel Pombo",
                 "nat": "POR",
                 "team": "PORTUGAL",
                 "time": "4:14.470",
                 "gap": "+32.490",
-                "points": 46,
+                "points": 58,
                 "bib": null
               },
               {
-                "rank": 32,
+                "rank": 26,
                 "name": "Marcus Klausmann",
                 "nat": "GER",
                 "team": "GERMANY",
                 "time": "4:14.780",
                 "gap": "+32.800",
-                "points": 44,
+                "points": 56,
                 "bib": null
               },
               {
-                "rank": 33,
-                "name": "Luke Stevens",
-                "nat": "CAN",
-                "team": "CANADA",
-                "time": "4:15.280",
-                "gap": "+33.300",
-                "points": 42,
-                "bib": null
-              },
-              {
-                "rank": 34,
+                "rank": 27,
                 "name": "Antonio Ferreiro Pajuelo",
                 "nat": "ESP",
                 "team": "SPAIN",
                 "time": "4:15.540",
                 "gap": "+33.560",
-                "points": 41,
+                "points": 54,
                 "bib": null
               },
               {
-                "rank": 35,
+                "rank": 28,
                 "name": "Nick Beer",
                 "nat": "SUI",
                 "team": "SWITZERLAND",
                 "time": "4:15.900",
                 "gap": "+33.920",
-                "points": 40,
+                "points": 52,
                 "bib": null
               },
               {
-                "rank": 36,
+                "rank": 29,
                 "name": "Benny Strasser",
                 "nat": "GER",
                 "team": "GERMANY",
                 "time": "4:16.320",
                 "gap": "+34.340",
-                "points": 39,
+                "points": 50,
                 "bib": null
               },
               {
-                "rank": 37,
+                "rank": 30,
                 "name": "Nejc Rutar",
                 "nat": "SLO",
                 "team": "SLOVENIA",
                 "time": "4:17.330",
                 "gap": "+35.350",
-                "points": 38,
+                "points": 48,
                 "bib": null
               },
               {
-                "rank": 38,
+                "rank": 31,
                 "name": "Ivan Oulego Moreno",
                 "nat": "ESP",
                 "team": "SPAIN",
                 "time": "4:18.410",
                 "gap": "+36.430",
-                "points": 37,
+                "points": 46,
                 "bib": null
               },
               {
-                "rank": 39,
-                "name": "Reuben Olorenshaw",
-                "nat": "NZL",
-                "team": "NEW ZEALAND",
-                "time": "4:18.730",
-                "gap": "+36.750",
-                "points": 36,
-                "bib": null
-              },
-              {
-                "rank": 40,
+                "rank": 32,
                 "name": "Timothy Bentley",
                 "nat": "RSA",
                 "team": "SOUTH AFRICA",
                 "time": "4:18.930",
                 "gap": "+36.950",
-                "points": 35,
+                "points": 44,
                 "bib": null
               },
               {
-                "rank": 41,
+                "rank": 33,
                 "name": "Logan Binggeli",
                 "nat": "USA",
                 "team": "UNITED STATES",
                 "time": "4:19.470",
                 "gap": "+37.490",
-                "points": 34,
+                "points": 42,
                 "bib": null
               },
               {
-                "rank": 42,
-                "name": "Arthur Parret",
-                "nat": "FRA",
-                "team": "FRANCE",
-                "time": "4:21.780",
-                "gap": "+39.800",
-                "points": 33,
-                "bib": null
-              },
-              {
-                "rank": 43,
-                "name": "Slawomir Łukasik",
-                "nat": "POL",
-                "team": "POLAND",
-                "time": "4:22.560",
-                "gap": "+40.580",
-                "points": 32,
-                "bib": null
-              },
-              {
-                "rank": 44,
+                "rank": 34,
                 "name": "Matthias Stonig",
                 "nat": "AUT",
                 "team": "AUSTRIA",
                 "time": "4:22.580",
                 "gap": "+40.600",
-                "points": 31,
+                "points": 41,
                 "bib": null
               },
               {
-                "rank": 45,
+                "rank": 35,
                 "name": "Žiga Pandur",
                 "nat": "SLO",
                 "team": "SLOVENIA",
                 "time": "4:24.520",
                 "gap": "+42.540",
-                "points": 30,
+                "points": 40,
                 "bib": null
               },
               {
-                "rank": 46,
+                "rank": 36,
                 "name": "Lars Peyer",
                 "nat": "SUI",
                 "team": "SWITZERLAND",
                 "time": "4:24.600",
                 "gap": "+42.620",
-                "points": 29,
+                "points": 39,
                 "bib": null
               },
               {
-                "rank": 47,
-                "name": "Faustin Figaret",
-                "nat": "FRA",
-                "team": "FRANCE",
-                "time": "4:25.110",
-                "gap": "+43.130",
-                "points": 28,
-                "bib": null
-              },
-              {
-                "rank": 48,
+                "rank": 37,
                 "name": "Kazuki Shimizu",
                 "nat": "JPN",
                 "team": "JAPAN",
                 "time": "4:25.300",
                 "gap": "+43.320",
-                "points": 27,
+                "points": 38,
                 "bib": null
               },
               {
-                "rank": 49,
+                "rank": 38,
                 "name": "Marcel Beer",
                 "nat": "SUI",
                 "team": "SWITZERLAND",
                 "time": "4:25.370",
                 "gap": "+43.390",
-                "points": 26,
+                "points": 37,
                 "bib": null
               },
               {
-                "rank": 50,
+                "rank": 39,
                 "name": "Michael Hannah",
                 "nat": "AUS",
                 "team": "AUSTRALIA",
                 "time": "4:26.060",
                 "gap": "+44.080",
-                "points": 25,
+                "points": 36,
                 "bib": null
               },
               {
-                "rank": 51,
+                "rank": 40,
                 "name": "Attila Liszi",
                 "nat": "HUN",
                 "team": "HUNGARY",
                 "time": "4:26.430",
                 "gap": "+44.450",
-                "points": 24,
+                "points": 35,
                 "bib": null
               },
               {
-                "rank": 52,
+                "rank": 41,
                 "name": "Rhys Willemse",
                 "nat": "AUS",
                 "team": "AUSTRALIA",
                 "time": "4:26.590",
                 "gap": "+44.610",
-                "points": 23,
+                "points": 34,
                 "bib": null
               },
               {
-                "rank": 53,
+                "rank": 42,
                 "name": "Duncan Riffle",
                 "nat": "USA",
                 "team": "UNITED STATES",
                 "time": "4:26.830",
                 "gap": "+44.850",
-                "points": 22,
+                "points": 33,
                 "bib": null
               },
               {
-                "rank": 54,
-                "name": "Jan Uruba",
-                "nat": "CZE",
-                "team": "CZECHIA",
-                "time": "4:27.300",
-                "gap": "+45.320",
-                "points": 21,
-                "bib": null
-              },
-              {
-                "rank": 55,
-                "name": "Ludovic Oget",
-                "nat": "FRA",
-                "team": "FRANCE",
-                "time": "4:27.580",
-                "gap": "+45.600",
-                "points": 20,
-                "bib": null
-              },
-              {
-                "rank": 56,
-                "name": "Connor Fearon",
-                "nat": "AUS",
-                "team": "AUSTRALIA",
-                "time": "4:27.790",
-                "gap": "+45.810",
-                "points": 19,
-                "bib": null
-              },
-              {
-                "rank": 57,
+                "rank": 43,
                 "name": "Shaun O'Connor",
                 "nat": "AUS",
                 "team": "AUSTRALIA",
                 "time": "4:27.880",
                 "gap": "+45.900",
-                "points": 18,
+                "points": 32,
                 "bib": null
               },
               {
-                "rank": 58,
-                "name": "Mark Scott",
-                "nat": "GBR",
-                "team": "GREAT BRITAIN",
-                "time": "4:28.680",
-                "gap": "+46.700",
-                "points": 17,
-                "bib": null
-              },
-              {
-                "rank": 59,
+                "rank": 44,
                 "name": "Chris Del Bosco",
                 "nat": "CAN",
                 "team": "CANADA",
                 "time": "4:28.860",
                 "gap": "+46.880",
-                "points": 16,
+                "points": 31,
                 "bib": null
               },
               {
-                "rank": 60,
+                "rank": 45,
                 "name": "Andréa Gamenara",
                 "nat": "ITA",
                 "team": "ITALY",
                 "time": "4:29.440",
                 "gap": "+47.460",
-                "points": 15,
+                "points": 30,
                 "bib": null
               },
               {
-                "rank": 61,
-                "name": "Phillip Piazza",
-                "nat": "AUS",
-                "team": "AUSTRALIA",
-                "time": "4:30.000",
-                "gap": "+48.020",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 62,
+                "rank": 46,
                 "name": "Ben Reid",
                 "nat": "IRL",
                 "team": "IRELAND",
                 "time": "4:30.390",
                 "gap": "+48.410",
-                "points": 5,
+                "points": 29,
                 "bib": null
               },
               {
-                "rank": 63,
+                "rank": 47,
                 "name": "Rob Fraser",
                 "nat": "CAN",
                 "team": "CANADA",
                 "time": "4:30.410",
                 "gap": "+48.430",
-                "points": 5,
+                "points": 28,
                 "bib": null
               },
               {
-                "rank": 64,
-                "name": "Juan Manuel Orrego Castano",
-                "nat": "COL",
-                "team": "COLOMBIA",
-                "time": "4:30.880",
-                "gap": "+48.900",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 65,
+                "rank": 48,
                 "name": "Zakarias Blom Johansen",
                 "nat": "NOR",
                 "team": "NORWAY",
                 "time": "4:31.530",
                 "gap": "+49.550",
-                "points": 5,
+                "points": 27,
                 "bib": null
               },
               {
-                "rank": 66,
-                "name": "David Mcmillan",
-                "nat": "AUS",
-                "team": "AUSTRALIA",
-                "time": "4:32.060",
-                "gap": "+50.080",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 67,
+                "rank": 49,
                 "name": "Curtis Keene",
                 "nat": "USA",
                 "team": "UNITED STATES",
                 "time": "4:32.350",
                 "gap": "+50.370",
-                "points": 5,
+                "points": 26,
                 "bib": null
               },
               {
-                "rank": 68,
+                "rank": 50,
                 "name": "Mauricio Acuña Quintana",
                 "nat": "CHI",
                 "team": "CHILE",
                 "time": "4:32.920",
                 "gap": "+50.940",
-                "points": 5,
+                "points": 25,
                 "bib": null
               },
               {
-                "rank": 69,
+                "rank": 51,
                 "name": "Nataniel Robledo Giacomozzi",
                 "nat": "BRA",
                 "team": "BRAZIL",
                 "time": "4:32.990",
                 "gap": "+51.010",
-                "points": 5,
+                "points": 24,
                 "bib": null
               },
               {
-                "rank": 70,
+                "rank": 52,
                 "name": "Gee Atherton",
                 "nat": "GBR",
                 "team": "GREAT BRITAIN",
                 "time": "4:34.260",
                 "gap": "+52.280",
-                "points": 5,
+                "points": 23,
                 "bib": null
               },
               {
-                "rank": 71,
+                "rank": 53,
                 "name": "Mauricio Ernesto Estrada Pulgarin",
                 "nat": "COL",
                 "team": "COLOMBIA",
                 "time": "4:34.420",
                 "gap": "+52.440",
-                "points": 5,
+                "points": 22,
                 "bib": null
               },
               {
-                "rank": 72,
-                "name": "Daniel Franks",
-                "nat": "NZL",
-                "team": "NEW ZEALAND",
-                "time": "4:35.030",
-                "gap": "+53.050",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 73,
+                "rank": 54,
                 "name": "Johann Potgieter",
                 "nat": "RSA",
                 "team": "SOUTH AFRICA",
                 "time": "4:36.370",
                 "gap": "+54.390",
-                "points": 5,
+                "points": 21,
                 "bib": null
               },
               {
-                "rank": 74,
-                "name": "Carlo Caire",
-                "nat": "ITA",
-                "team": "ITALY",
-                "time": "4:37.300",
-                "gap": "+55.320",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 75,
+                "rank": 55,
                 "name": "Manuel Gruber",
                 "nat": "AUT",
                 "team": "AUSTRIA",
                 "time": "4:37.440",
                 "gap": "+55.460",
-                "points": 5,
+                "points": 20,
                 "bib": null
               },
               {
-                "rank": 76,
+                "rank": 56,
                 "name": "Terje Nylende",
                 "nat": "NOR",
                 "team": "NORWAY",
                 "time": "4:39.700",
                 "gap": "+57.720",
-                "points": 5,
+                "points": 19,
                 "bib": null
               },
               {
-                "rank": 77,
+                "rank": 57,
                 "name": "Martin Frei",
                 "nat": "SUI",
                 "team": "SWITZERLAND",
                 "time": "4:40.690",
                 "gap": "+58.710",
-                "points": 5,
+                "points": 18,
                 "bib": null
               },
               {
-                "rank": 78,
-                "name": "Brandon Yrttiaho",
-                "nat": "AUS",
-                "team": "AUSTRALIA",
-                "time": "4:41.080",
-                "gap": "+59.100",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 79,
+                "rank": 58,
                 "name": "Walace Henrique Miranda",
                 "nat": "BRA",
                 "team": "BRAZIL",
                 "time": "4:41.110",
                 "gap": "+59.130",
-                "points": 5,
+                "points": 17,
                 "bib": null
               },
               {
-                "rank": 80,
-                "name": "Riley Suhan",
-                "nat": "CAN",
-                "team": "CANADA",
-                "time": "4:41.340",
-                "gap": "+59.360",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 81,
+                "rank": 59,
                 "name": "Francisco Pardal",
                 "nat": "POR",
                 "team": "PORTUGAL",
                 "time": "4:41.560",
                 "gap": "+59.580",
-                "points": 5,
+                "points": 16,
                 "bib": null
               },
               {
-                "rank": 82,
-                "name": "Ben Power",
-                "nat": "AUS",
-                "team": "AUSTRALIA",
-                "time": "4:42.130",
-                "gap": "+1:00.150",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 83,
-                "name": "Dan Sheridan",
-                "nat": "IRL",
-                "team": "IRELAND",
-                "time": "4:42.620",
-                "gap": "+1:00.640",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 84,
+                "rank": 60,
                 "name": "Robin Wallner",
                 "nat": "SWE",
                 "team": "SWEDEN",
                 "time": "4:42.710",
                 "gap": "+1:00.730",
-                "points": 5,
+                "points": 15,
                 "bib": null
               },
               {
-                "rank": 85,
+                "rank": 61,
                 "name": "Seanan O'Riordan",
                 "nat": "IRL",
                 "team": "IRELAND",
@@ -46139,7 +45899,7 @@
                 "bib": null
               },
               {
-                "rank": 86,
+                "rank": 62,
                 "name": "Edgar Carballo Gonzalez",
                 "nat": "ESP",
                 "team": "SPAIN",
@@ -46149,7 +45909,7 @@
                 "bib": null
               },
               {
-                "rank": 87,
+                "rank": 63,
                 "name": "Mathias Haas",
                 "nat": "AUT",
                 "team": "AUSTRIA",
@@ -46159,67 +45919,7 @@
                 "bib": null
               },
               {
-                "rank": 88,
-                "name": "Tiaan Odendaal",
-                "nat": "RSA",
-                "team": "SOUTH AFRICA",
-                "time": "4:46.030",
-                "gap": "+1:04.050",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 89,
-                "name": "Maxime Chapuis",
-                "nat": "SUI",
-                "team": "SWITZERLAND",
-                "time": "4:47.030",
-                "gap": "+1:05.050",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 90,
-                "name": "Gavin Carroll",
-                "nat": "IRL",
-                "team": "IRELAND",
-                "time": "4:48.610",
-                "gap": "+1:06.630",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 91,
-                "name": "Rudy Cabirou",
-                "nat": "FRA",
-                "team": "FRANCE",
-                "time": "4:49.670",
-                "gap": "+1:07.690",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 92,
-                "name": "Ville Valtteri Ormo",
-                "nat": "FIN",
-                "team": "FINLAND",
-                "time": "4:49.890",
-                "gap": "+1:07.910",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 93,
-                "name": "Reece Potter",
-                "nat": "NZL",
-                "team": "NEW ZEALAND",
-                "time": "4:51.240",
-                "gap": "+1:09.260",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 94,
+                "rank": 64,
                 "name": "Remi Gauvin",
                 "nat": "CAN",
                 "team": "CANADA",
@@ -46229,7 +45929,7 @@
                 "bib": null
               },
               {
-                "rank": 95,
+                "rank": 65,
                 "name": "Markolf Erasmus Berchtold",
                 "nat": "BRA",
                 "team": "BRAZIL",
@@ -46239,47 +45939,7 @@
                 "bib": null
               },
               {
-                "rank": 96,
-                "name": "Freddy Hunziker",
-                "nat": "SUI",
-                "team": "SWITZERLAND",
-                "time": "4:55.450",
-                "gap": "+1:13.470",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 97,
-                "name": "Carlos Castro",
-                "nat": "POR",
-                "team": "PORTUGAL",
-                "time": "4:55.960",
-                "gap": "+1:13.980",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 98,
-                "name": "Nick Bygate",
-                "nat": "NZL",
-                "team": "NEW ZEALAND",
-                "time": "4:56.570",
-                "gap": "+1:14.590",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 99,
-                "name": "Joe Vejvoda",
-                "nat": "AUS",
-                "team": "AUSTRALIA",
-                "time": "4:59.660",
-                "gap": "+1:17.680",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 100,
+                "rank": 66,
                 "name": "Miran Vauh",
                 "nat": "SLO",
                 "team": "SLOVENIA",
@@ -46289,7 +45949,7 @@
                 "bib": null
               },
               {
-                "rank": 101,
+                "rank": 67,
                 "name": "Andrea Mocellin",
                 "nat": "ITA",
                 "team": "ITALY",
@@ -46299,17 +45959,7 @@
                 "bib": null
               },
               {
-                "rank": 102,
-                "name": "Antoine Bagnoud",
-                "nat": "SUI",
-                "team": "SWITZERLAND",
-                "time": "5:02.310",
-                "gap": "+1:20.330",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 103,
+                "rank": 68,
                 "name": "Oscar Härnström",
                 "nat": "SWE",
                 "team": "SWEDEN",
@@ -46319,7 +45969,7 @@
                 "bib": null
               },
               {
-                "rank": 104,
+                "rank": 69,
                 "name": "Marcis Scerbinins",
                 "nat": "LAT",
                 "team": "LATVIA",
@@ -46329,47 +45979,7 @@
                 "bib": null
               },
               {
-                "rank": 105,
-                "name": "Jonas Bernet",
-                "nat": "SUI",
-                "team": "SWITZERLAND",
-                "time": "5:05.780",
-                "gap": "+1:23.800",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 106,
-                "name": "Kyle Sangers",
-                "nat": "CAN",
-                "team": "CANADA",
-                "time": "5:10.840",
-                "gap": "+1:28.860",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 107,
-                "name": "Christian Wright",
-                "nat": "USA",
-                "team": "UNITED STATES",
-                "time": "5:12.120",
-                "gap": "+1:30.140",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 108,
-                "name": "Adi Van der Merwe",
-                "nat": "RSA",
-                "team": "SOUTH AFRICA",
-                "time": "5:12.310",
-                "gap": "+1:30.330",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 109,
+                "rank": 70,
                 "name": "Gregory Callaghan",
                 "nat": "IRL",
                 "team": "IRELAND",
@@ -46379,27 +45989,7 @@
                 "bib": null
               },
               {
-                "rank": 110,
-                "name": "Jan Čepelák",
-                "nat": "CZE",
-                "team": "CZECHIA",
-                "time": "5:12.690",
-                "gap": "+1:30.710",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 111,
-                "name": "Peter Mlinar",
-                "nat": "SLO",
-                "team": "SLOVENIA",
-                "time": "5:12.920",
-                "gap": "+1:30.940",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 112,
+                "rank": 71,
                 "name": "Mitch Ropelato",
                 "nat": "USA",
                 "team": "UNITED STATES",
@@ -46409,7 +45999,7 @@
                 "bib": null
               },
               {
-                "rank": 113,
+                "rank": 72,
                 "name": "Scott Laughland",
                 "nat": "IRL",
                 "team": "IRELAND",
@@ -46419,17 +46009,7 @@
                 "bib": null
               },
               {
-                "rank": 114,
-                "name": "Tim Hedman",
-                "nat": "SWE",
-                "team": "SWEDEN",
-                "time": "5:22.900",
-                "gap": "+1:40.920",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 115,
+                "rank": 73,
                 "name": "Claudio Cozzi",
                 "nat": "ITA",
                 "team": "ITALY",
@@ -46439,17 +46019,7 @@
                 "bib": null
               },
               {
-                "rank": 116,
-                "name": "Philipp Buennemann",
-                "nat": "GER",
-                "team": "GERMANY",
-                "time": "5:25.450",
-                "gap": "+1:43.470",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 117,
+                "rank": 74,
                 "name": "Matej Laktiš",
                 "nat": "SVK",
                 "team": "SLOVAKIA",
@@ -46459,7 +46029,7 @@
                 "bib": null
               },
               {
-                "rank": 118,
+                "rank": 75,
                 "name": "Dominik Gspan",
                 "nat": "SUI",
                 "team": "SWITZERLAND",
@@ -46469,17 +46039,7 @@
                 "bib": null
               },
               {
-                "rank": 119,
-                "name": "Martin Knapec",
-                "nat": "SVK",
-                "team": "SLOVAKIA",
-                "time": "5:30.670",
-                "gap": "+1:48.690",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 120,
+                "rank": 76,
                 "name": "Daniel Pombo",
                 "nat": "POR",
                 "team": "PORTUGAL",
@@ -46489,7 +46049,7 @@
                 "bib": null
               },
               {
-                "rank": 121,
+                "rank": 77,
                 "name": "Martin Mikulenka",
                 "nat": "CZE",
                 "team": "CZECHIA",
@@ -46499,7 +46059,7 @@
                 "bib": null
               },
               {
-                "rank": 122,
+                "rank": 78,
                 "name": "Orlando Sarioglou",
                 "nat": "GRE",
                 "team": "GREECE",
@@ -46509,7 +46069,7 @@
                 "bib": null
               },
               {
-                "rank": 123,
+                "rank": 79,
                 "name": "Matěj Charvát",
                 "nat": "CZE",
                 "team": "CZECHIA",
@@ -46519,7 +46079,7 @@
                 "bib": null
               },
               {
-                "rank": 124,
+                "rank": 80,
                 "name": "Berislav Topol",
                 "nat": "CRO",
                 "team": "CROATIA",
@@ -46529,27 +46089,7 @@
                 "bib": null
               },
               {
-                "rank": 125,
-                "name": "Jordan Hodder",
-                "nat": "CAN",
-                "team": "CANADA",
-                "time": "5:42.190",
-                "gap": "+2:00.210",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 126,
-                "name": "Joonas Savolainen",
-                "nat": "FIN",
-                "team": "FINLAND",
-                "time": "5:44.030",
-                "gap": "+2:02.050",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 127,
+                "rank": 81,
                 "name": "Arnaud Li Hing Fui",
                 "nat": "MRI",
                 "team": "MAURITIUS",
@@ -46559,7 +46099,7 @@
                 "bib": null
               },
               {
-                "rank": 128,
+                "rank": 82,
                 "name": "Matti Lehikoinen",
                 "nat": "FIN",
                 "team": "FINLAND",
@@ -46569,27 +46109,7 @@
                 "bib": null
               },
               {
-                "rank": 129,
-                "name": "Neko Mulally",
-                "nat": "USA",
-                "team": "UNITED STATES",
-                "time": "5:46.340",
-                "gap": "+2:04.360",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 130,
-                "name": "Alasdair Fey",
-                "nat": "RSA",
-                "team": "SOUTH AFRICA",
-                "time": "5:51.050",
-                "gap": "+2:09.070",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 131,
+                "rank": 83,
                 "name": "Martin Hanák",
                 "nat": "CZE",
                 "team": "CZECHIA",
@@ -46599,7 +46119,7 @@
                 "bib": null
               },
               {
-                "rank": 132,
+                "rank": 84,
                 "name": "Valentin Popov",
                 "nat": "RUS",
                 "team": "RUSSIA",
@@ -46609,7 +46129,7 @@
                 "bib": null
               },
               {
-                "rank": 133,
+                "rank": 85,
                 "name": "Kristoffer Haugland",
                 "nat": "NOR",
                 "team": "NORWAY",
@@ -46619,27 +46139,7 @@
                 "bib": null
               },
               {
-                "rank": 134,
-                "name": "Ondřej Štěpánek",
-                "nat": "CZE",
-                "team": "CZECHIA",
-                "time": "6:09.110",
-                "gap": "+2:27.130",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 135,
-                "name": "Christopher Dawson",
-                "nat": "IRL",
-                "team": "IRELAND",
-                "time": "6:15.770",
-                "gap": "+2:33.790",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 136,
+                "rank": 86,
                 "name": "Matthieu Marion",
                 "nat": "MRI",
                 "team": "MAURITIUS",
@@ -46649,7 +46149,7 @@
                 "bib": null
               },
               {
-                "rank": 137,
+                "rank": 87,
                 "name": "Gerard Wolfe",
                 "nat": "IRL",
                 "team": "IRELAND",
@@ -46659,17 +46159,7 @@
                 "bib": null
               },
               {
-                "rank": 138,
-                "name": "Ilya Bogachev",
-                "nat": "RUS",
-                "team": "RUSSIA",
-                "time": "7:02.060",
-                "gap": "+3:20.080",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 139,
+                "rank": 88,
                 "name": "Erik-Lennart Purres",
                 "nat": "EST",
                 "team": "ESTONIA",
@@ -46679,7 +46169,7 @@
                 "bib": null
               },
               {
-                "rank": 140,
+                "rank": 89,
                 "name": "Nikola Klačinski",
                 "nat": "CRO",
                 "team": "CROATIA",
@@ -46689,17 +46179,7 @@
                 "bib": null
               },
               {
-                "rank": 141,
-                "name": "Isak Leivsson",
-                "nat": "NOR",
-                "team": "NORWAY",
-                "time": "7:31.720",
-                "gap": "+3:49.740",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 142,
+                "rank": 90,
                 "name": "Frano Liović",
                 "nat": "CRO",
                 "team": "CROATIA",
@@ -46709,7 +46189,7 @@
                 "bib": null
               },
               {
-                "rank": 143,
+                "rank": 91,
                 "name": "Joshua Bryceland",
                 "nat": "GBR",
                 "team": "GREAT BRITAIN",
@@ -46719,7 +46199,7 @@
                 "bib": null
               },
               {
-                "rank": 144,
+                "rank": 92,
                 "name": "Nikolay Pukhir",
                 "nat": "RUS",
                 "team": "RUSSIA",
@@ -46752,272 +46232,182 @@
               },
               {
                 "rank": 3,
-                "name": "Manon Carpenter",
-                "nat": "GBR",
-                "team": "GREAT BRITAIN",
-                "time": "5:11.545",
-                "gap": "+17.533",
-                "points": 200,
-                "bib": null
-              },
-              {
-                "rank": 4,
                 "name": "Claire Buchar",
                 "nat": "CAN",
                 "team": "CANADA",
                 "time": "5:21.965",
                 "gap": "+27.953",
-                "points": 180,
+                "points": 200,
                 "bib": null
               },
               {
-                "rank": 5,
+                "rank": 4,
                 "name": "Myriam Nicole",
                 "nat": "FRA",
                 "team": "FRANCE",
                 "time": "5:22.306",
                 "gap": "+28.294",
-                "points": 160,
+                "points": 180,
                 "bib": null
               },
               {
-                "rank": 6,
+                "rank": 5,
                 "name": "Sabrina Jonnier",
                 "nat": "FRA",
                 "team": "FRANCE",
                 "time": "5:24.329",
                 "gap": "+30.317",
-                "points": 140,
+                "points": 160,
                 "bib": null
               },
               {
-                "rank": 7,
-                "name": "Agnes Delest",
-                "nat": "FRA",
-                "team": "FRANCE",
-                "time": "5:26.002",
-                "gap": "+31.990",
-                "points": 130,
-                "bib": null
-              },
-              {
-                "rank": 8,
-                "name": "Lauren Rosser",
-                "nat": "CAN",
-                "team": "CANADA",
-                "time": "5:28.793",
-                "gap": "+34.781",
-                "points": 120,
-                "bib": null
-              },
-              {
-                "rank": 9,
+                "rank": 6,
                 "name": "Mio Suemasa",
                 "nat": "JPN",
                 "team": "JAPAN",
                 "time": "5:31.735",
                 "gap": "+37.723",
-                "points": 110,
+                "points": 140,
                 "bib": null
               },
               {
-                "rank": 10,
+                "rank": 7,
                 "name": "Petra Bernhard",
                 "nat": "AUT",
                 "team": "AUSTRIA",
                 "time": "5:32.382",
                 "gap": "+38.370",
-                "points": 100,
+                "points": 130,
                 "bib": null
               },
               {
-                "rank": 11,
-                "name": "Sandra Reynier",
-                "nat": "FRA",
-                "team": "FRANCE",
-                "time": "5:33.488",
-                "gap": "+39.476",
-                "points": 95,
-                "bib": null
-              },
-              {
-                "rank": 12,
+                "rank": 8,
                 "name": "Emilie Siegenthaler",
                 "nat": "SUI",
                 "team": "SWITZERLAND",
                 "time": "5:37.953",
                 "gap": "+43.941",
-                "points": 90,
+                "points": 120,
                 "bib": null
               },
               {
-                "rank": 13,
+                "rank": 9,
                 "name": "Tracy Moseley",
                 "nat": "GBR",
                 "team": "GREAT BRITAIN",
                 "time": "5:38.163",
                 "gap": "+44.151",
-                "points": 85,
+                "points": 110,
                 "bib": null
               },
               {
-                "rank": 14,
+                "rank": 10,
                 "name": "Miriam Ruchti",
                 "nat": "SUI",
                 "team": "SWITZERLAND",
                 "time": "5:43.124",
                 "gap": "+49.112",
-                "points": 80,
+                "points": 100,
                 "bib": null
               },
               {
-                "rank": 15,
+                "rank": 11,
                 "name": "Harriet Rucknagel",
                 "nat": "GER",
                 "team": "GERMANY",
                 "time": "5:58.234",
                 "gap": "+1:04.222",
-                "points": 78,
+                "points": 95,
                 "bib": null
               },
               {
-                "rank": 16,
+                "rank": 12,
                 "name": "Casey Brown",
                 "nat": "CAN",
                 "team": "CANADA",
                 "time": "6:00.217",
                 "gap": "+1:06.205",
-                "points": 76,
+                "points": 90,
                 "bib": null
               },
               {
-                "rank": 17,
+                "rank": 13,
                 "name": "Miranda Miller",
                 "nat": "CAN",
                 "team": "CANADA",
                 "time": "6:03.729",
                 "gap": "+1:09.717",
-                "points": 74,
+                "points": 85,
                 "bib": null
               },
               {
-                "rank": 18,
-                "name": "Sarah Atkin",
-                "nat": "NZL",
-                "team": "NEW ZEALAND",
-                "time": "6:08.912",
-                "gap": "+1:14.900",
-                "points": 72,
-                "bib": null
-              },
-              {
-                "rank": 19,
+                "rank": 14,
                 "name": "Jacqueline Harmony",
                 "nat": "USA",
                 "team": "UNITED STATES",
                 "time": "6:19.434",
                 "gap": "+1:25.422",
-                "points": 70,
+                "points": 80,
                 "bib": null
               },
               {
-                "rank": 20,
+                "rank": 15,
                 "name": "Katherine Short",
                 "nat": "CAN",
                 "team": "CANADA",
                 "time": "6:29.582",
                 "gap": "+1:35.570",
-                "points": 68,
+                "points": 78,
                 "bib": null
               },
               {
-                "rank": 21,
+                "rank": 16,
                 "name": "Elke Rabeder",
                 "nat": "AUT",
                 "team": "AUSTRIA",
                 "time": "6:33.980",
                 "gap": "+1:39.968",
-                "points": 66,
+                "points": 76,
                 "bib": null
               },
               {
-                "rank": 22,
+                "rank": 17,
                 "name": "Fionn Griffiths",
                 "nat": "GBR",
                 "team": "GREAT BRITAIN",
                 "time": "6:42.886",
                 "gap": "+1:48.874",
-                "points": 64,
+                "points": 74,
                 "bib": null
               },
               {
-                "rank": 23,
+                "rank": 18,
                 "name": "Sandra Rübesam",
                 "nat": "GER",
                 "team": "GERMANY",
                 "time": "6:46.448",
                 "gap": "+1:52.436",
-                "points": 62,
+                "points": 72,
                 "bib": null
               },
               {
-                "rank": 24,
-                "name": "Veronique Sandler",
-                "nat": "NZL",
-                "team": "NEW ZEALAND",
-                "time": "6:50.720",
-                "gap": "+1:56.708",
-                "points": 60,
-                "bib": null
-              },
-              {
-                "rank": 25,
-                "name": "Lea Fourton",
-                "nat": "FRA",
-                "team": "FRANCE",
-                "time": "7:03.913",
-                "gap": "+2:09.901",
-                "points": 58,
-                "bib": null
-              },
-              {
-                "rank": 26,
-                "name": "Sophiemarie Bethell",
-                "nat": "NZL",
-                "team": "NEW ZEALAND",
-                "time": "7:11.387",
-                "gap": "+2:17.375",
-                "points": 56,
-                "bib": null
-              },
-              {
-                "rank": 27,
-                "name": "Madeline Taylor",
-                "nat": "NZL",
-                "team": "NEW ZEALAND",
-                "time": "7:40.555",
-                "gap": "+2:46.543",
-                "points": 54,
-                "bib": null
-              },
-              {
-                "rank": 28,
+                "rank": 19,
                 "name": "Amy Laird",
                 "nat": "NZL",
                 "team": "NEW ZEALAND",
                 "time": "9:11.814",
                 "gap": "+4:17.802",
-                "points": 52,
+                "points": 70,
                 "bib": null
               },
               {
-                "rank": 29,
+                "rank": 20,
                 "name": "Céline Gros",
                 "nat": "FRA",
                 "team": "FRANCE",
                 "time": "20:50.247",
                 "gap": "+15:56.235",
-                "points": 50,
+                "points": 68,
                 "bib": null
               }
             ]
@@ -59882,656 +59272,446 @@
               },
               {
                 "rank": 17,
-                "name": "Loïc Bruni",
-                "nat": "FRA",
-                "team": "LAPIERRE INTERNATIONAL",
-                "time": "3:29.130",
-                "gap": "+7.340",
-                "points": 74,
-                "bib": null
-              },
-              {
-                "rank": 18,
                 "name": "Johannes Fischbach",
                 "nat": "GER",
                 "team": "GHOST FACTORY RACING TEAM",
                 "time": "3:29.220",
                 "gap": "+7.430",
-                "points": 72,
+                "points": 74,
                 "bib": null
               },
               {
-                "rank": 19,
+                "rank": 18,
                 "name": "Mitchell Delfs",
                 "nat": "AUS",
                 "team": "KONA",
                 "time": "3:29.770",
                 "gap": "+7.980",
-                "points": 70,
+                "points": 72,
                 "bib": null
               },
               {
-                "rank": 19,
+                "rank": 18,
                 "name": "Andrew Neethling",
                 "nat": "RSA",
                 "team": "GIANT FACTORY OFF-ROAD TEAM",
                 "time": "3:29.770",
                 "gap": "+7.980",
-                "points": 70,
+                "points": 72,
                 "bib": null
               },
               {
-                "rank": 21,
+                "rank": 20,
                 "name": "Joshua Button",
                 "nat": "AUS",
                 "team": "SC-INTENSE",
                 "time": "3:29.980",
                 "gap": "+8.190",
-                "points": 66,
+                "points": 68,
                 "bib": null
               },
               {
-                "rank": 22,
+                "rank": 21,
                 "name": "Justin Leov",
                 "nat": "NZL",
                 "team": "TREK WORLD RACING",
                 "time": "3:30.320",
                 "gap": "+8.530",
-                "points": 64,
+                "points": 66,
                 "bib": null
               },
               {
-                "rank": 23,
+                "rank": 22,
                 "name": "Luke Strobel",
                 "nat": "USA",
                 "team": null,
                 "time": "3:30.370",
                 "gap": "+8.580",
-                "points": 62,
+                "points": 64,
                 "bib": null
               },
               {
-                "rank": 24,
+                "rank": 23,
                 "name": "Boris Tetzlaff",
                 "nat": "AUT",
                 "team": "ALPINE COMMENCAL AUSTRIA",
                 "time": "3:30.670",
                 "gap": "+8.880",
-                "points": 60,
+                "points": 62,
                 "bib": null
               },
               {
-                "rank": 25,
+                "rank": 24,
                 "name": "Matthew Simmonds",
                 "nat": "GBR",
                 "team": "CHAIN REACTION CYCLES.COM / NUKEPROOF",
                 "time": "3:30.690",
                 "gap": "+8.900",
-                "points": 58,
+                "points": 60,
                 "bib": null
               },
               {
-                "rank": 26,
+                "rank": 25,
                 "name": "Lorenzo Suding",
                 "nat": "ITA",
                 "team": "PILA-BLACK ARROWS-MTB HERIN SCHOOL ASD",
                 "time": "3:30.700",
                 "gap": "+8.910",
-                "points": 56,
+                "points": 58,
                 "bib": null
               },
               {
-                "rank": 27,
+                "rank": 26,
                 "name": "George Brannigan",
                 "nat": "NZL",
                 "team": "DEVINCI GLOBAL RACING",
                 "time": "3:30.850",
                 "gap": "+9.060",
-                "points": 54,
+                "points": 56,
                 "bib": null
               },
               {
-                "rank": 28,
+                "rank": 27,
                 "name": "Neko Mulally",
                 "nat": "USA",
                 "team": "TREK WORLD RACING",
                 "time": "3:31.500",
                 "gap": "+9.710",
-                "points": 52,
+                "points": 54,
                 "bib": null
               },
               {
-                "rank": 29,
+                "rank": 28,
                 "name": "Lutz Weber",
                 "nat": "SUI",
                 "team": null,
                 "time": "3:31.640",
                 "gap": "+9.850",
-                "points": 50,
+                "points": 52,
                 "bib": null
               },
               {
-                "rank": 30,
+                "rank": 29,
                 "name": "Aurélien Giordanengo",
                 "nat": "FRA",
                 "team": "TOPCYCLE BY TREK",
                 "time": "3:31.850",
                 "gap": "+10.060",
-                "points": 48,
+                "points": 50,
                 "bib": null
               },
               {
-                "rank": 31,
+                "rank": 30,
                 "name": "Robin Wallner",
                 "nat": "SWE",
                 "team": "TEAM ARE BIKEPARK BY W-RACING",
                 "time": "3:32.030",
                 "gap": "+10.240",
-                "points": 46,
+                "points": 48,
                 "bib": null
               },
               {
-                "rank": 32,
+                "rank": 31,
                 "name": "Mitch Ropelato",
                 "nat": "USA",
                 "team": "MONSTER ENERGY-SPECIALIZED",
                 "time": "3:32.120",
                 "gap": "+10.330",
-                "points": 44,
+                "points": 46,
                 "bib": null
               },
               {
-                "rank": 33,
-                "name": "Richard Rude Jr",
-                "nat": "USA",
-                "team": "YETI FOX SHOX FACTORY RACE TEAM",
-                "time": "3:32.260",
-                "gap": "+10.470",
-                "points": 42,
-                "bib": null
-              },
-              {
-                "rank": 34,
+                "rank": 32,
                 "name": "Jared Graves",
                 "nat": "AUS",
                 "team": "YETI FOX SHOX FACTORY RACE TEAM",
                 "time": "3:32.410",
                 "gap": "+10.620",
-                "points": 41,
+                "points": 44,
                 "bib": null
               },
               {
-                "rank": 35,
+                "rank": 33,
                 "name": "Logan Binggeli",
                 "nat": "USA",
                 "team": null,
                 "time": "3:32.870",
                 "gap": "+11.080",
-                "points": 40,
+                "points": 42,
                 "bib": null
               },
               {
-                "rank": 36,
+                "rank": 34,
                 "name": "Joseph Smith",
                 "nat": "GBR",
                 "team": "CHAIN REACTION CYCLES.COM / NUKEPROOF",
                 "time": "3:32.880",
                 "gap": "+11.090",
-                "points": 39,
+                "points": 41,
                 "bib": null
               },
               {
-                "rank": 37,
+                "rank": 35,
                 "name": "Mickael Pascal",
                 "nat": "FRA",
                 "team": "CK RACING SANTACRUZ",
                 "time": "3:33.710",
                 "gap": "+11.920",
-                "points": 38,
+                "points": 40,
                 "bib": null
               },
               {
-                "rank": 38,
+                "rank": 36,
                 "name": "Steve Peat",
                 "nat": "GBR",
                 "team": "SANTA CRUZ SYNDICATE",
                 "time": "3:33.760",
                 "gap": "+11.970",
-                "points": 37,
+                "points": 39,
                 "bib": null
               },
               {
-                "rank": 39,
+                "rank": 37,
                 "name": "Lars Peyer",
                 "nat": "SUI",
                 "team": "SC-INTENSE",
                 "time": "3:33.810",
                 "gap": "+12.020",
-                "points": 36,
+                "points": 38,
                 "bib": null
               },
               {
-                "rank": 40,
+                "rank": 38,
                 "name": "Pierre Charles Georges",
                 "nat": "FRA",
                 "team": "TEAM LAC BLANC / SOLID / BATIBOIS ALSACE",
                 "time": "3:34.030",
                 "gap": "+12.240",
-                "points": 35,
+                "points": 37,
                 "bib": null
               },
               {
-                "rank": 41,
-                "name": "Connor Fearon",
-                "nat": "AUS",
-                "team": "KONA",
-                "time": "3:34.080",
-                "gap": "+12.290",
-                "points": 34,
-                "bib": null
-              },
-              {
-                "rank": 42,
+                "rank": 39,
                 "name": "Isak Leivsson",
                 "nat": "NOR",
                 "team": null,
                 "time": "3:34.350",
                 "gap": "+12.560",
-                "points": 33,
+                "points": 36,
                 "bib": null
               },
               {
-                "rank": 43,
+                "rank": 40,
                 "name": "Benny Strasser",
                 "nat": "GER",
                 "team": null,
                 "time": "3:34.430",
                 "gap": "+12.640",
-                "points": 32,
+                "points": 35,
                 "bib": null
               },
               {
-                "rank": 44,
+                "rank": 41,
                 "name": "Slawomir Łukasik",
                 "nat": "POL",
                 "team": null,
                 "time": "3:34.480",
                 "gap": "+12.690",
-                "points": 31,
+                "points": 34,
                 "bib": null
               },
               {
-                "rank": 45,
+                "rank": 42,
                 "name": "Johann Potgieter",
                 "nat": "RSA",
                 "team": null,
                 "time": "3:34.550",
                 "gap": "+12.760",
-                "points": 30,
+                "points": 33,
                 "bib": null
               },
               {
-                "rank": 46,
+                "rank": 43,
                 "name": "Matthew Beer",
                 "nat": "CAN",
                 "team": null,
                 "time": "3:34.610",
                 "gap": "+12.820",
-                "points": 29,
+                "points": 32,
                 "bib": null
               },
               {
-                "rank": 47,
+                "rank": 44,
                 "name": "Filip Polc",
                 "nat": "SVK",
                 "team": null,
                 "time": "3:34.920",
                 "gap": "+13.130",
-                "points": 28,
+                "points": 31,
                 "bib": null
               },
               {
-                "rank": 48,
-                "name": "Noel Niederberger",
-                "nat": "SUI",
-                "team": "SCOTT11",
-                "time": "3:35.160",
-                "gap": "+13.370",
-                "points": 27,
-                "bib": null
-              },
-              {
-                "rank": 49,
+                "rank": 45,
                 "name": "Francisco Pardal",
                 "nat": "POR",
                 "team": null,
                 "time": "3:35.240",
                 "gap": "+13.450",
-                "points": 26,
+                "points": 30,
                 "bib": null
               },
               {
-                "rank": 50,
+                "rank": 46,
                 "name": "Ben Reid",
                 "nat": "IRL",
                 "team": "DIRT NORCO RACE TEAM",
                 "time": "3:36.100",
                 "gap": "+14.310",
-                "points": 25,
+                "points": 29,
                 "bib": null
               },
               {
-                "rank": 51,
-                "name": "Jack Moir",
-                "nat": "AUS",
-                "team": null,
-                "time": "3:36.970",
-                "gap": "+15.180",
-                "points": 24,
-                "bib": null
-              },
-              {
-                "rank": 52,
-                "name": "Fraser Mcglone",
-                "nat": "GBR",
-                "team": null,
-                "time": "3:36.990",
-                "gap": "+15.200",
-                "points": 23,
-                "bib": null
-              },
-              {
-                "rank": 53,
-                "name": "Guillaume Cauvin",
-                "nat": "FRA",
-                "team": "HUTCHINSON UNITED RIDE",
-                "time": "3:37.190",
-                "gap": "+15.400",
-                "points": 22,
-                "bib": null
-              },
-              {
-                "rank": 54,
+                "rank": 47,
                 "name": "Andreas Sieber",
                 "nat": "GER",
                 "team": null,
                 "time": "3:37.310",
                 "gap": "+15.520",
-                "points": 21,
+                "points": 28,
                 "bib": null
               },
               {
-                "rank": 55,
+                "rank": 48,
                 "name": "Kyle Sangers",
                 "nat": "CAN",
                 "team": null,
                 "time": "3:37.510",
                 "gap": "+15.720",
-                "points": 20,
+                "points": 27,
                 "bib": null
               },
               {
-                "rank": 56,
+                "rank": 49,
                 "name": "Niklas Wallner",
                 "nat": "SWE",
                 "team": "TEAM ARE BIKEPARK BY W-RACING",
                 "time": "3:37.720",
                 "gap": "+15.930",
-                "points": 19,
+                "points": 26,
                 "bib": null
               },
               {
-                "rank": 57,
+                "rank": 50,
                 "name": "Bernat Guardia Pascual",
                 "nat": "ESP",
                 "team": null,
                 "time": "3:38.470",
                 "gap": "+16.680",
-                "points": 18,
+                "points": 25,
                 "bib": null
               },
               {
-                "rank": 58,
-                "name": "Philip Atwill",
-                "nat": "GBR",
-                "team": "MADISON SARACEN DOWNHILL TEAM",
-                "time": "3:38.590",
-                "gap": "+16.800",
-                "points": 17,
-                "bib": null
-              },
-              {
-                "rank": 59,
+                "rank": 51,
                 "name": "Nick Beer",
                 "nat": "SUI",
                 "team": "DEVINCI GLOBAL RACING",
                 "time": "3:38.790",
                 "gap": "+17.000",
-                "points": 16,
+                "points": 24,
                 "bib": null
               },
               {
-                "rank": 60,
+                "rank": 52,
                 "name": "Oscar Härnström",
                 "nat": "SWE",
                 "team": "PILA-BLACK ARROWS-MTB HERIN SCHOOL ASD",
                 "time": "3:38.880",
                 "gap": "+17.090",
-                "points": 15,
+                "points": 23,
                 "bib": null
               },
               {
-                "rank": 61,
+                "rank": 53,
                 "name": "Fabian Fader",
                 "nat": "GER",
                 "team": null,
                 "time": "3:39.030",
                 "gap": "+17.240",
-                "points": 5,
+                "points": 22,
                 "bib": null
               },
               {
-                "rank": 62,
-                "name": "Felix Klee",
-                "nat": "SUI",
-                "team": null,
-                "time": "3:39.270",
-                "gap": "+17.480",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 63,
+                "rank": 54,
                 "name": "Felix Wunderlich",
                 "nat": "GER",
                 "team": null,
                 "time": "3:39.900",
                 "gap": "+18.110",
-                "points": 5,
+                "points": 21,
                 "bib": null
               },
               {
-                "rank": 64,
-                "name": "Austin Warren",
-                "nat": "USA",
-                "team": null,
-                "time": "3:39.960",
-                "gap": "+18.170",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 65,
-                "name": "Pierrick Lannes",
-                "nat": "FRA",
-                "team": "AIX VTT THRIFTY",
-                "time": "3:40.430",
-                "gap": "+18.640",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 66,
+                "rank": 55,
                 "name": "Ewan Doherty",
                 "nat": "IRL",
                 "team": null,
                 "time": "3:40.430",
                 "gap": "+18.640",
-                "points": 5,
+                "points": 20,
                 "bib": null
               },
               {
-                "rank": 67,
-                "name": "Dean Lucas",
-                "nat": "AUS",
-                "team": null,
-                "time": "3:40.710",
-                "gap": "+18.920",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 68,
-                "name": "Michael Jones",
-                "nat": "GBR",
-                "team": null,
-                "time": "3:40.810",
-                "gap": "+19.020",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 69,
+                "rank": 56,
                 "name": "Žiga Pandur",
                 "nat": "SLO",
                 "team": null,
                 "time": "3:40.810",
                 "gap": "+19.020",
-                "points": 5,
+                "points": 19,
                 "bib": null
               },
               {
-                "rank": 70,
-                "name": "Francesco Colombo",
-                "nat": "ITA",
-                "team": "TEAM AXO/PRO-GEST",
-                "time": "3:40.820",
-                "gap": "+19.030",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 71,
+                "rank": 57,
                 "name": "Nejc Rutar",
                 "nat": "SLO",
                 "team": null,
                 "time": "3:40.860",
                 "gap": "+19.070",
-                "points": 5,
+                "points": 18,
                 "bib": null
               },
               {
-                "rank": 72,
+                "rank": 58,
                 "name": "Lukáš Šplíchal",
                 "nat": "CZE",
                 "team": null,
                 "time": "3:40.880",
                 "gap": "+19.090",
-                "points": 5,
+                "points": 17,
                 "bib": null
               },
               {
-                "rank": 73,
-                "name": "Jacques Bouvet",
-                "nat": "GER",
-                "team": null,
-                "time": "3:41.560",
-                "gap": "+19.770",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 74,
-                "name": "Rudy Cabirou",
-                "nat": "FRA",
-                "team": null,
-                "time": "3:41.570",
-                "gap": "+19.780",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 75,
-                "name": "Maxime Chapuis",
-                "nat": "SUI",
-                "team": null,
-                "time": "3:41.790",
-                "gap": "+20.000",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 76,
+                "rank": 59,
                 "name": "Attila Liszi",
                 "nat": "HUN",
                 "team": null,
                 "time": "3:41.840",
                 "gap": "+20.050",
-                "points": 5,
+                "points": 16,
                 "bib": null
               },
               {
-                "rank": 77,
-                "name": "Reece Potter",
-                "nat": "NZL",
-                "team": null,
-                "time": "3:42.440",
-                "gap": "+20.650",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 78,
-                "name": "Kevin Littlefield",
-                "nat": "USA",
-                "team": null,
-                "time": "3:42.500",
-                "gap": "+20.710",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 79,
-                "name": "David Trummer",
-                "nat": "AUT",
-                "team": null,
-                "time": "3:42.590",
-                "gap": "+20.800",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 80,
+                "rank": 60,
                 "name": "Carlo Gambirasio",
                 "nat": "ITA",
                 "team": "TORPADO SURFING SHOP",
                 "time": "3:42.730",
                 "gap": "+20.940",
-                "points": 5,
+                "points": 15,
                 "bib": null
               },
               {
-                "rank": 81,
-                "name": "Joe Vejvoda",
-                "nat": "AUS",
-                "team": null,
-                "time": "3:43.120",
-                "gap": "+21.330",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 82,
+                "rank": 61,
                 "name": "Eliot Jackson",
                 "nat": "USA",
                 "team": "YETI FOX SHOX FACTORY RACE TEAM",
@@ -60541,27 +59721,7 @@
                 "bib": null
               },
               {
-                "rank": 83,
-                "name": "Joseph Connell",
-                "nat": "GBR",
-                "team": null,
-                "time": "3:43.940",
-                "gap": "+22.150",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 84,
-                "name": "Anders Sahlén",
-                "nat": "SWE",
-                "team": null,
-                "time": "3:44.210",
-                "gap": "+22.420",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 85,
+                "rank": 62,
                 "name": "Matti Lehikoinen",
                 "nat": "FIN",
                 "team": "CHAIN REACTION CYCLES.COM / NUKEPROOF",
@@ -60571,7 +59731,7 @@
                 "bib": null
               },
               {
-                "rank": 86,
+                "rank": 63,
                 "name": "Ivan Oulego Moreno",
                 "nat": "ESP",
                 "team": null,
@@ -60581,7 +59741,7 @@
                 "bib": null
               },
               {
-                "rank": 87,
+                "rank": 64,
                 "name": "Arkadiusz Perin",
                 "nat": "POL",
                 "team": null,
@@ -60591,37 +59751,7 @@
                 "bib": null
               },
               {
-                "rank": 88,
-                "name": "Jakob Thunell",
-                "nat": "SWE",
-                "team": "TEAM ARE BIKEPARK BY W-RACING",
-                "time": "3:45.080",
-                "gap": "+23.290",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 89,
-                "name": "Forrest Riesco",
-                "nat": "CAN",
-                "team": null,
-                "time": "3:45.130",
-                "gap": "+23.340",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 90,
-                "name": "Tiaan Odendaal",
-                "nat": "RSA",
-                "team": null,
-                "time": "3:45.220",
-                "gap": "+23.430",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 91,
+                "rank": 65,
                 "name": "Duncan Riffle",
                 "nat": "USA",
                 "team": "DIRT NORCO RACE TEAM",
@@ -60631,7 +59761,7 @@
                 "bib": null
               },
               {
-                "rank": 92,
+                "rank": 66,
                 "name": "Rostislav Štencel",
                 "nat": "CZE",
                 "team": null,
@@ -60641,7 +59771,7 @@
                 "bib": null
               },
               {
-                "rank": 93,
+                "rank": 67,
                 "name": "Andréa Gamenara",
                 "nat": "ITA",
                 "team": null,
@@ -60651,17 +59781,7 @@
                 "bib": null
               },
               {
-                "rank": 94,
-                "name": "Jan Uruba",
-                "nat": "CZE",
-                "team": null,
-                "time": "3:45.720",
-                "gap": "+23.930",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 95,
+                "rank": 68,
                 "name": "Mathias Haas",
                 "nat": "AUT",
                 "team": "ALPINE COMMENCAL AUSTRIA",
@@ -60671,7 +59791,7 @@
                 "bib": null
               },
               {
-                "rank": 96,
+                "rank": 69,
                 "name": "Gregory Callaghan",
                 "nat": "IRL",
                 "team": null,
@@ -60681,27 +59801,7 @@
                 "bib": null
               },
               {
-                "rank": 97,
-                "name": "Adi Van der Merwe",
-                "nat": "RSA",
-                "team": null,
-                "time": "3:46.390",
-                "gap": "+24.600",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 98,
-                "name": "Carlo Caire",
-                "nat": "ITA",
-                "team": "ARGENTINA BIKE GRAVITY TEAM",
-                "time": "3:46.600",
-                "gap": "+24.810",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 99,
+                "rank": 70,
                 "name": "Kazuki Shimizu",
                 "nat": "JPN",
                 "team": null,
@@ -60711,27 +59811,7 @@
                 "bib": null
               },
               {
-                "rank": 100,
-                "name": "Hugo Langevin",
-                "nat": "CAN",
-                "team": null,
-                "time": "3:46.770",
-                "gap": "+24.980",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 101,
-                "name": "Thomas Crimmins",
-                "nat": "AUS",
-                "team": null,
-                "time": "3:46.790",
-                "gap": "+25.000",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 102,
+                "rank": 71,
                 "name": "Emanuel Pombo",
                 "nat": "POR",
                 "team": null,
@@ -60741,27 +59821,7 @@
                 "bib": null
               },
               {
-                "rank": 103,
-                "name": "Alexandre Fayolle",
-                "nat": "FRA",
-                "team": null,
-                "time": "3:47.340",
-                "gap": "+25.550",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 104,
-                "name": "Kevin Berginc",
-                "nat": "SLO",
-                "team": null,
-                "time": "3:47.490",
-                "gap": "+25.700",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 105,
+                "rank": 72,
                 "name": "Pietro Caire",
                 "nat": "ITA",
                 "team": "ARGENTINA BIKE GRAVITY TEAM",
@@ -60771,7 +59831,7 @@
                 "bib": null
               },
               {
-                "rank": 106,
+                "rank": 73,
                 "name": "Ján Javorník",
                 "nat": "SVK",
                 "team": null,
@@ -60781,7 +59841,7 @@
                 "bib": null
               },
               {
-                "rank": 107,
+                "rank": 74,
                 "name": "Alvaro Hidalgo Vásquez",
                 "nat": "CRC",
                 "team": null,
@@ -60791,27 +59851,7 @@
                 "bib": null
               },
               {
-                "rank": 108,
-                "name": "Louis Hamilton",
-                "nat": "NZL",
-                "team": null,
-                "time": "3:48.200",
-                "gap": "+26.410",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 109,
-                "name": "Leo Sandler",
-                "nat": "NZL",
-                "team": null,
-                "time": "3:48.500",
-                "gap": "+26.710",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 110,
+                "rank": 75,
                 "name": "Joshua Bryceland",
                 "nat": "GBR",
                 "team": "SANTA CRUZ SYNDICATE",
@@ -60821,7 +59861,7 @@
                 "bib": null
               },
               {
-                "rank": 111,
+                "rank": 76,
                 "name": "Lukas Učeň",
                 "nat": "SVK",
                 "team": null,
@@ -60831,17 +59871,7 @@
                 "bib": null
               },
               {
-                "rank": 112,
-                "name": "Melvin Pons",
-                "nat": "FRA",
-                "team": null,
-                "time": "3:48.990",
-                "gap": "+27.200",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 113,
+                "rank": 77,
                 "name": "Tomas Liska",
                 "nat": "SVK",
                 "team": null,
@@ -60851,7 +59881,7 @@
                 "bib": null
               },
               {
-                "rank": 114,
+                "rank": 78,
                 "name": "Matej Laktiš",
                 "nat": "SVK",
                 "team": null,
@@ -60861,7 +59891,7 @@
                 "bib": null
               },
               {
-                "rank": 115,
+                "rank": 79,
                 "name": "Remi Gauvin",
                 "nat": "CAN",
                 "team": null,
@@ -60871,7 +59901,7 @@
                 "bib": null
               },
               {
-                "rank": 116,
+                "rank": 80,
                 "name": "Pavel Čep",
                 "nat": "CZE",
                 "team": null,
@@ -60881,37 +59911,7 @@
                 "bib": null
               },
               {
-                "rank": 117,
-                "name": "Luke Ellison",
-                "nat": "AUS",
-                "team": null,
-                "time": "3:49.820",
-                "gap": "+28.030",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 118,
-                "name": "Jan Čepelák",
-                "nat": "CZE",
-                "team": null,
-                "time": "3:49.940",
-                "gap": "+28.150",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 119,
-                "name": "Stephen Mccormack",
-                "nat": "IRL",
-                "team": null,
-                "time": "3:49.990",
-                "gap": "+28.200",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 120,
+                "rank": 81,
                 "name": "Edgar Carballo Gonzalez",
                 "nat": "ESP",
                 "team": null,
@@ -60921,27 +59921,7 @@
                 "bib": null
               },
               {
-                "rank": 121,
-                "name": "Siegfried Zellner",
-                "nat": "GER",
-                "team": null,
-                "time": "3:50.580",
-                "gap": "+28.790",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 122,
-                "name": "Rastislav Baránek",
-                "nat": "SVK",
-                "team": null,
-                "time": "3:50.630",
-                "gap": "+28.840",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 123,
+                "rank": 82,
                 "name": "Marco Milivinti",
                 "nat": "ITA",
                 "team": "TORPADO SURFING SHOP",
@@ -60951,47 +59931,7 @@
                 "bib": null
               },
               {
-                "rank": 124,
-                "name": "Mark Wallace",
-                "nat": "CAN",
-                "team": null,
-                "time": "3:51.130",
-                "gap": "+29.340",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 125,
-                "name": "Lawrence Cawte",
-                "nat": "NZL",
-                "team": null,
-                "time": "3:51.630",
-                "gap": "+29.840",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 126,
-                "name": "Vít Kucián",
-                "nat": "CZE",
-                "team": null,
-                "time": "3:51.900",
-                "gap": "+30.110",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 127,
-                "name": "Austin Hackett-Klaube",
-                "nat": "USA",
-                "team": null,
-                "time": "3:52.130",
-                "gap": "+30.340",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 128,
+                "rank": 83,
                 "name": "Aaron Gwin",
                 "nat": "USA",
                 "team": "TREK WORLD RACING",
@@ -61001,7 +59941,7 @@
                 "bib": null
               },
               {
-                "rank": 129,
+                "rank": 84,
                 "name": "Lars Vatnebryn Sandviken",
                 "nat": "NOR",
                 "team": null,
@@ -61011,7 +59951,7 @@
                 "bib": null
               },
               {
-                "rank": 130,
+                "rank": 85,
                 "name": "Manuel Gruber",
                 "nat": "AUT",
                 "team": "ALPINE COMMENCAL AUSTRIA",
@@ -61021,17 +59961,7 @@
                 "bib": null
               },
               {
-                "rank": 131,
-                "name": "Javier Suarez Santana",
-                "nat": "ESP",
-                "team": null,
-                "time": "3:53.260",
-                "gap": "+31.470",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 132,
+                "rank": 86,
                 "name": "Martin Messavilla",
                 "nat": "ITA",
                 "team": null,
@@ -61041,7 +59971,7 @@
                 "bib": null
               },
               {
-                "rank": 133,
+                "rank": 87,
                 "name": "Markus Planitzer",
                 "nat": "AUT",
                 "team": null,
@@ -61051,27 +59981,7 @@
                 "bib": null
               },
               {
-                "rank": 134,
-                "name": "Cameron Cornforth",
-                "nat": "IRL",
-                "team": null,
-                "time": "3:54.590",
-                "gap": "+32.800",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 135,
-                "name": "Cody Kelley",
-                "nat": "USA",
-                "team": "MONSTER ENERGY-SPECIALIZED",
-                "time": "3:54.670",
-                "gap": "+32.880",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 136,
+                "rank": 88,
                 "name": "Claudio Caluori",
                 "nat": "SUI",
                 "team": null,
@@ -61081,17 +59991,7 @@
                 "bib": null
               },
               {
-                "rank": 137,
-                "name": "Tilen Leban",
-                "nat": "SLO",
-                "team": null,
-                "time": "3:55.670",
-                "gap": "+33.880",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 138,
+                "rank": 89,
                 "name": "Petr Třešňák",
                 "nat": "CZE",
                 "team": null,
@@ -61101,7 +60001,7 @@
                 "bib": null
               },
               {
-                "rank": 139,
+                "rank": 90,
                 "name": "Petrik Jurs",
                 "nat": "EST",
                 "team": null,
@@ -61111,7 +60011,7 @@
                 "bib": null
               },
               {
-                "rank": 140,
+                "rank": 91,
                 "name": "Valentin Popov",
                 "nat": "RUS",
                 "team": null,
@@ -61121,7 +60021,7 @@
                 "bib": null
               },
               {
-                "rank": 141,
+                "rank": 92,
                 "name": "Orlando Sarioglou",
                 "nat": "GRE",
                 "team": null,
@@ -61131,27 +60031,7 @@
                 "bib": null
               },
               {
-                "rank": 142,
-                "name": "Anže Žabjek",
-                "nat": "SLO",
-                "team": null,
-                "time": "3:58.000",
-                "gap": "+36.210",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 143,
-                "name": "Joachim Finne Schjott",
-                "nat": "NOR",
-                "team": null,
-                "time": "3:58.430",
-                "gap": "+36.640",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 144,
+                "rank": 93,
                 "name": "Felipe Saenz Anabalon",
                 "nat": "CHI",
                 "team": null,
@@ -61161,27 +60041,7 @@
                 "bib": null
               },
               {
-                "rank": 145,
-                "name": "Jonas Bernet",
-                "nat": "SUI",
-                "team": null,
-                "time": "3:58.500",
-                "gap": "+36.710",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 146,
-                "name": "Yehor Pryimachek",
-                "nat": "UKR",
-                "team": null,
-                "time": "3:59.220",
-                "gap": "+37.430",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 147,
+                "rank": 94,
                 "name": "Mario Reinbacher",
                 "nat": "AUT",
                 "team": null,
@@ -61191,47 +60051,7 @@
                 "bib": null
               },
               {
-                "rank": 148,
-                "name": "Jan Cimperman",
-                "nat": "SLO",
-                "team": null,
-                "time": "3:59.530",
-                "gap": "+37.740",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 149,
-                "name": "Ville Valtteri Ormo",
-                "nat": "FIN",
-                "team": null,
-                "time": "4:00.040",
-                "gap": "+38.250",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 150,
-                "name": "Alexander Kurz",
-                "nat": "AUT",
-                "team": null,
-                "time": "4:00.870",
-                "gap": "+39.080",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 151,
-                "name": "Dan Sheridan",
-                "nat": "IRL",
-                "team": null,
-                "time": "4:01.250",
-                "gap": "+39.460",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 152,
+                "rank": 95,
                 "name": "Miran Vauh",
                 "nat": "SLO",
                 "team": null,
@@ -61241,57 +60061,7 @@
                 "bib": null
               },
               {
-                "rank": 153,
-                "name": "Samuel Bull",
-                "nat": "RSA",
-                "team": null,
-                "time": "4:01.490",
-                "gap": "+39.700",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 154,
-                "name": "Máté Ettinghausen",
-                "nat": "HUN",
-                "team": null,
-                "time": "4:01.570",
-                "gap": "+39.780",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 155,
-                "name": "Dan Mccombie",
-                "nat": "NZL",
-                "team": null,
-                "time": "4:01.720",
-                "gap": "+39.930",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 156,
-                "name": "Gábor Palotai",
-                "nat": "HUN",
-                "team": null,
-                "time": "4:02.050",
-                "gap": "+40.260",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 157,
-                "name": "Cole Picchiottino",
-                "nat": "USA",
-                "team": null,
-                "time": "4:02.150",
-                "gap": "+40.360",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 158,
+                "rank": 96,
                 "name": "Vladimir Puliaevskii",
                 "nat": "RUS",
                 "team": null,
@@ -61301,7 +60071,7 @@
                 "bib": null
               },
               {
-                "rank": 159,
+                "rank": 97,
                 "name": "Oleksiy Priymachek",
                 "nat": "UKR",
                 "team": null,
@@ -61311,27 +60081,7 @@
                 "bib": null
               },
               {
-                "rank": 160,
-                "name": "Felix Racaud",
-                "nat": "FRA",
-                "team": null,
-                "time": "4:04.170",
-                "gap": "+42.380",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 161,
-                "name": "David Mcmillan",
-                "nat": "AUS",
-                "team": null,
-                "time": "4:04.200",
-                "gap": "+42.410",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 162,
+                "rank": 98,
                 "name": "Bernardo Neves Cruz",
                 "nat": "BRA",
                 "team": null,
@@ -61341,7 +60091,7 @@
                 "bib": null
               },
               {
-                "rank": 163,
+                "rank": 99,
                 "name": "Miklós Tamás Kántor",
                 "nat": "HUN",
                 "team": null,
@@ -61351,47 +60101,7 @@
                 "bib": null
               },
               {
-                "rank": 164,
-                "name": "Jure Žabjek",
-                "nat": "SLO",
-                "team": null,
-                "time": "4:08.050",
-                "gap": "+46.260",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 165,
-                "name": "Philippe Ricard",
-                "nat": "CAN",
-                "team": null,
-                "time": "4:08.260",
-                "gap": "+46.470",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 166,
-                "name": "Johannes Von Klebelsberg",
-                "nat": "ITA",
-                "team": null,
-                "time": "4:09.050",
-                "gap": "+47.260",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 167,
-                "name": "Jakub Pekař",
-                "nat": "CZE",
-                "team": null,
-                "time": "4:09.390",
-                "gap": "+47.600",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 168,
+                "rank": 100,
                 "name": "Adam Vágner",
                 "nat": "CZE",
                 "team": null,
@@ -61401,7 +60111,7 @@
                 "bib": null
               },
               {
-                "rank": 169,
+                "rank": 101,
                 "name": "Berislav Topol",
                 "nat": "CRO",
                 "team": null,
@@ -61411,7 +60121,7 @@
                 "bib": null
               },
               {
-                "rank": 170,
+                "rank": 102,
                 "name": "Marko Šišović",
                 "nat": "CRO",
                 "team": null,
@@ -61421,7 +60131,7 @@
                 "bib": null
               },
               {
-                "rank": 171,
+                "rank": 103,
                 "name": "Marios Papasimakopoulos",
                 "nat": "GRE",
                 "team": null,
@@ -61431,17 +60141,7 @@
                 "bib": null
               },
               {
-                "rank": 172,
-                "name": "Stefan Strohmayer",
-                "nat": "AUT",
-                "team": null,
-                "time": "4:17.190",
-                "gap": "+55.400",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 173,
+                "rank": 104,
                 "name": "Viktor Usachev",
                 "nat": "RUS",
                 "team": null,
@@ -61451,7 +60151,7 @@
                 "bib": null
               },
               {
-                "rank": 174,
+                "rank": 105,
                 "name": "Péter Keresztes",
                 "nat": "HUN",
                 "team": null,
@@ -61461,7 +60161,7 @@
                 "bib": null
               },
               {
-                "rank": 175,
+                "rank": 106,
                 "name": "Thibaut Ruffin",
                 "nat": "FRA",
                 "team": "COMMENCAL / RIDING ADDICTION",
@@ -61471,17 +60171,7 @@
                 "bib": null
               },
               {
-                "rank": 176,
-                "name": "Gianluca Vernassa",
-                "nat": "ITA",
-                "team": "DEVINCI GLOBAL RACING",
-                "time": "4:28.620",
-                "gap": "+1:06.830",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 177,
+                "rank": 107,
                 "name": "Erik-Lennart Purres",
                 "nat": "EST",
                 "team": null,
@@ -61491,17 +60181,7 @@
                 "bib": null
               },
               {
-                "rank": 178,
-                "name": "Mckay Vezina",
-                "nat": "CAN",
-                "team": null,
-                "time": "4:34.020",
-                "gap": "+1:12.230",
-                "points": 5,
-                "bib": null
-              },
-              {
-                "rank": 179,
+                "rank": 108,
                 "name": "Mahdi Mirza Hosseini",
                 "nat": "IRI",
                 "team": null,
@@ -61511,7 +60191,7 @@
                 "bib": null
               },
               {
-                "rank": 180,
+                "rank": 109,
                 "name": "Felipe Zanette",
                 "nat": "BRA",
                 "team": null,
@@ -61521,7 +60201,7 @@
                 "bib": null
               },
               {
-                "rank": 181,
+                "rank": 110,
                 "name": "Mart Laosma",
                 "nat": "EST",
                 "team": null,
@@ -61531,7 +60211,7 @@
                 "bib": null
               },
               {
-                "rank": 182,
+                "rank": 111,
                 "name": "Alexandr Zubenko",
                 "nat": "KAZ",
                 "team": null,
@@ -61541,7 +60221,7 @@
                 "bib": null
               },
               {
-                "rank": 183,
+                "rank": 112,
                 "name": "Ludovic May",
                 "nat": "SUI",
                 "team": null,
@@ -61624,352 +60304,262 @@
               },
               {
                 "rank": 8,
-                "name": "Holly Feniak",
-                "nat": "CAN",
-                "team": null,
-                "time": "4:01.620",
-                "gap": "+10.970",
-                "points": 120,
-                "bib": null
-              },
-              {
-                "rank": 9,
                 "name": "Miriam Ruchti",
                 "nat": "SUI",
                 "team": "SC-INTENSE",
                 "time": "4:03.210",
                 "gap": "+12.560",
-                "points": 110,
+                "points": 120,
                 "bib": null
               },
               {
-                "rank": 10,
+                "rank": 9,
                 "name": "Claire Buchar",
                 "nat": "CAN",
                 "team": null,
                 "time": "4:04.570",
                 "gap": "+13.920",
-                "points": 100,
+                "points": 110,
                 "bib": null
               },
               {
-                "rank": 11,
+                "rank": 10,
                 "name": "Tracy Moseley",
                 "nat": "GBR",
                 "team": null,
                 "time": "4:04.790",
                 "gap": "+14.140",
-                "points": 95,
+                "points": 100,
                 "bib": null
               },
               {
-                "rank": 12,
+                "rank": 11,
                 "name": "Lauren Rosser",
                 "nat": "CAN",
                 "team": null,
                 "time": "4:05.400",
                 "gap": "+14.750",
-                "points": 90,
+                "points": 95,
                 "bib": null
               },
               {
-                "rank": 13,
+                "rank": 12,
                 "name": "Petra Bernhard",
                 "nat": "AUT",
                 "team": "ALPINE COMMENCAL AUSTRIA",
                 "time": "4:07.520",
                 "gap": "+16.870",
-                "points": 85,
+                "points": 90,
                 "bib": null
               },
               {
-                "rank": 14,
+                "rank": 13,
                 "name": "Sabrina Jonnier",
                 "nat": "FRA",
                 "team": "LABYRINTH SHIMANO RACING TEAM",
                 "time": "4:07.880",
                 "gap": "+17.230",
-                "points": 80,
+                "points": 85,
                 "bib": null
               },
               {
-                "rank": 15,
+                "rank": 14,
                 "name": "Zarja Černilogar",
                 "nat": "SLO",
                 "team": null,
                 "time": "4:08.090",
                 "gap": "+17.440",
-                "points": 78,
+                "points": 80,
                 "bib": null
               },
               {
-                "rank": 16,
+                "rank": 15,
                 "name": "Jacqueline Harmony",
                 "nat": "USA",
                 "team": null,
                 "time": "4:09.030",
                 "gap": "+18.380",
-                "points": 76,
+                "points": 78,
                 "bib": null
               },
               {
-                "rank": 17,
+                "rank": 16,
                 "name": "Anita Molcik",
                 "nat": "AUT",
                 "team": null,
                 "time": "4:09.050",
                 "gap": "+18.400",
-                "points": 74,
+                "points": 76,
                 "bib": null
               },
               {
-                "rank": 18,
-                "name": "Tahnee Seagrave",
-                "nat": "GBR",
-                "team": null,
-                "time": "4:09.710",
-                "gap": "+19.060",
-                "points": 72,
-                "bib": null
-              },
-              {
-                "rank": 19,
+                "rank": 17,
                 "name": "Miranda Miller",
                 "nat": "CAN",
                 "team": null,
                 "time": "4:10.470",
                 "gap": "+19.820",
-                "points": 70,
+                "points": 74,
                 "bib": null
               },
               {
-                "rank": 20,
+                "rank": 18,
                 "name": "Mélanie Pugin",
                 "nat": "FRA",
                 "team": "TEAM MORZINE - AVORIAZ / HAUTE - SAVOIE",
                 "time": "4:12.180",
                 "gap": "+21.530",
-                "points": 68,
+                "points": 72,
                 "bib": null
               },
               {
-                "rank": 21,
+                "rank": 19,
                 "name": "Luana Maria De Souza Oliveira",
                 "nat": "BRA",
                 "team": null,
                 "time": "4:16.390",
                 "gap": "+25.740",
-                "points": 66,
+                "points": 70,
                 "bib": null
               },
               {
-                "rank": 22,
+                "rank": 20,
                 "name": "Mio Suemasa",
                 "nat": "JPN",
                 "team": null,
                 "time": "4:16.730",
                 "gap": "+26.080",
-                "points": 64,
+                "points": 68,
                 "bib": null
               },
               {
-                "rank": 23,
+                "rank": 21,
                 "name": "Sandra Rübesam",
                 "nat": "GER",
                 "team": null,
                 "time": "4:17.360",
                 "gap": "+26.710",
-                "points": 62,
+                "points": 66,
                 "bib": null
               },
               {
-                "rank": 24,
-                "name": "Danielle Beecroft",
-                "nat": "AUS",
-                "team": null,
-                "time": "4:19.560",
-                "gap": "+28.910",
-                "points": 60,
-                "bib": null
-              },
-              {
-                "rank": 25,
+                "rank": 22,
                 "name": "Jana Bártová",
                 "nat": "CZE",
                 "team": null,
                 "time": "4:21.820",
                 "gap": "+31.170",
-                "points": 58,
+                "points": 64,
                 "bib": null
               },
               {
-                "rank": 26,
+                "rank": 23,
                 "name": "Diana Marggraff",
                 "nat": "ECU",
                 "team": null,
                 "time": "4:21.960",
                 "gap": "+31.310",
-                "points": 56,
+                "points": 62,
                 "bib": null
               },
               {
-                "rank": 27,
-                "name": "Géraldine Fink",
-                "nat": "SUI",
-                "team": null,
-                "time": "4:22.630",
-                "gap": "+31.980",
-                "points": 54,
-                "bib": null
-              },
-              {
-                "rank": 28,
-                "name": "Chloë Gallean",
-                "nat": "FRA",
-                "team": "DAGG - RACING",
-                "time": "4:22.860",
-                "gap": "+32.210",
-                "points": 52,
-                "bib": null
-              },
-              {
-                "rank": 29,
+                "rank": 24,
                 "name": "Sophiemarie Bethell",
                 "nat": "NZL",
                 "team": null,
                 "time": "4:23.110",
                 "gap": "+32.460",
-                "points": 50,
+                "points": 60,
                 "bib": null
               },
               {
-                "rank": 30,
+                "rank": 25,
                 "name": "Harriet Rucknagel",
                 "nat": "GER",
                 "team": null,
                 "time": "4:23.860",
                 "gap": "+33.210",
-                "points": 48,
+                "points": 58,
                 "bib": null
               },
               {
-                "rank": 31,
+                "rank": 26,
                 "name": "Veronique Sandler",
                 "nat": "NZL",
                 "team": null,
                 "time": "4:24.770",
                 "gap": "+34.120",
-                "points": 46,
+                "points": 56,
                 "bib": null
               },
               {
-                "rank": 32,
-                "name": "Fiona Ourdouillie",
-                "nat": "FRA",
-                "team": null,
-                "time": "4:24.830",
-                "gap": "+34.180",
-                "points": 44,
-                "bib": null
-              },
-              {
-                "rank": 33,
+                "rank": 27,
                 "name": "Nicole Beege",
                 "nat": "GER",
                 "team": null,
                 "time": "4:25.510",
                 "gap": "+34.860",
-                "points": 42,
+                "points": 54,
                 "bib": null
               },
               {
-                "rank": 34,
+                "rank": 28,
                 "name": "Lauren Daney",
                 "nat": "USA",
                 "team": null,
                 "time": "4:25.550",
                 "gap": "+34.900",
-                "points": 41,
+                "points": 52,
                 "bib": null
               },
               {
-                "rank": 35,
+                "rank": 29,
                 "name": "Simona Jirková",
                 "nat": "CZE",
                 "team": null,
                 "time": "4:25.740",
                 "gap": "+35.090",
-                "points": 40,
+                "points": 50,
                 "bib": null
               },
               {
-                "rank": 36,
+                "rank": 30,
                 "name": "Elke Rabeder",
                 "nat": "AUT",
                 "team": null,
                 "time": "4:26.860",
                 "gap": "+36.210",
-                "points": 39,
+                "points": 48,
                 "bib": null
               },
               {
-                "rank": 37,
-                "name": "Marianne Ruud",
-                "nat": "NOR",
-                "team": null,
-                "time": "4:30.330",
-                "gap": "+39.680",
-                "points": 38,
-                "bib": null
-              },
-              {
-                "rank": 38,
+                "rank": 31,
                 "name": "Elisa Canepa",
                 "nat": "ITA",
                 "team": null,
                 "time": "4:30.950",
                 "gap": "+40.300",
-                "points": 37,
+                "points": 46,
                 "bib": null
               },
               {
-                "rank": 39,
-                "name": "Sophie Tyas",
-                "nat": "NZL",
-                "team": null,
-                "time": "4:32.540",
-                "gap": "+41.890",
-                "points": 36,
-                "bib": null
-              },
-              {
-                "rank": 40,
+                "rank": 32,
                 "name": "Jaime Rees",
                 "nat": "USA",
                 "team": null,
                 "time": "4:36.270",
                 "gap": "+45.620",
-                "points": 35,
+                "points": 44,
                 "bib": null
               },
               {
-                "rank": 41,
+                "rank": 33,
                 "name": "Kim Schwemmer",
                 "nat": "GER",
                 "team": null,
                 "time": "4:43.830",
                 "gap": "+53.180",
-                "points": 34,
-                "bib": null
-              },
-              {
-                "rank": 42,
-                "name": "Lisa Kreuzer",
-                "nat": "AUT",
-                "team": null,
-                "time": "4:52.930",
-                "gap": "+1:02.280",
-                "points": 33,
+                "points": 42,
                 "bib": null
               }
             ]
