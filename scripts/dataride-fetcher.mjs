@@ -23,6 +23,7 @@ import fs from 'fs'
 import path from 'path'
 import { fileURLToPath, pathToFileURL } from 'url'
 import { canonName, canonVenue, slugify } from './lib/canon.mjs'
+import { dropWorldsJuniors } from './lib/worlds-elite.mjs'
 
 const __dirname    = path.dirname(fileURLToPath(import.meta.url))
 const ROOT         = path.join(__dirname, '..')
@@ -192,6 +193,7 @@ function normalizeResultRow(row) {
     points: row.PointPcR != null ? Number(row.PointPcR) : null,
     bib:    (row.Bib || '').trim() || null,
     _secs:  secs,
+    _age:   Number(row.Age) || 0,
     _sortOrder: Number(row.SortOrder ?? 0) || 0,
     _ambiguousName: wasAmbiguous || undefined,
   }
@@ -243,8 +245,13 @@ async function fetchSeason(year, { onLog = () => {} } = {}) {
       const ev = events[0]
       if (!ev || !ev.EventId) continue
       const allRows  = asRows(await getResults(ev.EventId)).map(normalizeResultRow)
-      const ranked   = allRows.filter(r => r.rank != null).sort((a, b) => a.rank - b.rank)
-      const unranked = allRows.filter(r => r.rank == null).sort((a, b) => a._sortOrder - b._sortOrder)
+      let ranked     = allRows.filter(r => r.rank != null).sort((a, b) => a.rank - b.rank)
+      let unranked   = allRows.filter(r => r.rank == null).sort((a, b) => a._sortOrder - b._sortOrder)
+      if (isWorlds) {
+        const elite = dropWorldsJuniors([...ranked, ...unranked], r => r._age > 0 && r._age <= 18)
+        ranked   = elite.filter(r => r.rank != null)
+        unranked = elite.filter(r => r.rank == null)
+      }
       if (!ranked.length) continue
 
       // compute gap vs winner (using parsed seconds captured during normalize)
@@ -259,6 +266,7 @@ async function fetchSeason(year, { onLog = () => {} } = {}) {
         if (r._ambiguousName) review.push(r.name)
         delete r._ambiguousName
         delete r._secs
+        delete r._age
         delete r._sortOrder
       }
       sessions[key] = sessionRows

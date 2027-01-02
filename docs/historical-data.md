@@ -254,6 +254,18 @@ Totals: **25,197 result rows, 631 DNF, 38 DSQ, 908 DNS** across 148 sessions in 
   `"DU PLESSIS J P": "J.P. du Plessis"` to `scripts/canon/riders-aliases.json` (initials-as-given-name,
   consistent with what DataRide itself provides). Revisit if the rider's real name surfaces.
 
+### Juniors in the 2011 and 2012 Worlds (fixed 2027-01-02)
+- DataRide filed the juniors in the elite sheets and ranked everyone together, so Troy Brosnan was
+  stored as elite 2nd in 2011. 61 juniors came out of Champéry 2011 and 80 out of Leogang 2012, and
+  the elites were re-ranked and given points for their real place (`scripts/lib/worlds-elite.mjs`).
+  The importer now does this for every Worlds, so a re-import won't bring them back.
+- Juniors were picked by age (18 or under that year). The fastest three in each race match the
+  junior medals on Wikipedia, and the new elite podiums match too.
+- The other Worlds from 2009 to 2024 have no juniors in them (checked against the raw cache).
+- **World Cups from 2009 to 2016 do include junior-age riders, and that is left alone.** It looks
+  right: the 2009, 2010 and 2012 podiums match German Wikipedia's elite podiums as stored. Junior
+  men all but disappear from them in 2013 and junior women in 2017.
+
 ### Known/expected gaps (no action needed)
 - **2009–2016: no qualifying sessions at all.** DataRide simply has no qualifying-race
   entries for these seasons (confirmed — `getRaces()` returns finals races only). Inherent
