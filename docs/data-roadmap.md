@@ -80,12 +80,17 @@ These cost almost nothing because the data is already on disk.
 
 **Effort:** small–medium. **Accuracy:** good for wet/dry, weak for exact numbers.
 
-## Phase 4 (February–March): split times, going forward only
+## Phase 4 (February–March): split times
+
+**2026 saved 2027-01-02.** `public/splits/2026.json` has four splits plus the finish for every elite session of six rounds: Lenzerheide, La Thuile, Pal Arinsal, Les Gets, Whistler and Lake Placid.
+- **Source:** ChronoRace's live feed (`live/DHI/situation/{competitionId}`), saved by `node scripts/chronorace-splits.mjs <year>`. The results endpoint has no splits.
+- **Gaps:** the feed returned 404 for the first three rounds of 2026 and nothing for 2025. It doesn't keep every round, so run the script after each 2027 round.
+- **Storage:** kept apart from `results.json`, because the app doesn't show splits and they would add weight to the season files. Match to results by rank and time, or UCI ID where stored, not by name.
+- Official results sheets also print splits back to at least 2010. Collecting those waits on permission from the site that hosts them.
 
 **Status, tested:**
 - **Tissot** (Worlds) already gives cumulative times *and rank* at 4 timing points. It's stored for Val di Sole 2026 (236 rows).
-- **ChronoRace** (most World Cup rounds) — **unverified.** Our fetcher doesn't read splits, and I couldn't locate their API documentation. Budget one focused probe.
-- **DataRide (2009–2024) has none.** Historical splits are effectively unavailable, so split comparisons start from whenever capture starts.
+- **DataRide (2009–2024) has none.**
 
 **Done when:** a 2027 World Cup finals result stores splits for at least the top 20, or we've confirmed ChronoRace doesn't publish them.
 
@@ -99,7 +104,7 @@ Build the two templates with the `social` agent and test them on 2026 data befor
 ## To-do (Bryon, 2027-01-01): go deeper. Not yet scoped
 A historical database of every kind of data relevant to racing, beyond results. This also feeds the content workstream (data-driven Reels). Candidates so far:
 - **Weather:** already Phase 3 above.
-- **Who raced and who didn't:** absences, injuries, wildcards, a rider missing a round they'd normally race. Partly derivable from entry lists vs. finals sheets; injury reasons need a news source.
+- **Who raced and who didn't: list built 2027-01-02.** `node scripts/list-absences.js` writes `scripts/canon/absences.json`: every World Cup round since 2017 missed by a top-20 man or top-10 woman (that season or the one before). Re-run it after results change. `reason` and `source` are filled in by hand and survive a re-run; leave them null rather than guess. Before 2017 we hold no qualifying, so an absence can't be told apart from not qualifying.
 - **Equipment** (bike brand, wheel size, mullet vs 29er, tyres): **conflicts with "Not worth doing" below.** Re-open that call with a better source (bike checks, team announcements) before building anything. Don't derive it from team names.
 - More to add as they come up.
 
@@ -109,7 +114,6 @@ Scope each one the same way as Phases 1–4: tested source, coverage, accuracy, 
 
 - **Bike brand per rider:** only derivable loosely from team names, changes mid-season, low accuracy.
 - **Speed traps:** published inconsistently. Revisit only if ChronoRace turns out to expose them.
-- **Historical sector times:** the source data doesn't exist.
 
 ## Rules that apply to all of it
 
