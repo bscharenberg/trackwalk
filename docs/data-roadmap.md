@@ -65,12 +65,17 @@ These cost almost nothing because the data is already on disk.
 
 **Effort:** small–medium. **Accuracy:** good for wet/dry, weak for exact numbers.
 
-## Phase 4 (February–March): split times, going forward only
+## Phase 4 (February–March): split times
+
+**2026 saved 2027-01-02.** `public/splits/2026.json` has four splits plus the finish for every elite session of six rounds: Lenzerheide, La Thuile, Pal Arinsal, Les Gets, Whistler and Lake Placid.
+- **Source:** ChronoRace's live feed (`live/DHI/situation/{competitionId}`), saved by `node scripts/chronorace-splits.mjs <year>`. The results endpoint has no splits.
+- **Gaps:** the feed returned 404 for the first three rounds of 2026 and nothing for 2025. It doesn't keep every round, so run the script after each 2027 round.
+- **Storage:** kept apart from `results.json`, because the app doesn't show splits and they would add weight to the season files. Match to results by rank and time, or UCI ID where stored, not by name.
+- Official results sheets also print splits back to at least 2010. Collecting those waits on permission from the site that hosts them.
 
 **Status, tested:**
 - **Tissot** (Worlds) already gives cumulative times *and rank* at 4 timing points. It's stored for Val di Sole 2026 (236 rows).
-- **ChronoRace** (most World Cup rounds) — **unverified.** Our fetcher doesn't read splits, and I couldn't locate their API documentation. Budget one focused probe.
-- **DataRide (2009–2024) has none.** Historical splits are effectively unavailable, so split comparisons start from whenever capture starts.
+- **DataRide (2009–2024) has none.**
 
 **Done when:** a 2027 World Cup finals result stores splits for at least the top 20, or we've confirmed ChronoRace doesn't publish them.
 
@@ -94,7 +99,6 @@ Scope each one the same way as Phases 1–4: tested source, coverage, accuracy, 
 
 - **Bike brand per rider:** only derivable loosely from team names, changes mid-season, low accuracy.
 - **Speed traps:** published inconsistently. Revisit only if ChronoRace turns out to expose them.
-- **Historical sector times:** the source data doesn't exist.
 
 ## Rules that apply to all of it
 
