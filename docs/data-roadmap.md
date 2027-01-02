@@ -48,10 +48,10 @@ These cost almost nothing because the data is already on disk.
 
 ## Phase 3 (January): venue weather. Built 2027-01-02 for 2009–2026
 
-**Where it is:** `public/weather.json`, one entry per round, built by `node scripts/build-weather.mjs`. Not shown in the app yet. Inputs are `scripts/canon/venue-coords.json` and `scripts/canon/race-days.json`.
+**Where it is:** `public/weather.json`, one entry per round, built by `node scripts/build-weather.mjs`. Not shown in the app yet. Inputs are `scripts/canon/venue-coords.json`, `race-days.json` and `race-sheets.json`.
 
 **Two sources, kept separate in the file:**
-- **`sheet`:** the weather and temperature printed on the official results sheet, taken from the copies on 365mountainbike.it. Observed on site, so prefer it. Sheets carry it from 2012 on, plus a few earlier.
+- **`sheet`:** the weather and temperature printed on the official results sheet, mostly read from copies on 365mountainbike.it. **That site reserves all rights and requires written permission to republish, so these values need its OK before they ship.** Observed on site, so prefer it. Sheets carry it from 2012 on, plus a few earlier.
 - **`modeled`:** ERA5 reanalysis (Open-Meteo's public S3 copy, back to 1940): race-day rain, rain 11:00–17:00, rain in the 48 hours before, temperature, gusts.
 
 **How good the model is:** against the sheets, the median temperature miss is under 2°C and it finds rain on nearly every day a sheet says rain. It also shows rain on some days the sheet calls sunny, because a 25 km square catches showers that missed the hill. Use it for wet vs dry and hottest finals, label it modeled on any graphic, and never quote it as a track reading.

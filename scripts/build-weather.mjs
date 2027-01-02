@@ -8,13 +8,12 @@
  *
  * Two kinds of weather, kept apart because they mean different things:
  *   sheet    what the timing crew printed on the official results sheet ("Rain", 14°C).
- *            Hand-collected in scripts/canon/race-days.json. Observed on site. Patchy before 2012.
+ *            Hand-collected in scripts/canon/race-sheets.json. Observed on site. Patchy before 2012.
  *   modeled  ERA5 reanalysis, hourly, for the grid cell over the venue. Every round, same method,
  *            but it is a model of a 25 km square: trust it for wet vs dry and for comparing years,
  *            never as a reading on the track. Thunderstorms in particular get smeared or missed.
  *
- * Race days come from race-days.json, NOT from the `date` in results.json: that date is one day
- * early for about half the DataRide rounds. A round with no verified day is skipped and reported.
+ * Race days come from race-days.json, not from the `date` in results.json. A round with no verified day is skipped and reported.
  *
  * Source: Open-Meteo's public S3 copy of ERA5 (CC BY 4.0, credit "Open-Meteo / Copernicus ERA5").
  * It runs about 6 days behind, so a round can't be added until the week after it is raced.
@@ -141,6 +140,7 @@ async function main() {
   const all = process.argv.includes('--all')
   const coords = load('scripts/canon/venue-coords.json')
   const days = load('scripts/canon/race-days.json')
+  const sheets = load('scripts/canon/race-sheets.json')
   const previous = !all && fs.existsSync(OUT) ? load('public/weather.json').rounds : {}
   const rounds = Object.values(load('public/results.json').seasons).flatMap(s => s.rounds)
 
@@ -153,12 +153,9 @@ async function main() {
       const old = previous[r.slug]
       try {
         const model = old?.date === day.date ? old.modeled : await modeled(place, day.date)
-        const sheet = {}
-        for (const k of ['weather', 'tempC', 'courseKm']) if (day[k] != null) sheet[k] = day[k]
         out[r.slug] = {
           date: day.date, dateSource: day.source,
-          ...(Object.keys(sheet).length && { sheet }),
-          ...(day.note && { note: day.note }),
+          ...(sheets[r.slug] && { sheet: sheets[r.slug] }),
           modeled: model,
         }
       } catch (e) {
